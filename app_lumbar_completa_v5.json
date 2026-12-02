@@ -1,0 +1,878 @@
+{
+  "metadata": {
+    "id": "CRIBADO_LUMBAR_APIC_CATSALUT_V5",
+    "title": "Asistente Clínico de Cribado, Estratificación y Derivación en Dolor Lumbar (CatSalut / APiC)",
+    "version": "5.0.0",
+    "last_updated": "2026-12-02",
+    "language": "es-ES",
+    "ui_design_philosophy": "Interfaz médica moderna, cálida y amigable (tonos teal/salvia suaves sobre fondo limpio, tarjetas con bordes redondeados, iconos claros, navegación libre sin pasos obligatorios y feedback visual no alarmista).",
+    "clinical_alignment": "Pla de Rehabilitació de Catalunya 2022 (escala 6-19 pts), Pla Funcional FisioAPiC, Fitxa de Coordinació AP-AH Alt Empordà, GPC NICE NG59, ACP, VA/DoD, OMS y KNGF."
+  },
+  "clinical_metaphors_and_education": {
+    "natural_history_explanation_for_physician": {
+      "title": "Explicación Obligatoria al Paciente: Historia Natural y Pronóstico Favorable",
+      "script_for_doctor": "El dolor lumbar agudo o subagudo es un síntoma muy frecuente y benigno, no una enfermedad grave ni un daño irreversible. La inmensa mayoría de los episodios (85-90%) son inespecíficos y tienen una historia natural muy favorable: alrededor del 70-80% mejoran sustancialmente en las primeras 4 a 6 semanas (y hasta el 90-95% en 3 meses) manteniendo la actividad diaria habitual y evitando el reposo en cama. Incluso cuando existe una hernia discal con dolor radicular, las hernias más voluminosas tienen una alta tasa de reabsorción espontánea por el propio sistema inmune (macrófagos) en 3 a 12 meses, y el bloqueo de conducción nervioso suele recuperarse de forma natural en unas 10 semanas sin necesidad de cirugía.",
+      "when_to_emphasize": "Imprescindible comunicar en consulta tras descartar banderas rojas para reducir incertidumbre, legitimar el síntoma del paciente (evitando que sienta que 'inespecífico' significa que no tiene nada) y prevenir la petición innecesaria de resonancias."
+    },
+    "capacity_vs_demand_models": {
+      "scott_dye_envelope_of_function": {
+        "title": "1. El Envoltorio de la Función (Scott Dye) — Fronteras Fisiológicas del Tejido",
+        "summary": "Los tejidos musculoesqueléticos operan dentro de una zona de homeostasis definida por la magnitud de la carga (eje Y) y la frecuencia/repetición (eje X).",
+        "zones": [
+          {
+            "zone": "Zona de Subcarga Fisiológica (Subphysiological Underload)",
+            "effect": "El reposo prolongado o la evitación del movimiento genera desacondicionamiento, atrofia tisular y reducción del tamaño del envoltorio (menor tolerancia)."
+          },
+          {
+            "zone": "Zona de Homeostasis (Envoltorio de la Función)",
+            "effect": "El tejido mantiene equilibrio biológico y tolera las actividades de la vida diaria sin irritación."
+          },
+          {
+            "zone": "Zona de Sobrecarga Suprafisiológica (Supraphysiological Overload)",
+            "effect": "Altera la homeostasis y provoca irritabilidad química y dolor, pero NO supone fallo ni rotura estructural. Es la zona de estímulo controlado (mecanotransducción) para expandir el envoltorio hacia arriba y a la derecha."
+          },
+          {
+            "zone": "Zona de Fallo Estructural (Structural Failure)",
+            "effect": "Carga masiva o frecuencia extrema sin descanso que supera la resistencia física del tejido."
+          }
+        ]
+      },
+      "multidimensional_biopsychosocial_load": {
+        "title": "2. Carga Multidimensional y Biopsicosocial Acumulativa",
+        "summary": "El sistema nervioso no separa el peso físico del estrés vital: procesa de forma sumativa tanto el estrés mecánico como la amenaza percibida.",
+        "components": {
+          "mechanical_stress": "Kilogramos levantados, velocidad de ejecución, repeticiones y posturas mantenidas (isquemia postural).",
+          "psychosocial_and_lifestyle_stress": "Kinesiofobia (miedo al movimiento), estrés emocional crónico, privación del sueño, nutrición deficiente y alerta central (Gatekeeper activo)."
+        }
+      },
+      "gifford_lagerman_cup_metaphor": {
+        "title": "3. La Metáfora del Vaso (Louis Gifford / Paul Lagerman) — Explicación < 2 min",
+        "elements": [
+          {
+            "part": "El Vaso (Capacidad)",
+            "meaning": "Representa la tolerancia física actual de los tejidos y la resiliencia del sistema nervioso para soportar cargas."
+          },
+          {
+            "part": "El Agua (Demandas)",
+            "meaning": "Todos los estresores acumulados: esfuerzo físico repetitivo, estrés laboral/financiero, falta de sueño, inflamación local y miedo al movimiento."
+          },
+          {
+            "part": "El Agua Derramada (El Dolor)",
+            "meaning": "El dolor aparece no porque el vaso esté roto, sino porque la suma de demandas ha desbordado temporalmente la capacidad de contención del sistema."
+          }
+        ],
+        "therapeutic_takeaway": "Las técnicas pasivas y la educación ayudan a vaciar agua temporalmente, pero el ejercicio terapéutico gradual y la exposición progresiva son las únicas herramientas capaces de HACER EL VASO MÁS GRANDE."
+      }
+    }
+  },
+  "modules": [
+    {
+      "module_id": "MOD_01_CONTEXTO_ALICIA",
+      "order": 1,
+      "title": "1. Contexto Clínico, Laboral y Anamnesis (ALÍCIA)",
+      "optional": true,
+      "fields": [
+        {
+          "id": "age",
+          "label": "Edad (años)",
+          "type": "number",
+          "triggers": [
+            "<45 (criterio ASAS)",
+            ">48 (criterio Cook estenosis)",
+            ">50 (vigilancia neoplasia)",
+            ">65h/75m (riesgo fractura)"
+          ]
+        },
+        {
+          "id": "sex",
+          "label": "Sexo",
+          "type": "select",
+          "options": [
+            "Mujer",
+            "Hombre",
+            "Otro"
+          ]
+        },
+        {
+          "id": "work_status",
+          "label": "Situación laboral / IT",
+          "type": "select",
+          "options": [
+            "Activo sin IT",
+            "En Incapacidad Temporal (IT) por lumbalgia",
+            "Susceptible de IT (>2 semanas previstas)",
+            "IT por otra causa",
+            "Jubilado / Desempleado / Estudiante"
+          ]
+        },
+        {
+          "id": "previous_episodes",
+          "label": "Recurrencia en últimos 12 meses",
+          "type": "select",
+          "options": [
+            "Primer episodio",
+            "1-2 episodios previos",
+            "Recurrente (≥3 episodios/año)"
+          ]
+        },
+        {
+          "id": "alicia_tiempo",
+          "label": "A - Tiempo de evolución",
+          "type": "select",
+          "options": [
+            "Agudo (<6 semanas)",
+            "Subagudo (6-12 semanas)",
+            "Crónico (>12 semanas)"
+          ]
+        },
+        {
+          "id": "alicia_inicio",
+          "label": "A - Modo de inicio",
+          "type": "select",
+          "options": [
+            "Brusco tras esfuerzo / carga",
+            "Brusco tras traumatismo / caída",
+            "Insidioso / progresivo sin causa clara",
+            "Tras postura mantenida / sedestación"
+          ]
+        },
+        {
+          "id": "alicia_localizacion",
+          "label": "L - Localización",
+          "type": "multiselect",
+          "options": [
+            "Lumbar central / en barra",
+            "Paravertebral unilateral",
+            "Unilateral bajo EIPS (Punto de Fortin)",
+            "Glúteo alternante",
+            "Glúteo / muslo proximal (hasta rodilla)",
+            "Irradiado por debajo de rodilla / pie"
+          ]
+        },
+        {
+          "id": "alicia_eva",
+          "label": "I - Intensidad dolor actual (EVA 0-10)",
+          "type": "slider",
+          "min": 0,
+          "max": 10
+        },
+        {
+          "id": "alicia_caracteristicas",
+          "label": "C - Características",
+          "type": "multiselect",
+          "options": [
+            "Mecánico / opresivo / tirante",
+            "Sordo profundo / constante",
+            "Eléctrico / quemante / punzante / parestesias",
+            "Pulsátil / visceral"
+          ]
+        },
+        {
+          "id": "alicia_irradiacion",
+          "label": "I - Irradiación",
+          "type": "select",
+          "options": [
+            "Sin irradiación (axial puro)",
+            "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+            "Irradiación radicular unilateral (por debajo de rodilla)",
+            "Irradiación bilateral en piernas"
+          ]
+        },
+        {
+          "id": "alicia_agravantes",
+          "label": "A - Agravantes",
+          "type": "multiselect",
+          "options": [
+            "Sedestación prolongada / flexión",
+            "Bipedestación prolongada / extensión",
+            "Marcha (claudicación)",
+            "Cargas asimétricas (escaleras, girar en cama)",
+            "Reposo / noche (2ª mitad)",
+            "Tos / estornudo / Valsalva"
+          ]
+        },
+        {
+          "id": "alicia_aliviantes",
+          "label": "A - Aliviantes",
+          "type": "multiselect",
+          "options": [
+            "Reposo relativo / decúbito",
+            "Movimiento / ejercicio",
+            "Ponerse de pie / caminar suave",
+            "Flexión anterior (carrito de compra)",
+            "Sentarse"
+          ]
+        },
+        {
+          "id": "modifiable_risk_factors",
+          "label": "Factores de riesgo modificables y antecedentes",
+          "type": "multiselect",
+          "options": [
+            "Tabaquismo",
+            "Sobrepeso / Obesidad (IMC elevado)",
+            "Sedentarismo / baja actividad física",
+            "Sobrecarga ergonómica laboral / posturas mantenidas",
+            "Mala calidad del sueño / estrés elevado",
+            "Osteoporosis / uso crónico de corticoides",
+            "Cirugía previa de columna lumbar",
+            "Antecedente de psoriasis / uveítis / EII"
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_02_BANDERAS_ROJAS",
+      "order": 2,
+      "title": "2. Puerta de Seguridad: Banderas Rojas",
+      "optional": true,
+      "default_state": "Todos negativos por defecto (marcar solo si hay hallazgo)",
+      "groups": [
+        {
+          "id": "RF_CAUDA",
+          "label": "Síndrome de Cauda Equina (Urgencia <24-72h | CIM-10: G83.4)",
+          "items": [
+            {
+              "id": "rf_ce_esfinteres",
+              "label": "Alteración reciente (≤14 días) del control de esfínteres (retención urinaria o incontinencia urinaria/fecal)",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_ce_silla_montar",
+              "label": "Anestesia o hipoestesia en silla de montar (perineu / genitales)",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_ce_motor_bilat",
+              "label": "Déficit motor severo/progresivo en piernas o disfunción sexual brusca",
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_NEOPLASIA",
+          "label": "Sospecha Oncológica / Metástasis (CIM-10: C79.51)",
+          "items": [
+            {
+              "id": "rf_ca_antecedente",
+              "label": "Antecedente personal de cáncer (mama, próstata, pulmón, riñón, tiroides, mieloma)",
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_ca_peso",
+              "label": "Pérdida de peso inexplicable (>5-10% en 6 meses) o síndrome constitucional",
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_ca_nocturno",
+              "label": "Dolor constante, progresivo, no mecánico, que despierta por la noche",
+              "severity": "MODERATE"
+            }
+          ]
+        },
+        {
+          "id": "RF_INFECCION",
+          "label": "Infección Vertebral / Espondilodiscitis (CIM-10: M46.47)",
+          "items": [
+            {
+              "id": "rf_in_fiebre",
+              "label": "Fiebre (>38°C), escalofríos o sudoración nocturna",
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_in_riesgo",
+              "label": "Inmunosupresión, consumo drogas vía parenteral (UDVP) o infección bacteriana reciente",
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_FRACTURA",
+          "label": "Fractura Vertebral (CIM-10: S32.0 / M80.08)",
+          "items": [
+            {
+              "id": "rf_fr_trauma_mayor",
+              "label": "Traumatismo de alta energía reciente (accidente, caída de altura)",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_fr_osteoporosis",
+              "label": "Trauma menor en osteoporosis, corticoides prolongados o edad >65h / >70-75m",
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_VASC_VISC",
+          "label": "Origen Vascular o Visceral Extrarraquídeo (CIM-10: I71.4 / N20.0)",
+          "items": [
+            {
+              "id": "rf_vv_aaa",
+              "label": "Sospecha Aneurisma Aórtico Abdominal (masa pulsátil abdominal, hipotensión, varón >60a fumador/HTA)",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_vv_visceral",
+              "label": "Dolor desvinculado de carga mecánica con síntomas urológicos/viscerales (hematuria, cólico renal)",
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_03_NEUROLOGIA_COMPLETA_Y_ESTENOSIS",
+      "order": 3,
+      "title": "3. Exploración Neurológica Completa (Fuerza, Sensibilidad, ROT, Neurodinamia + Smart 2012) y Estenosis",
+      "optional": true,
+      "subsections": {
+        "bedside_neurological_exam": {
+          "title": "A. Cribado Neurológico de Pérdida de Conducción (Fuerza MRC, Sensibilidad Dermatómica y Reflejos)",
+          "clinical_note": "Evalúa pérdida de función nerviosa (radiculopatía). Fuerza MRC < 4/5 aguda/progresiva = derivación urgente hospitalaria. MRC 5/5 y ROT simétricos = requisito para Baja Complejidad FisioAPiC.",
+          "overall_status_quick_toggle": [
+            "No explorado",
+            "Normal (MRC 5/5, sensibilidad conservada, ROT simétricos)",
+            "Alterado (especificar niveles abajo)"
+          ],
+          "root_levels": [
+            {
+              "root": "L2",
+              "myotome_test": "Flexión de cadera (Psoas ilíaco)",
+              "mrc_options": [
+                "5/5 (Normal)",
+                "4/5 (Debilidad leve)",
+                "≤3/5 (Paresia severa - Alerta)"
+              ],
+              "dermatome_test": "Cara anterior y medial proximal del muslo",
+              "sensory_options": [
+                "Normal",
+                "Hipoestesia / Parestesia",
+                "Hiperalgesia / Alodinia"
+              ],
+              "reflex_name": "Ninguno específico",
+              "reflex_options": [
+                "No aplica"
+              ]
+            },
+            {
+              "root": "L3",
+              "myotome_test": "Extensión de rodilla (Cuádriceps)",
+              "mrc_options": [
+                "5/5 (Normal)",
+                "4/5 (Debilidad leve)",
+                "≤3/5 (Paresia severa - Alerta)"
+              ],
+              "dermatome_test": "Cara anteromedial distal del muslo y rodilla",
+              "sensory_options": [
+                "Normal",
+                "Hipoestesia / Parestesia",
+                "Hiperalgesia / Alodinia"
+              ],
+              "reflex_name": "Rotuliano (secundario)",
+              "reflex_options": [
+                "Normal / Simétrico",
+                "Disminuido / Abolido"
+              ]
+            },
+            {
+              "root": "L4",
+              "myotome_test": "Dorsiflexión e inversión de tobillo (Tibial anterior / caminar de talones)",
+              "mrc_options": [
+                "5/5 (Normal)",
+                "4/5 (Debilidad leve)",
+                "≤3/5 (Pie caído / Paresia severa - Alerta)"
+              ],
+              "dermatome_test": "Cara medial de la pierna y maléolo tibial",
+              "sensory_options": [
+                "Normal",
+                "Hipoestesia / Parestesia",
+                "Hiperalgesia / Alodinia"
+              ],
+              "reflex_name": "Reflejo Rotuliano (Patelar)",
+              "reflex_options": [
+                "Normal / Simétrico",
+                "Disminuido / Abolido"
+              ]
+            },
+            {
+              "root": "L5",
+              "myotome_test": "Extensión del primer dedo / hàl·lux (Extensor largo) y abducción de cadera (Glúteo medio / Trendelenburg)",
+              "mrc_options": [
+                "5/5 (Normal)",
+                "4/5 (Debilidad leve)",
+                "≤3/5 (Paresia severa - Alerta)"
+              ],
+              "dermatome_test": "Cara anterolateral de la pierna, dorso del pie y 1er espacio interdigital",
+              "sensory_options": [
+                "Normal",
+                "Hipoestesia / Parestesia",
+                "Hiperalgesia / Alodinia"
+              ],
+              "reflex_name": "Isquiotibial medial (inconstant)",
+              "reflex_options": [
+                "Normal / Simétrico",
+                "Disminuido / Abolido"
+              ]
+            },
+            {
+              "root": "S1",
+              "myotome_test": "Flexión plantar del tobillo (Tríceps sural / caminar de puntillas) y eversión (Peroneos)",
+              "mrc_options": [
+                "5/5 (Normal)",
+                "4/5 (Debilidad leve)",
+                "≤3/5 (Paresia severa - Alerta)"
+              ],
+              "dermatome_test": "Cara posterior pantorrilla, maléolo externo, borde lateral y planta del pie",
+              "sensory_options": [
+                "Normal",
+                "Hipoestesia / Parestesia",
+                "Hiperalgesia / Alodinia"
+              ],
+              "reflex_name": "Reflejo Aquíleo",
+              "reflex_options": [
+                "Normal / Simétrico",
+                "Disminuido / Abolido"
+              ]
+            }
+          ],
+          "hancock_rule_summary": "Regla de Hancock: ≥3 de 4 signos positivos (dolor radicular unilateral en pierna + déficit sensitivo dermatómico + ROT disminuido + debilidad miotómica) confirma radiculopatía (Especificidad 83%-94%)."
+        },
+        "smart_2012_peripheral_neuropathic_cluster": {
+          "title": "B. Clúster de Smart et al. (2012) para Dolor Neuropático Periférico",
+          "reference": "Smart KM, Blake C, Staines A, Doody C. Man Ther. 2012;17(2):119-125.",
+          "diagnostic_accuracy": "Sensibilidad: 86.3% | Especificidad: 96.0% | Cociente de Probabilidad Positivo (+LR): 21.5 cuando se cumple la combinación clínica.",
+          "criteria": [
+            {
+              "id": "smart_1",
+              "label": "1. Dolor referido en una distribución dermatomal o cutánea neuroanatómicamente plausible (especialmente por debajo de la rodilla)"
+            },
+            {
+              "id": "smart_2",
+              "label": "2. Antecedente de lesión, enfermedad o compromiso mecánico/inflamatorio del sistema nervioso periférico (ej. hernia discal, estenosis foraminal, atrapamiento)"
+            },
+            {
+              "id": "smart_3",
+              "label": "3. Reproducción o provocación del dolor del paciente mediante pruebas de tensión neural / mecanosensibilidad (SLR / Lasègue, Slump Test o FNST) y/o palpación del tronco nervioso"
+            }
+          ],
+          "interpretation": "Cumplir los 3 criterios clasifica con altísima certeza (Especificidad 96%) el predominio de Dolor Neuropático Periférico frente a dolor nociceptivo o nociplástico."
+        },
+        "neurodynamic_tests": {
+          "title": "C. Pruebas de Tensión Neural (Ganancia de Mecanosensibilidad)",
+          "tests": [
+            {
+              "id": "nd_slr",
+              "name": "Test de Lasègue / Straight Leg Raise (SLR)",
+              "detail": "Positivo si reproduce dolor radicular entre 30°-70° y cambia con diferenciación (Bragard / flexión cervical). Sensibilidad ~91%. Excluye grupo FisioAPiC."
+            },
+            {
+              "id": "nd_crossed_slr",
+              "name": "Test de Lasègue Cruzado (Crossed SLR)",
+              "detail": "Elevar pierna sana reproduce dolor en pierna sintomática. Especificidad ~88-90% para hernia discal compresiva."
+            },
+            {
+              "id": "nd_slump",
+              "name": "Slump Test",
+              "detail": "Flexión toracolumbar + cervical + extensión rodilla + dorsiflexión tobillo en sedestación."
+            },
+            {
+              "id": "nd_fnst",
+              "name": "Test del Nervio Femoral (Prone Knee Bending / Leri / Wasserman)",
+              "detail": "Flexión de rodilla en prono para raíces altas L2-L4."
+            }
+          ]
+        },
+        "spinal_stenosis_cook": {
+          "title": "D. Cribado de Estenosis de Canal Lumbar (Regla de Cook - ≥4/5 positivos)",
+          "items": [
+            {
+              "id": "cook_1",
+              "label": "Síntomas bilaterales en miembros inferiores"
+            },
+            {
+              "id": "cook_2",
+              "label": "Dolor en piernas mayor que en zona lumbar"
+            },
+            {
+              "id": "cook_3",
+              "label": "Dolor / claudicación al caminar o estar de pie"
+            },
+            {
+              "id": "cook_4",
+              "label": "Alivio al sentarse o inclinarse hacia delante (Signo del carrito de la compra)"
+            },
+            {
+              "id": "cook_5",
+              "label": "Edad > 48 años"
+            }
+          ],
+          "vascular_check": "Pulsos distales (pedio/tibial posterior) conservados (descartar claudicación vascular arterial)."
+        }
+      }
+    },
+    {
+      "module_id": "MOD_04_INFLAMATORIO",
+      "order": 4,
+      "title": "4. Cribado Inflamatorio Sistémico (ASAS) vs. Inflamación Local",
+      "optional": true,
+      "asas_criteria": [
+        {
+          "id": "asas_1",
+          "label": "Edad de inicio < 40-45 años"
+        },
+        {
+          "id": "asas_2",
+          "label": "Inicio insidioso"
+        },
+        {
+          "id": "asas_3",
+          "label": "Mejoría con el ejercicio"
+        },
+        {
+          "id": "asas_4",
+          "label": "No mejoría con el reposo"
+        },
+        {
+          "id": "asas_5",
+          "label": "Dolor nocturno (2ª mitad de la noche) que mejora al levantarse"
+        }
+      ],
+      "cutoff": "≥4/5 en dolor >6 sem - 3 meses -> Sospecha Espondiloartritis Axial (M45.9) -> Analítica (Hemograma, VSG, PCR, HLA-B27) + Rx pelvis/sacroilíacas + Reumatología.",
+      "local_inflammation": [
+        {
+          "id": "modic_1",
+          "label": "Sospecha Cambios Modic Tipo 1 (dolor sordo profundo, muy irritable al girarse en cama de noche)"
+        },
+        {
+          "id": "hiz_tear",
+          "label": "Sospecha Fisura Anular HIZ (intolerancia extrema a sentarse que alivia al ponerse de pie)"
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_05_BIOPSICOSOCIAL_Y_ESCALAS",
+      "order": 5,
+      "title": "5. Filtro Biopsicosocial y Escalas (STarT Back, Roland-Morris, EuroQol-5D)",
+      "optional": true,
+      "patient_self_fill_mode": true,
+      "flags": [
+        {
+          "id": "mv_kinesiofobia",
+          "type": "YELLOW",
+          "label": "Miedo a que el movimiento dañe la espalda (0-10)",
+          "alert_gte": 7
+        },
+        {
+          "id": "mv_laboral",
+          "type": "BLUE_BLACK",
+          "label": "Interferencia laboral percibida (0-10)",
+          "alert_gte": 7
+        },
+        {
+          "id": "mv_animo",
+          "type": "boolean",
+          "label": "Ánimo deprimido / desánimo marcado por el dolor"
+        },
+        {
+          "id": "flag_conflicto_laboral",
+          "type": "boolean",
+          "label": "Conflicto laboral explícito, litigio activo o disputa con mutua"
+        },
+        {
+          "id": "flag_psiquiatria_grave",
+          "type": "boolean",
+          "label": "Psicopatología grave descompensada / deterioro cognitivo (MMSE < 19)"
+        },
+        {
+          "id": "flag_waddell",
+          "type": "boolean",
+          "label": "Signos no orgánicos de Waddell ≥ 3/5"
+        }
+      ],
+      "cutoffs_reference": {
+        "start_back": "0-3 Bajo | ≥4 y psicosocial ≤3 Medio | ≥4 y psicosocial ≥4 Alto",
+        "roland_morris": "≤13/24 compatible con Baja Complejidad FisioAPiC | ≥14/24 sitúa en Complejidad Intermedia-Alta (SR)",
+        "euroqol_5d": "Nivel 1-2 y EQ-VAS ≥60 compatible con FisioAPiC | Nivel ≥3 o EQ-VAS <60 sitúa en SR"
+      }
+    },
+    {
+      "module_id": "MOD_06_EXPLORACION_Y_FENOTIPO",
+      "order": 6,
+      "title": "6. Exploración Física, Diferencial (Cadera/ASI) y Fenotipo BACPAP",
+      "optional": true,
+      "items": [
+        {
+          "id": "ex_autonomia_suelo",
+          "label": "Idoneidad FisioAPiC Grupal: ¿Capaz de estirarse y levantarse del suelo de forma autónoma?",
+          "type": "select",
+          "options": [
+            "No valorado",
+            "Sí (apto para grupo)",
+            "No (no va al suelo -> valorar 9R o SR)"
+          ]
+        },
+        {
+          "id": "ex_barthel",
+          "label": "Índice de Barthel ≥ 80 (autonomía ABVD conservada)",
+          "type": "boolean"
+        },
+        {
+          "id": "dif_faber",
+          "label": "Maniobra FABER / Patrick",
+          "type": "select",
+          "options": [
+            "No realizado / Negativo",
+            "Dolor inguinal/anterior (orienta a CADERA)",
+            "Dolor posterior glúteo (orienta a SACROILÍACA)"
+          ]
+        },
+        {
+          "id": "dif_laslett",
+          "label": "Clúster de Laslett ASI (≥3/5 o ≥2/4 sin Gaenslen tras descartar centralización)",
+          "type": "boolean"
+        },
+        {
+          "id": "mec_kemp",
+          "label": "Test de Kemp positivo (sobrecarga facetaria posterior)",
+          "type": "boolean"
+        },
+        {
+          "id": "mec_luomajoki",
+          "label": "Batería de Control Motor de Luomajoki (0-6 pruebas positivas)",
+          "type": "number"
+        },
+        {
+          "id": "bacpap_phenotype",
+          "label": "Fenotipo Transversal del Dolor (BACPAP)",
+          "type": "select",
+          "options": [
+            "Nociceptivo somático",
+            "Neuropático periférico",
+            "Nociplástico (sensibilización central)",
+            "Mixto"
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_07_CIM10_CIF_Y_ACUERDO",
+      "order": 7,
+      "title": "7. Diagnóstico Integrado (CIM-10 + Perfil Funcional CIF) y Acuerdo Activo",
+      "optional": true,
+      "note": "El código CIM-10 aislado no define la complejidad. Superar una sola dimensión funcional (CIF, EVA >6, RMDQ ≥14, EQ-5D ≥3 o incapacidad suelo) mueve el caso fuera de baja complejidad."
+    }
+  ],
+  "actionable_recommendations_engine": {
+    "description": "Genera automáticamente recomendaciones clínicas concretas y prácticas para el médico y el paciente según los factores de riesgo modificables, banderas y fase evolutiva detectados.",
+    "risk_factor_and_flag_actions": [
+      {
+        "trigger_id": "Tabaquismo",
+        "title": "Intervención sobre Tabaquismo (12.3% carga atribuible)",
+        "recommendation": "Explicar al paciente que la nicotina produce vasoconstricción en los vasos que nutren los platillos vertebrales, acelerando la deshidratación discal y amplificando las señales de dolor. Ofrecer consejo breve antitabaco en AP; dejar de fumar mejora la oxigenación tisular y la respuesta al tratamiento."
+      },
+      {
+        "trigger_id": "Sobrepeso / Obesidad (IMC elevado)",
+        "title": "Control de Carga Metabólica y Mecánica (11.7% carga atribuible)",
+        "recommendation": "Abordar el exceso de peso no solo como carga mecánica sobre el raquis, sino como un estado proinflamatorio sistémico que sensibiliza el sistema nervioso. Pautar ejercicio aeróbico progresivo de bajo impacto (caminar, bicicleta, agua) y consejo nutricional sin culpabilizar al paciente."
+      },
+      {
+        "trigger_id": "Sedentarismo / baja actividad física",
+        "title": "Reactivación Progresiva (Envoltorio de la Función de Scott Dye)",
+        "recommendation": "Evitar el reposo en cama (Grado A). Explicar que la inactividad encoge el 'envoltorio de la función' (subcarga fisiológica) y vuelve la espalda más vulnerable. Prescribir caminatas diarias fraccionadas y movilidad suave para ampliar progresivamente la tolerancia tisular."
+      },
+      {
+        "trigger_id": "Sobrecarga ergonómica laboral / posturas mantenidas",
+        "title": "Variabilidad Postural y Ergonomía Activa (22.1% carga atribuible)",
+        "recommendation": "Más que buscar una 'postura perfecta rígida', pautar variabilidad postural: micropauses activas cada 30-45 min en sedestación, uso de bisagra de cadera (hip hinge) en cargas pesadas y exposición gradual a las demandas reales del puesto de trabajo."
+      },
+      {
+        "trigger_id": "Mala calidad del sueño / estrés elevado",
+        "title": "Higiene del Sueño y Regulación del Sistema Nervioso",
+        "recommendation": "La privación de sueño reduce el umbral del dolor y llena 'el vaso' de demandas alostáticas. Abordar rutinas de descanso, posturas de descarga nocturna (almohada entre rodillas en decúbito lateral) y técnicas básicas de regulación del estrés."
+      },
+      {
+        "trigger_id": "YELLOW_FLAGS",
+        "title": "Manejo de Banderas Amarillas (Kinesiofobia / Catastrofismo)",
+        "recommendation": "Aplicar la Metáfora del Vaso (Gifford) y señales de seguridad (SIMs): desmitificar etiquetas alarmistas ('desgaste = canas interiores'), aclarar que dolor en movimiento no equivale a daño tisular y pautar exposición gradual contingente al tiempo (no al dolor)."
+      },
+      {
+        "trigger_id": "ORANGE_FLAGS",
+        "title": "Atención al Estado de Ánimo (Bandera Naranja)",
+        "recommendation": "El ánimo deprimido actúa como amplificador central del dolor. Valorar cribado PHQ-9/HADS, fomentar actividades gratificantes progresivas y valorar apoyo por Referente de Bienestar Emocional (RBEC) en AP."
+      },
+      {
+        "trigger_id": "BLUE_BLACK_FLAGS",
+        "title": "Gestión de Banderas Azules / Negras (Contexto Laboral)",
+        "recommendation": "Identificar barreras laborales o conflictos con mutuas. Evitar bajas laborales pasivas prolongadas sin plan activo; coordinar retorno progresivo y, si existe conflicto laboral severo, derivar a circuito multidisciplinar / Medicina del Trabajo."
+      },
+      {
+        "trigger_id": "SAFETY_NET_DEFAULT",
+        "title": "Red de Seguridad y Criterios de Reconsulta (Siempre visible en alta a AP)",
+        "recommendation": "Indicar al paciente que acuda a valoración urgente si aparece pérdida de fuerza nueva en piernas (tropezar con la punta del pie), acorchamiento en zona genital/perineal, dificultad para orinar/incontinencia, fiebre o dolor nocturno intenso que no cede en ninguna postura."
+      }
+    ]
+  },
+  "catsalut_decision_rules_fixed": {
+    "rule_0_acute_protection": "Si alicia_tiempo == 'Agudo (<6 semanas)' AND red_flags_count == 0 AND mrc_min >= 4 -> NUNCA derivar a Servei de Rehabilitació (SR) hospitalario ni pedir RMN de rutina. Dictaminar Baja Complejidad: Manejo conservador en Atención Primaria (o Protocolo IT FisioAPiC si está en IT/susceptible de IT mecánica).",
+    "rule_1_urgent": "Si Bandera Roja CRITICAL >= 1 OR HIGH >= 2 OR MRC <= 3/5 (déficit motor agudo/progresivo) -> Urgencias Hospitalarias (<24-72h) + RM urgente.",
+    "rule_2_specialized": "Si ASAS >= 4/5 (>6 sem) -> Reumatología (con Hemograma, VSG, PCR, HLA-B27 + Rx pelvis/sacroilíacas). Si sospecha visceral/vascular -> Urología/MI/Vascular.",
+    "rule_3_fisioapic_low": "Si Evolución > 6 sem (o ≥3 ep./año) AND CIM-10 en ['M54','M54.2','M54.5','M53.3'] AND EVA <= 6 AND RMDQ <= 13 AND EQ5D nivel 1-2 (EQ-VAS >= 60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo = Sí AND Barthel >= 80 AND compromiso grupal = Sí -> Baja Complejidad FisioAPiC Grupal (7-10 pts, agenda 9E FIS01). Si autonomía suelo = No pero cumple resto -> Visita individual 9R.",
+    "rule_4_sr_intermediate_high": "Si Evolución > 6 sem AND supera cualquiera de los baremos anteriores (Lasègue +, RMDQ >= 14, EVA > 6, EQ5D >= 3, EQ-VAS < 60, no va al suelo con discapacidad moderada-grave, fractura estabilizada o fracaso de grupo APiC) -> Complejidad Intermedia-Alta (11-19 pts) -> Servei de Rehabilitació (SR) con volante de 4 variables + CIF.",
+    "rule_5_cot_or_pain_clinic": "Si radiculopatía > 6 sem refractaria con RMN concordante o estenosis invalidante -> COT / TeleCOT (con RMN + Rx carga). Si dolor crónico > 3-6 meses refractario con EVA > 6 tras agotar fármacos y RHB -> Clínica del Dolor (con RMN + historial farmacológico)."
+  },
+  "bibliography_guidelines_first": [
+    {
+      "category": "1. Guías de Práctica Clínica (GPC) y Consensos Institucionales (Prioridad Alta)",
+      "items": [
+        {
+          "id": "GPC_01",
+          "authors": "National Institute for Health and Care Excellence (NICE)",
+          "year": 2020,
+          "title": "Low back pain and sciatica in over 16s: assessment and management (NICE Guideline NG59)",
+          "source": "NICE (UK)",
+          "url": "https://www.nice.org.uk/guidance/ng59",
+          "summary": "Guía de referencia internacional: recomienda estratificación de riesgo (STarT Back), desaconseja imagen de rutina, reposo en cama, fajas, tracciones y paracetamol en monoterapia; prioriza educación y ejercicio activo."
+        },
+        {
+          "id": "GPC_02",
+          "authors": "Qaseem A, Wilt TJ, McLean RM, Forciea MA (American College of Physicians - ACP)",
+          "year": 2017,
+          "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians",
+          "source": "Ann Intern Med. 2017;166(7):514-530",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28192789/",
+          "summary": "Establece el abordaje no farmacológico (calor superficial, ejercicio, educación, terapias cognitivo-conductuales) como primera línea en lumbalgia aguda, subaguda y crónica."
+        },
+        {
+          "id": "GPC_03",
+          "authors": "U.S. Department of Veterans Affairs / Department of Defense (VA/DoD)",
+          "year": 2022,
+          "title": "VA/DoD Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain (Version 3.0)",
+          "source": "Veterans Health Administration",
+          "url": "https://www.healthquality.va.gov/guidelines/Pain/lbp/",
+          "summary": "Actualización clínica sobre cribado de banderas rojas, restricción de imagen precoz en <1 mes sin alarma, manejo biopsicosocial y prevención de cronificación."
+        },
+        {
+          "id": "GPC_04",
+          "authors": "World Health Organization (WHO / OMS)",
+          "year": 2023,
+          "title": "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings",
+          "source": "World Health Organization",
+          "url": "https://www.who.int/publications/i/item/9789240081789",
+          "summary": "Directriz global de la OMS para Atención Primaria: recomienda educación estructurada, programas de ejercicio físico, terapias psicológicas/cognitivas y desaconseja intervenciones pasivas o farmacológicas de bajo valor."
+        },
+        {
+          "id": "GPC_05",
+          "authors": "Oliveira CB, Maher CG, Pinto RZ, Traeger AC, Lin CWC, Chenot JF, et al.",
+          "year": 2018,
+          "title": "Clinical practice guidelines for the management of non-specific low back pain in primary care: an updated overview",
+          "source": "Eur Spine J. 2018;27(11):2791-2803",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29971708/",
+          "summary": "Síntesis comparativa de las principales GPC internacionales de Atención Primaria: consenso unánime en descartar banderas rojas, evitar imagen rutinaria, mantener actividad y abordar factores psicosociales."
+        },
+        {
+          "id": "GPC_06",
+          "authors": "Stochkendahl MJ, Kjaer P, Hartvigsen J, Kongsted A, Aaboe J, Andersen M, et al.",
+          "year": 2018,
+          "title": "National Clinical Guidelines for non-surgical treatment of patients with recent onset low back pain or lumbar radiculopathy",
+          "source": "Eur Spine J. 2018;27(1):60-75",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28429142/",
+          "summary": "Directrices clínicas sobre el manejo conservador inicial de la lumbalgia aguda y la radiculopatía lumbar de inicio reciente sin déficit motor grave."
+        },
+        {
+          "id": "GPC_07",
+          "authors": "Departament de Salut — Generalitat de Catalunya (Projecte Essencial)",
+          "year": 2021,
+          "title": "Proves d'imatge en la lumbàlgia inespecífica (Recomanació de no fer)",
+          "source": "Agència de Qualitat i Avaluació Sanitàries de Catalunya (AQuAS)",
+          "url": "https://essencialsalut.gencat.cat/ca/detalls/Article/proves_imatge_lumbalgia_2013",
+          "summary": "Recomendación oficial de CatSalut en contra de solicitar radiografías o RMN en las primeras 6 semanas de lumbalgia inespecífica sin signos de alarma."
+        },
+        {
+          "id": "GPC_08",
+          "authors": "Institut Català de la Salut (ICS) — Generalitat de Catalunya",
+          "year": 2022,
+          "title": "Programa d'esquena (raquis) i Pla Funcional FisioAPiC",
+          "source": "Institut Català de la Salut",
+          "url": "https://ics.gencat.cat/ca/Professionals/expertesa-ics/programes-assistencials/programa-desquena-raquis/",
+          "summary": "Marco asistencial territorial en Catalunya para la estratificación por baja complejidad (FisioAPiC grupal/individual 9E/9R) frente a Servei de Rehabilitació."
+        }
+      ]
+    },
+    {
+      "category": "2. Consensos de Fenotipado, Banderas Rojas, Exploración Neurológica y Evidencia Científica",
+      "items": [
+        {
+          "id": "REF_01",
+          "authors": "Nijs J, Demoulin C, et al. (Consorcio BACPAP)",
+          "year": 2024,
+          "title": "Nociceptive, neuropathic, or nociplastic low back pain? The low back pain phenotyping consortium's international consensus",
+          "source": "Lancet Rheumatol. 2024;6(3):e178-e188",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38365378/",
+          "summary": "Consenso internacional para diferenciar dolor lumbar nociceptivo, neuropático y nociplástico en la práctica clínica."
+        },
+        {
+          "id": "REF_02",
+          "authors": "Finucane LM, Downie A, Mercer C, Greenhalgh SM, et al.",
+          "year": 2020,
+          "title": "International Framework for Red Flags for Potential Serious Spinal Pathologies",
+          "source": "J Orthop Sports Phys Ther. 2020;50(7):350-372",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32438853/",
+          "summary": "Marco internacional de razonamiento clínico para el cribado de cauda equina, fractura, infección y malignidad vertebral."
+        },
+        {
+          "id": "REF_03",
+          "authors": "Smart KM, Blake C, Staines A, Doody C",
+          "year": 2012,
+          "title": "Mechanisms-based classifications of musculoskeletal pain: Part 2 of 3: Symptoms and signs of peripheral neuropathic pain in patients with low back (± leg) pain",
+          "source": "Man Ther. 2012;17(4):345-351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22534654/",
+          "summary": "Validación del clúster clínico de 3 criterios para identificar dolor neuropático periférico (Sensibilidad 86.3%, Especificidad 96.0%, +LR 21.5)."
+        },
+        {
+          "id": "REF_04",
+          "authors": "Hall AM, Aubrey-Bassler K, Thorne B, Maher CG",
+          "year": 2021,
+          "title": "Do not routinely offer imaging for uncomplicated low back pain",
+          "source": "BMJ. 2021;372:n291",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33579691/",
+          "summary": "Evidencia sobre cómo la imagen precoz innecesaria empeora resultados clínicos por efecto nocebo, cascadas diagnósticas y bajas prolongadas."
+        },
+        {
+          "id": "REF_05",
+          "authors": "Hartvigsen J, Hancock MJ, Kongsted A, Louw Q, et al. (Lancet Low Back Pain Series)",
+          "year": 2018,
+          "title": "What low back pain is and why we need to pay attention",
+          "source": "Lancet. 2018;391(10137):2356-2367",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29573870/",
+          "summary": "Cambio de paradigma global: el dolor lumbar es un síntoma biopsicosocial multifactorial y primera causa mundial de discapacidad."
+        },
+        {
+          "id": "REF_06",
+          "authors": "Kent P, Haines T, O'Sullivan P, et al. (RESTORE Trial)",
+          "year": 2023,
+          "title": "Cognitive functional therapy with or without movement sensor biofeedback versus usual care for chronic, disabling low back pain (RESTORE)",
+          "source": "Lancet. 2023;401(10391):1866-1877",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37146623/",
+          "summary": "Ensayo clínico aleatorizado que demuestra mejoras grandes y sostenidas de la Terapia Cognitivo-Funcional (CFT) en lumbalgia crónica incapacitante."
+        },
+        {
+          "id": "REF_07",
+          "authors": "Hill JC, Dunn KM, Lewis M, Mullis R, Main CJ, Foster NE, Hay EM",
+          "year": 2008,
+          "title": "A primary care back pain screening tool: identifying patient subgroups for initial treatment (STarT Back)",
+          "source": "Arthritis Rheum. 2008;59(5):632-641",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18438893/",
+          "summary": "Desarrollo y validación de la herramienta STarT Back de 9 ítems para estratificar el riesgo pronóstico en Atención Primaria."
+        },
+        {
+          "id": "REF_08",
+          "authors": "Saueressig T, Owen PJ, Diemer F, Zebisch J, Belavy DL",
+          "year": 2021,
+          "title": "Diagnostic Accuracy of Clusters of Pain Provocation Tests for Detecting Sacroiliac Joint Pain: Systematic Review With Meta-analysis",
+          "source": "J Orthop Sports Phys Ther. 2021;51(9):422-431",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34465143/",
+          "summary": "Metaanálisis sobre la precisión diagnóstica del clúster de provocación sacroilíaca de Laslett."
+        }
+      ]
+    }
+  ]
+}
