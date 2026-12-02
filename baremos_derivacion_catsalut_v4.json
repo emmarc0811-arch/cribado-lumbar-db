@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "id": "FORM_MED_LUMBAR_CATSALUT_V4",
+    "title": "Formulario Clínico de Cribado, Baremos de Complejidad (CatSalut 2022 / FisioAPiC) y Derivación Territorial en Dolor Lumbar",
+    "version": "4.0.0",
+    "last_updated": "2026-12-02",
+    "language": "es-ES",
+    "region_alignment": "Catalunya (CatSalut / Pla de Rehabilitació de Catalunya 2022 escala 6-19 pts, Pla Funcional FisioAPiC i Fitxa de Coordinació AP-AH Alt Empordà / Regió Sanitària Girona)",
+    "clinical_disclaimer": "Soporte estructurado a la decisión clínica. El código CIM-10 aislado no define la complejidad: superar una sola dimensión funcional o contextual sitúa el caso fuera de baja complejidad."
+  },
+  "catsalut_complexity_cutoffs_and_criteria": {
+    "core_rule": "El código CIM-10 aislado no define la complejidad. Una patología de la cartera básica (M54, M54.2, M54.5) se mantiene en Baja Complejidad (FisioAPiC, 7-10 pts escala Pla Rehabilitació) SOLO cuando cumple TODOS los criterios clínicos, funcionales y contextuales. Superar UNA sola dimensión sitúa el caso en Complejidad Intermedia-Alta (11-19 pts -> SR o Atención Especializada).",
+    "column_specific_cutoffs": {
+      "low_complexity_fisioapic": {
+        "scale_range": "7 - 10 puntos (Escala Pla de Rehabilitació de Catalunya 6-19 pts)",
+        "cim10_eligible": [
+          "M54",
+          "M54.2",
+          "M54.5",
+          "M54.59",
+          "M53.3"
+        ],
+        "evolution": "> 6 semanas de evolución (subagudo/crónico) O recurrente (≥ 3 episodios/año), sin haber realizado el mismo grupo en el último año",
+        "clinical_signs": "Raquialgia mecánica inespecífica sin signos de alarma; fuerza MRC 5/5; ROT simétricos; Lasègue negativo",
+        "pain_eva": "EVA ≤ 6/10",
+        "roland_morris": "Roland-Morris ≤ 13/24 (Cervical: Northwick Park < 40%)",
+        "euroqol_5d": "Nivel 1-2 en movilidad, cuidado personal y actividades cotidianas + EQ-VAS ≥ 60/100",
+        "autonomy_and_floor": "Autonomía preservada: capaz de estirarse y levantarse del suelo de forma autónoma; Barthel ≥ 80; CIF .0 - .1",
+        "cognition_and_psychosocial": "MMSE ≥ 19, sin psicopatología grave descompensada, Waddell < 3/5 y compromiso grupal explícito (toma de decisiones compartida)",
+        "sessions_protocol": "6 a 8 sesiones de 1h (1-2/semana, 12-15 participantes). Evaluación obligatoria FisioAPiC inicio/fin: EVA + EuroQoL-5D (y Oswestry/RMDQ)."
+      },
+      "intermediate_high_complexity_sr": {
+        "scale_range": "11 - 19 puntos (Escala Pla de Rehabilitació de Catalunya 6-19 pts)",
+        "triggers": [
+          "Radiculalgia > 6 semanas refractaria o Lasègue positivo (13-14 pts -> SR)",
+          "Fracturas vertebrales / osteoporosis con fractura estabilizada (9-17 pts -> SR)",
+          "Incapacidad para ir al suelo de forma autónoma o Barthel < 80 o discapacidad grave (CIF .3)",
+          "Refractario tras completar grupo FisioAPiC o recaída tras ≥ 3 meses",
+          "Roland-Morris ≥ 14/24 (Cervical: Northwick Park ≥ 40%)",
+          "EVA > 6/10 persistente",
+          "EuroQoL-5D nivel ≥ 3 (dificultad moderada-grave/extrema) o EQ-VAS < 60/100",
+          "MMSE < 19, psicopatología grave descompensada, Waddell ≥ 3/5, rechazo grupal o barreras arquitectónicas graves (SR individual / Salud Mental / Trabajo Social)"
+        ]
+      },
+      "acute_primary_care_window": {
+        "condition": "Evolución < 6 semanas sin recurrencia ni banderas rojas ni déficit motor grave (MRC ≥ 4/5)",
+        "conduct": "Manejo conservador en Atención Primaria (MF / Enfermería): educación, mantenerse activo, analgesia a demanda. EXCLUIDO de SR hospitalario y de grupo crónico FisioAPiC (salvo Protocolo IT si aplica baja laboral mecánica)."
+      }
+    }
+  },
+  "specialty_referral_criteria_and_required_tests": [
+    {
+      "service_id": "URG_HOSP",
+      "service_name": "Urgencias Hospitalarias (Neurocirugía / COT / Vascular)",
+      "priority": "INMEDIATA (< 24 - 72 h)",
+      "clinical_criteria": [
+        "Síndrome de Cauda Equina (< 72 h): retención/incontinencia esfínteres, anestesia en silla de montar",
+        "Déficit motor agudo o progresivo (MRC < 4/5, pie caído)",
+        "Ciática hiperálgica incoercible que no cede con analgesia",
+        "Sospecha de fractura aguda traumática/patológica, infección vertebral (espondilodiscitis/fiebre) o metástasis con compromiso medular",
+        "Sospecha de aneurisma aórtico abdominal (AAA) complicado"
+      ],
+      "required_tests_before_or_at_referral": [
+        "Exploración neurológica documentada (fuerza MRC por miotomas, sensibilidad perineal/dermatomas, ROT)",
+        "RM lumbar urgente (solicitada desde Urgencias/Hospital) o Rx simple inicial si sospecha fractura osteoporótica/traumática"
+      ]
+    },
+    {
+      "service_id": "FISIO_APIC",
+      "service_name": "FisioAPiC (Agenda 9E · Servicio: FISIO · Módulo: FIS01)",
+      "priority": "Programada / Preferente si Protocolo IT",
+      "clinical_criteria": [
+        "Diagnóstico CIM-10 cartera básica: M54, M54.2, M54.5 (raquialgia mecánica crónica >6 sem o recurrente ≥3 ep./año)",
+        "Cumple TODOS los baremos de baja complejidad: EVA ≤ 6/10, Roland-Morris ≤ 13/24, EuroQoL-5D nivel 1-2 (EQ-VAS ≥ 60)",
+        "Exploración normal: MRC 5/5, ROT simétricos, Lasègue negativo, sin red flags",
+        "Autonomía: capaz de estirarse y levantarse del suelo (si no va al suelo pero baja complejidad -> visita 9R / 9C individual)",
+        "Compromiso grupal explícito (decisiones compartidas) y sin haber hecho el mismo grupo en el último año"
+      ],
+      "required_tests_before_or_at_referral": [
+        "NO requiere pruebas de imagen (Rx/RM contraindicadas de rutina; riesgo nocebo)",
+        "Registro obligatorio en eCAP: diagnóstico CIM-10 + EVA basal + EuroQoL-5D + Roland-Morris + verificación prueba de suelo + anotar grupo en MEA[P] + interconsulta 9E tipo CONS"
+      ]
+    },
+    {
+      "service_id": "SERVEI_RHB",
+      "service_name": "Servei de Rehabilitació (SR Hospitalario / Ambulatorio)",
+      "priority": "Preferente / Ordinaria según discapacidad",
+      "clinical_criteria": [
+        "Radiculalgia > 6 semanas refractaria a tratamiento conservador en AP o Lasègue positivo persistente (13-14 pts)",
+        "Incapacidad para realizar grupo FisioAPiC (no va al suelo, Barthel < 80, CIF .3) con discapacidad moderada-grave (Roland-Morris ≥ 14/24, EuroQoL-5D ≥ 3 o EQ-VAS < 60)",
+        "Fracaso tras completar grupo FisioAPiC o recaída tras ≥ 3 meses",
+        "Fracturas vertebrales / osteoporosis con fractura estabilizada (9-17 pts) o postquirúrgicos de raquis",
+        "Reumatismos inflamatorios ya diagnosticados y estabilizados farmacológicamente con limitación axial/articular (nunca en grupos inespecíficos FisioAPiC)"
+      ],
+      "required_tests_before_or_at_referral": [
+        "Volante obligatorio con 4 datos clave: 1) Código CIM-10, 2) Cronología y EVA, 3) Exploración física/neurológica (MRC, ROT, Lasègue) y prueba de suelo/Barthel, 4) Desglose funcional CIF + puntuación escala específica (Roland-Morris/Oswestry) + EuroQoL-5D y confirmación ausencia red flags",
+        "Imagen: Rx lumbar (si sospecha fractura/espondilolistesis/deformidad) o RM lumbar si radiculalgia > 6 semanas persistente"
+      ]
+    },
+    {
+      "service_id": "COT_TELECOT",
+      "service_name": "Traumatología / Unidad de Raquis / TeleCOT",
+      "priority": "Preferente si déficit motor < 6-8 sem; Ordinaria si > 6 sem refractaria",
+      "clinical_criteria": [
+        "Lumbociatalgia / radiculopatía > 6 semanas refractaria a tratamiento médico y rehabilitador conservador",
+        "Déficit motor focal establecido no progresivo (< 6-8 semanas) concordante con raíz nerviosa",
+        "Estenosis de canal lumbar (M48.06) con claudicación neurógena severa invalidante refractaria",
+        "Espondilolistesis inestable o fractura vertebral que requiera valoración ortopédica/quirúrgica"
+      ],
+      "required_tests_before_or_at_referral": [
+        "RMN lumbar reciente (imprescindible para valorar compresión radicular/estenosis antes de derivar a COT/Raquis)",
+        "Rx lumbar en carga (AP y perfil; dinámicas flexión/extensión si sospecha inestabilidad/listesis)",
+        "Exploración neurológica detallada (miotomas L4-L5-S1, dermatomas, ROT, Lasègue) + EVA y Roland-Morris/Oswestry",
+        "Electromiografía (EMG): solo si existe duda neurofisiológica o discordancia clínico-radiológica"
+      ]
+    },
+    {
+      "service_id": "REUMATOLOGIA",
+      "service_name": "Reumatología (Presencial / Consultoría / Virtual Asíncrona)",
+      "priority": "Preferente",
+      "clinical_criteria": [
+        "Dolor lumbar crónico (> 6 semanas - 3 meses) con ritmo inflamatorio (criterios ASAS ≥ 4/5: inicio < 40-45 años, inicio insidioso, mejoría con ejercicio, no mejoría con reposo, dolor nocturno 2ª mitad noche)",
+        "Rigidez matinal prolongada (> 45 - 60 minutos) o dolor glúteo alternante",
+        "Elevación de reactantes de fase aguda (VSG / PCR) o sospecha de espondiloartritis axial / polimialgia reumática / artropatía inflamatoria",
+        "Antecedentes personales o familiares de psoriasis, uveítis o enfermedad inflamatoria intestinal con lumbalgia inflamatoria"
+      ],
+      "required_tests_before_or_at_referral": [
+        "Analítica sanguínea completa: Hemograma, VSG, PCR, bioquímica básica (perfil hepático/renal/fosfatasa alcalina/calcio) y HLA-B27 (según protocolo territorial)",
+        "Radiografía simple anteroposterior de pelvis / articulaciones sacroilíacas (y columna lumbar/dorsal si sospecha sindesmofitos)",
+        "RM de articulaciones sacroilíacas (si Rx normal y alta sospecha clínica de espondiloartritis axial no radiográfica, según protocolo local)"
+      ]
+    },
+    {
+      "service_id": "CLINICA_DOLOR",
+      "service_name": "Clínica / Unidad del Dolor (Abordaje Dolor Crónico No Oncológico CatSalut)",
+      "priority": "Ordinaria / Preferente según refractariedad",
+      "clinical_criteria": [
+        "Dolor lumbar o lumbociático crónico (> 3-6 meses) intenso y refractario (EVA > 6/10 persistente) tras haber agotado tratamiento farmacológico escalonado, medidas activas/FisioAPiC y/o SR",
+        "Dolor neuropático crónico complejo o síndrome de cirugía fallida de espalda sin indicación quirúrgica actual",
+        "Candidato a técnicas intervencionistas diagnósticas o terapéuticas (bloqueos facetarios, epidurales, radiofrecuencia) o optimización analgésica compleja (desescalada/rotación de opioides)"
+      ],
+      "required_tests_before_or_at_referral": [
+        "RMN lumbar actualizada (para descartar causa quirúrgica urgente y guiar posibles técnicas intervencionistas)",
+        "Informe estructurado en curso clínico con: tipología del dolor (nociceptivo / neuropático / mixt), pauta analgésica probada (dosis, duración y respuesta/intolerancia), tratamientos rehabilitadores realizados y escalas basales (EVA, Roland-Morris/Oswestry, cribado psicosocial)",
+        "Descarte explícito de bandera roja activa o indicación quirúrgica urgente por COT/Raquis"
+      ]
+    }
+  ],
+  "return_criteria_and_communication_protocol": {
+    "zero_silent_discharges": "Obligatorio registro clínico en HCI / Gavina / eCAP en toda primera visita, consultoría o ICSP/TeleCOT con: diagnóstico establecido, respuesta a tratamientos, recomendación terapéutica, plan de seguimiento en AP y recomendación médica sobre IT.",
+    "fisioapic_reentry_rules": {
+      "from_sr_cot": "SÍ en patología crónica mecánica estabilizada (lumbalgia crónica, artrosi) que cumpla TODOS los baremos grupals como mantenimiento/prevención terciaria (sin repetir grupo en < 1 año). NO en altas 'por agotamiento de sesiones' que mantengan alta complejidad (la consulta 9C no sustituye al SR).",
+      "from_reuma": "SÍ solo si se confirma patología mecánica/degenerativa simple sin actividad inflamatoria ni fracturas. NO en reumatismos inflamatorios activos (M45, 11-16 pts), polimialgia o fracturas osteoporóticas (9-17 pts) -> tributarios de SR.",
+      "from_pain_clinic": "SÍ solo si el dolor mecánico queda controlado y estabilizado (EVA ≤ 6/10), sin clínica radicular activa y cumple prueba de suelo + EuroQoL-5D. NO en dolor refractario EVA > 6/10 o sensibilización central descompensada (abordaje multidisciplinar AP: MF, RBEC/Salud Mental, Trabajo Social o SR individual)."
+    },
+    "anti_nocebo_unified_discourse": [
+      {
+        "domain": "Imagen y etiquetas",
+        "avoid": "Pedir Rx/RM precoz (<6 sem) sin red flags; decir 'columna destrozada', 'hueso contra hueso', 'disc desgastado'.",
+        "unified_message": "No hace falta imagen precoz sin signos de alarma. Los cambios degenerativos son habituales con la edad ('canas interiores') y no impiden recuperar función."
+      },
+      {
+        "domain": "Dolor y movimiento",
+        "avoid": "Recomendar reposo en cama; 'si duele no te muevas que lo empeorarás'.",
+        "unified_message": "En dolor persistente, dolor no equivale a daño tisular. Mantenerse activo es más seguro que el reposo; dosificar cargas en brotes."
+      },
+      {
+        "domain": "Activo vs pasivo",
+        "avoid": "Prometer cura con máquinas/masajes/fajas; desautorizar el trabajo grupal.",
+        "unified_message": "El tratamiento con mayor evidencia es educación sanitaria + ejercicio terapéutico activo adaptado. No recomendar fajas ni tracciones."
+      },
+      {
+        "domain": "Fármacos y cirugía",
+        "avoid": "SYSADOA (condroprotectors), mantener opioides sin mejora funcional o crear expectativas quirúrgicas precoces.",
+        "unified_message": "Analgesia escalonada y temporal con reevaluación periódica (retirar opioides si no hay mejora funcional). Cirugía reservada tras agotar vía conservadora."
+      }
+    ]
+  }
+}
