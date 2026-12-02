@@ -1,0 +1,1784 @@
+{
+  "metadata": {
+    "title": "Base de Conocimiento Clínico: Cribado, Estratificación y Complejidad del Dolor Lumbar (CIM-10 + CIF + SBST + RMDQ)",
+    "version": "2.0.0",
+    "last_updated": "2026-12-01",
+    "language": "es-ES",
+    "description": "Base de datos JSON relacional y motor de reglas para aplicación de cribado clínico de dolor lumbar desde cero (Antigravity/GitHub). Integra algoritmo secuencial de 6 fases, cuestionarios literales STarT Back (9 ítems) y Roland-Morris (24 ítems), codificación CIM-10, Core Set CIF de la OMS, motor de cálculo de complejidad resultante y bibliografía científica contrastada.",
+    "target_setting": "Atención Primaria y Comunitaria (CAP) y Fisioterapia Musculoesquelética",
+    "disclaimer": "Herramienta de soporte a la decisión clínica. Ninguna prueba, bandera roja o clúster debe interpretarse de manera aislada ni sustituir el juicio clínico profesional."
+  },
+  "epidemiology": {
+    "global_burden": {
+      "affected_population_2021": "628.8 millones de personas (GBD 2021)",
+      "incident_cases_2021": "266.9 millones de casos anuales",
+      "dalys_2021": "70.2 millones de años de vida ajustados por discapacidad",
+      "primary_metric": "Principal causa de años vividos con discapacidad (YLDs) a nivel mundial",
+      "lifetime_prevalence": "60% - 80%",
+      "peak_incidence_age": "35 - 55 años",
+      "european_prevalence": "25% - 45%",
+      "spain_6_month_prevalence": "44.8%",
+      "spain_chronic_prevalence": "7.7%",
+      "economic_impact_gdp": "1.7% - 2.1% del PIB europeo"
+    },
+    "modifiable_risk_factors": [
+      {
+        "id": "rf_occ",
+        "factor": "Riesgo ergonómico ocupacional (cargas, vibraciones, posturas forzadas)",
+        "attributable_burden": "22.1%"
+      },
+      {
+        "id": "rf_smk",
+        "factor": "Tabaquismo (vasoconstricción discal y amplificación del dolor)",
+        "attributable_burden": "12.3%"
+      },
+      {
+        "id": "rf_bmi",
+        "factor": "Exceso de peso / Alto IMC (carga mecánica y estado proinflamatorio)",
+        "attributable_burden": "11.7%"
+      },
+      {
+        "id": "rf_sed",
+        "factor": "Sedentarismo y baja actividad física",
+        "attributable_burden": "Significativo"
+      },
+      {
+        "id": "rf_psy",
+        "factor": "Factores psicosociales (estrés, ansiedad, depresión, baja satisfacción laboral)",
+        "attributable_burden": "Predictor principal de cronificación"
+      }
+    ],
+    "clinical_distribution": {
+      "non_specific_lbp": {
+        "percentage": "90%",
+        "subtypes": [
+          {
+            "type": "Mecánico puro",
+            "percentage": "70% del inespecífico"
+          },
+          {
+            "type": "No mecánico / Nociplástico",
+            "percentage": "30% del inespecífico"
+          }
+        ]
+      },
+      "specific_lbp": {
+        "percentage": "10%",
+        "subtypes": [
+          {
+            "type": "Radiculopatía / Estenosis de canal",
+            "percentage": "5% - 10%"
+          },
+          {
+            "type": "Patología orgánica grave (Banderas Rojas)",
+            "percentage": "<1% - 2%"
+          }
+        ]
+      }
+    },
+    "imaging_guidelines": {
+      "routine_imaging_recommended": false,
+      "evidence_grade": "Recomendación Grado A en contra de imagen rutinaria en lumbalgia no complicada",
+      "asymptomatic_findings_rate": "80% - 90% (hallazgos incidentales propios de la edad / 'canas interiores')",
+      "nocebo_risk": "Alto (incrementa ansiedad, catastrofismo, bajas laborales, costes e intervencionismo quirúrgico sin mejorar dolor ni función)",
+      "prioritized_imaging_protocol": [
+        {
+          "scenario": "Lumbalgia no complicada sin signos de alarma",
+          "recommended_test": "Ninguna prueba de imagen"
+        },
+        {
+          "scenario": "Sospecha de Síndrome de Cauda Equina o déficit motor severo/progresivo",
+          "recommended_test": "RM lumbar urgente (<24-48h)"
+        },
+        {
+          "scenario": "Sospecha de cáncer, infección vertebral o inmunosupresión",
+          "recommended_test": "RM lumbar preferente/urgente + Analítica"
+        },
+        {
+          "scenario": "Trauma menor, osteoporosis, corticoides prolongados o edad >70 años",
+          "recommended_test": "Rx simple inicial; valorar TC o RM si persiste sospecha"
+        },
+        {
+          "scenario": "Radiculopatía o estenosis de canal con claudicación neurógena persistente",
+          "recommended_test": "RM lumbar (valorar EMG si duda neurofisiológica)"
+        },
+        {
+          "scenario": "Cirugía previa de columna lumbar",
+          "recommended_test": "Rx simple / RM con contraste según indicación"
+        },
+        {
+          "scenario": "Fracaso terapéutico tras >6 semanas con sospecha específica",
+          "recommended_test": "Reevaluación clínica y prueba dirigida según sospecha"
+        }
+      ]
+    }
+  },
+  "screening_algorithm": [
+    {
+      "phase_id": "PHASE_1",
+      "order": 1,
+      "name": "Puerta de Seguridad: Banderas Rojas y Patología Orgánica Grave",
+      "objective": "Descartar patología espinal grave (<1-2%) y causas extrarraquídeas (viscerales/vasculares). Cualquier alerta crítica detiene el flujo mecánico.",
+      "categories": [
+        {
+          "category_id": "CAUDA_EQUINA",
+          "pathology": "Síndrome de Cauda Equina (Urgencia Quirúrgica <24-48h)",
+          "mapped_cim10": [
+            "G83.4"
+          ],
+          "items": [
+            {
+              "id": "rf_ce_1",
+              "question": "¿Presenta alteración reciente (≤14 días) del control de esfínteres (retención urinaria o incontinencia urinaria/fecal)?",
+              "weight": "CRITICAL",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_ce_2",
+              "question": "¿Nota acorchamiento o pérdida de sensibilidad en zona perineal/genital ('anestesia en silla de montar')?",
+              "weight": "CRITICAL",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_ce_3",
+              "question": "¿Presenta disfunción sexual de aparición brusca o debilidad severa/progresiva en ambas piernas?",
+              "weight": "CRITICAL",
+              "input_type": "boolean"
+            }
+          ]
+        },
+        {
+          "category_id": "NEOPLASIA",
+          "pathology": "Sospecha de Neoplasia / Metástasis Vertebral",
+          "mapped_cim10": [
+            "C79.51"
+          ],
+          "items": [
+            {
+              "id": "rf_ca_1",
+              "question": "¿Tiene antecedentes personales de cáncer (especialmente mama, próstata, pulmón, riñón o tiroides)?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_ca_2",
+              "question": "¿Ha sufrido pérdida de peso inexplicable (>5-10% en 6 meses) o síndrome constitucional?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_ca_3",
+              "question": "¿Es un dolor constante, progresivo, que no cede con reposo/cambios posturales y despierta por la noche?",
+              "weight": "MODERATE",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_ca_4",
+              "question": "Edad >50 años con primer episodio atípico sin causa mecánica clara",
+              "weight": "LOW_ISOLATED",
+              "input_type": "boolean"
+            }
+          ]
+        },
+        {
+          "category_id": "INFECTION",
+          "pathology": "Infección Vertebral (Espondilodiscitis / Absceso Epidural)",
+          "mapped_cim10": [
+            "M46.47",
+            "M46.26"
+          ],
+          "items": [
+            {
+              "id": "rf_in_1",
+              "question": "¿Presenta fiebre (>38°C), escalofríos, sudoración nocturna o malestar general marcado?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_in_2",
+              "question": "¿Presenta inmunosupresión, uso de drogas vía parenteral o infección bacteriana reciente (urinaria, cutánea, dental, quirúrgica)?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            }
+          ]
+        },
+        {
+          "category_id": "FRACTURE",
+          "pathology": "Fractura Vertebral",
+          "mapped_cim10": [
+            "M80.08",
+            "S32.0"
+          ],
+          "items": [
+            {
+              "id": "rf_fr_1",
+              "question": "¿Ha sufrido traumatismo de alta energía reciente (accidente de tráfico, caída de altura)?",
+              "weight": "CRITICAL",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_fr_2",
+              "question": "¿Tiene osteoporosis diagnosticada, uso prolongado de corticoides sistémicos o edad avanzada (>65 h / >70-75 m) tras trauma menor?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            }
+          ]
+        },
+        {
+          "category_id": "VISCERAL_VASCULAR",
+          "pathology": "Origen Extrarraquídeo (Vascular / Visceral / Urológico)",
+          "mapped_cim10": [
+            "N20.0",
+            "I71.4"
+          ],
+          "items": [
+            {
+              "id": "rf_vv_1",
+              "question": "¿Dolor pulsátil abdominal, hipotensión o sospecha de aneurisma aórtico abdominal (varón >60 años, fumador/HTA)?",
+              "weight": "CRITICAL",
+              "input_type": "boolean"
+            },
+            {
+              "id": "rf_vv_2",
+              "question": "¿Síntomas urológicos/viscerales acompañantes (hematuria, disuria, cólico renal/litiasis, dolor desvinculado de la carga mecánica)?",
+              "weight": "HIGH",
+              "input_type": "boolean"
+            }
+          ]
+        }
+      ],
+      "action_if_positive": "DETENER_FLUJO_MECANICO_DERIVACION_URGENTE_O_ESPECIFICA"
+    },
+    {
+      "phase_id": "PHASE_2",
+      "order": 2,
+      "name": "Cribado de Compromiso Neural, Radiculopatía y Estenosis",
+      "objective": "Diferenciar dolor radicular/radiculopatía objetivable (L4, L5, S1) y estenosis de canal del dolor somático referido o pseudorradicular.",
+      "differential_definitions": {
+        "lumbociatica_radiculopatia": "Compresión/afectación de raíz nerviosa (L4, L5, S1) con dolor irradiado por debajo de la rodilla y déficits motores, sensitivos o de reflejos.",
+        "lumbociatalgia_dolor_radicular": "Dolor irradiado a miembro inferior siguiendo trayecto radicular sin déficit motor ni sensitivo objetivable.",
+        "dolor_pseudorradicular": "Dolor referido a glúteo o muslo sin lesión radicular (origen facetario, sacroilíaco o miofascial/síndrome piriforme)."
+      },
+      "hancock_rule": {
+        "criteria": [
+          {
+            "id": "han_1",
+            "label": "Dolor radicular unilateral en pierna (habitualmente por debajo de la rodilla)"
+          },
+          {
+            "id": "han_2",
+            "label": "Hipoestesia o parestesia en distribución dermatómica (L4, L5 o S1)"
+          },
+          {
+            "id": "han_3",
+            "label": "Reflejo osteotendinoso disminuido o ausente (Rotuliano L4 / Aquíleo S1)"
+          },
+          {
+            "id": "han_4",
+            "label": "Debilidad en miotoma (L4 extensión rodilla, L5 dorsiflexión primer dedo/tobillo, S1 flexión plantar)"
+          }
+        ],
+        "cutoff": "≥ 3 de 4 signos positivos confirma radiculopatía (Especificidad: 90% L4, 83% L5, 94% S1)."
+      },
+      "neurodynamic_tests": [
+        {
+          "id": "nd_slr",
+          "name": "Test de Lasègue (Straight Leg Raise - SLR)",
+          "target": "Tensión radicular L5-S1"
+        },
+        {
+          "id": "nd_cslr",
+          "name": "Lasègue Cruzado (Crossed SLR)",
+          "target": "Alta especificidad de hernia discal compresiva"
+        },
+        {
+          "id": "nd_slump",
+          "name": "Slump Test",
+          "target": "Mecanosensibilidad dural global con diferenciación cervical"
+        },
+        {
+          "id": "nd_fnst",
+          "name": "Femoral Nerve Stretch Test (Lasègue invertido)",
+          "target": "Radiculopatía lumbar alta (L2-L4)"
+        },
+        {
+          "id": "nd_valsalva",
+          "name": "Maniobra de Valsalva / Signo de Déjerine",
+          "target": "Lesión ocupante de espacio intratecal/discal"
+        }
+      ],
+      "spinal_stenosis_screening": {
+        "shopping_cart_sign": "Alivio claro de síntomas al inclinar el tronco en flexión anterior (ej. apoyado en carrito de compra) y empeoramiento en extensión/marcha (claudicación neurógena).",
+        "cook_prediction_rule_5_items": [
+          "Síntomas bilaterales",
+          "Dolor en pierna mayor que en espalda",
+          "Dolor durante la marcha o bipedestación",
+          "Alivio del dolor al sentarse",
+          "Edad > 48 años"
+        ],
+        "cutoff": "≥ 4 de 5 ítems orienta fuertemente a estenosis de canal lumbar."
+      }
+    },
+    {
+      "phase_id": "PHASE_3",
+      "order": 3,
+      "name": "Cribado de Ritmo Inflamatorio Sistémico (ASAS) vs Inflamación Local",
+      "objective": "Detectar Espondiloartritis Axial sistémica (derivación a Reumatología) y diferenciarla de fenotipos mecánico-inflamatorios locales ('Sopa Química').",
+      "systemic_inflammatory_asas": {
+        "precondition": "Dolor lumbar crónico (> 3 meses)",
+        "criteria": [
+          {
+            "id": "asas_1",
+            "parameter": "Edad de inicio < 40 - 45 años"
+          },
+          {
+            "id": "asas_2",
+            "parameter": "Inicio insidioso (progresivo, sin desencadenante mecánico claro)"
+          },
+          {
+            "id": "asas_3",
+            "parameter": "Mejoría del dolor con el ejercicio o movimiento"
+          },
+          {
+            "id": "asas_4",
+            "parameter": "No mejoría con el reposo"
+          },
+          {
+            "id": "asas_5",
+            "parameter": "Dolor nocturno (segunda mitad de la noche) que mejora al levantarse"
+          }
+        ],
+        "additional_markers": [
+          "Rigidez matinal prolongada (> 30 - 60 minutos)",
+          "Dolor glúteo alternante",
+          "Buena respuesta rápida a AINEs",
+          "Antecedentes de uveítis, psoriasis, EII o historia familiar"
+        ],
+        "cutoff_rule": "Positivo si cumple ≥ 4 de 5 criterios ASAS.",
+        "metrology_index": "BASMI (rotación cervical, trago-pared, flexión lateral, Schöber modificado, distancia intermaleolar; 0-10).",
+        "action_if_positive": "DERIVACIÓN_REUMATOLOGÍA + Analítica (VSG, PCR, HLA-B27) + Radiografía/RM sacroilíacas"
+      },
+      "local_inflammatory_phenotypes": [
+        {
+          "id": "MODIC_1",
+          "name": "Fenotipo A: Cambios Modic Tipo 1 (Edema Óseo Vertebral)",
+          "clinical_pattern": "Dolor lumbar sordo, profundo, alta irritabilidad, empeoramiento severo al girarse en la cama por la noche y rigidez matinal local.",
+          "therapeutic_note": "Evitar terapia manual agresiva en brote agudo; valorar AINEs de absorción rápida (bajo criterio médico) y carga muy dosificada."
+        },
+        {
+          "id": "HIZ_ANNULAR_TEAR",
+          "name": "Fenotipo B: Fisura Anular Activa (HIZ)",
+          "clinical_pattern": "Intolerancia severa a la sedestación y flexión que alivia rápidamente al ponerse de pie o caminar suavemente (efecto bomba hidráulica).",
+          "therapeutic_note": "Evitar provocación repetida; priorizar higiene de carga, descargas posturales y ejercicio de bombeo suave."
+        }
+      ]
+    },
+    {
+      "phase_id": "PHASE_4",
+      "order": 4,
+      "name": "Filtro 'Gatekeeper' Biopsicosocial, Laboral y Pronóstico",
+      "objective": "Evaluar carga psicosocial y barreras laborales ANTES de la exploración biomecánica exhaustiva para evitar falsos positivos por miedo/hiperalgesia.",
+      "flags_taxonomy": {
+        "yellow_flags": {
+          "domain": "Psicológico y Conductual",
+          "items": [
+            "Kinesiofobia (miedo al movimiento)",
+            "Catastrofismo",
+            "Creencias biomédicas erróneas ('espalda rota/desgastada')",
+            "Baja autoeficacia",
+            "Locus de control externo"
+          ]
+        },
+        "orange_flags": {
+          "domain": "Psiquiátrico / Estado de Ánimo",
+          "items": [
+            "Depresión mayor",
+            "Trastorno de ansiedad severo",
+            "Distimia persistente"
+          ]
+        },
+        "blue_flags": {
+          "domain": "Percepción Laboral Subjetiva",
+          "items": [
+            "Insatisfacción laboral",
+            "Percepción de altas exigencias físicas",
+            "Estrés laboral",
+            "Falta de apoyo de superiores o compañeros"
+          ]
+        },
+        "black_flags": {
+          "domain": "Contexto Laboral Objetivo e Institucional",
+          "items": [
+            "Litigios activos",
+            "Disputas con mutuas/aseguradoras",
+            "Reclamaciones de incapacidad",
+            "Imposibilidad estructural de adaptar el puesto"
+          ]
+        }
+      },
+      "rapid_verbal_microscreening": [
+        {
+          "id": "mv_yellow",
+          "flag": "Amarilla (Kinesiofobia)",
+          "question": "Del 0 al 10, ¿qué miedo tiene de que el movimiento le dañe más la espalda?",
+          "scale": "0-10",
+          "alert_threshold": 7
+        },
+        {
+          "id": "mv_blue_black",
+          "flag": "Azul/Negra (Laboral)",
+          "question": "¿Cuánto interfiere este dolor en su puesto de trabajo actual o en sus planes de volver a trabajar?",
+          "scale": "0-10",
+          "alert_threshold": 7
+        },
+        {
+          "id": "mv_orange",
+          "flag": "Naranja (Ánimo)",
+          "question": "¿Se ha sentido muy desanimado/a, triste o sin ganas de hacer cosas debido al dolor últimamente?",
+          "scale": "boolean"
+        }
+      ],
+      "gifford_abcdefw_model": [
+        {
+          "letter": "A",
+          "factor": "Attitudes (Actitudes frente al dolor)"
+        },
+        {
+          "letter": "B",
+          "factor": "Beliefs (Creencias sobre daño estructural)"
+        },
+        {
+          "letter": "C",
+          "factor": "Compensations (Bajas prolongadas, compensaciones, litigios)"
+        },
+        {
+          "letter": "D",
+          "factor": "Diagnosis (Iatrogenia de diagnósticos previos o informes de RM)"
+        },
+        {
+          "letter": "E",
+          "factor": "Emotions (Ansiedad, miedo, frustración, tristeza)"
+        },
+        {
+          "letter": "F",
+          "factor": "Family (Sobreprotección o falta de apoyo familiar)"
+        },
+        {
+          "letter": "W",
+          "factor": "Work (Insatisfacción, estrés o conflicto laboral)"
+        }
+      ],
+      "pddm_model_domains": [
+        "Factores nociceptivos",
+        "Factores de disfunción del sistema nervioso",
+        "Factores de comorbilidad",
+        "Factores cognitivo-emocionales",
+        "Factores contextuales y socio-ambientales"
+      ],
+      "projecte_it_routing": {
+        "manageable_flags_pathway": "Si existen banderas amarillas secundarias al episodio -> Derivación preferente a Fisioterapia (<7 días) para educación y exposición gradual.",
+        "exclusion_high_complexity_pathway": "Si existe conflicto laboral explícito, litigio activo o trastorno psiquiátrico/psicosocial severo no asociado primariamente a la mecánica -> Excluir de abordaje puramente mecánico y derivar a Intervención Biopsicosocial Intensiva (RBEC / Salud Mental / Unidad Multidisciplinar)."
+      },
+      "communication_tool": {
+        "name": "Metáfora del Vaso (Capacidad vs. Demanda)",
+        "script": "El dolor no significa que la espalda esté rota, sino que el vaso se ha desbordado. El agua representa todas las demandas (carga física, estrés, mal sueño, miedo). La educación vacía agua del vaso y el ejercicio progresivo hace el vaso más grande."
+      }
+    },
+    {
+      "phase_id": "PHASE_5",
+      "order": 5,
+      "name": "Anamnesis Dirigida (ALÍCIA) y Subclasificación Física Mecánica",
+      "objective": "Si el filtro Gatekeeper permite exploración física y se descarta patología grave/sistémica, perfilar la dominancia funcional y el diagnóstico diferencial.",
+      "anamnesis_alicia": [
+        {
+          "letter": "A",
+          "label": "Aparición",
+          "details": "Tiempo de evolución (Agudo <6 sem, Subagudo 6-12 sem, Crónico >12 sem) y mecanismo desencadenante."
+        },
+        {
+          "letter": "L",
+          "label": "Localización",
+          "details": "Focal, en barra lumbar, unilateral (Punto de Fortin), glútea o extremidad."
+        },
+        {
+          "letter": "I",
+          "label": "Intensidad",
+          "details": "Escala EVA / NRS (0-10) actual, mínima y máxima."
+        },
+        {
+          "letter": "C",
+          "label": "Características",
+          "details": "Mecánico, sordo, punzante, quemante, descarga eléctrica, opresivo."
+        },
+        {
+          "letter": "I",
+          "label": "Irradiación",
+          "details": "Local vs referido hasta rodilla vs irradiado por debajo de rodilla/pie."
+        },
+        {
+          "letter": "A",
+          "label": "Alivio y Agravamiento",
+          "details": "Respuesta a sedestación, bipedestación, marcha, flexión, extensión y reposo."
+        }
+      ],
+      "baseline_physical_exam": [
+        {
+          "step": "Inspección",
+          "items": [
+            "Alineación postural y dismetrías (>20 mm relevantes)",
+            "Signo de Adam (escoliosis)",
+            "Observación de marcha y lateral shift",
+            "Descarte de lesiones cutáneas (Herpes Zóster)"
+          ]
+        },
+        {
+          "step": "Palpación",
+          "items": [
+            "Apófisis espinosas L1-S1 y signo del escalón (Low Midline Sill Sign / espondilolistesis)",
+            "Punto de Fortin (bajo EIPS)",
+            "Musculatura paravertebral y glútea"
+          ]
+        },
+        {
+          "step": "Movilidad",
+          "items": [
+            "ROM activo (flexión, extensión, inclinaciones)",
+            "Test de Schöber modificado / Wolfson (normal incremento >5 cm)",
+            "Distancia trago-pared (<15 cm)"
+          ]
+        }
+      ],
+      "mechanical_subclassification_profiles": [
+        {
+          "profile_id": "FACET",
+          "name": "Perfil Facetario (Sobrecarga Posterior)",
+          "clinical_pattern": "Dolor paravertebral unilateral/bilateral que empeora en extensión, bipedestación prolongada o rotación ipsilateral y alivia en flexión.",
+          "key_tests": [
+            "Test de Kemp (extensión + rotación ipsilateral)",
+            "Criterios de Revel (7 ítems)"
+          ],
+          "treatment_focus": "Terapia manual moduladora, ejercicios de movilidad en flexión y control de carga en extensión."
+        },
+        {
+          "profile_id": "SACROILIAC",
+          "name": "Perfil Sacroilíaco (ASI)",
+          "clinical_pattern": "Dolor focalizado bajo la EIPS (Punto de Fortin), agravado en cargas asimétricas (subir escaleras, girar en cama, entrar/salir del coche).",
+          "key_tests": [
+            "Clúster de Laslett (5 tests): Distracción anterior, Compresión posterior, Thigh Thrust, Sacral Thrust, Gaenslen",
+            "Regla: Tras descartar centralización discal, ≥3/5 (o ≥2/4 sin Gaenslen) positivos (Sensibilidad 91%, Especificidad 78%; alto valor para descartar si es negativo)",
+            "Test de Gillet y Test de Yeoman (complementarios)"
+          ],
+          "treatment_focus": "Estabilización pélvica, fuerza glútea/core y progresión de cargas asimétricas."
+        },
+        {
+          "profile_id": "MOTOR_CONTROL",
+          "name": "Perfil de Disfunción de Control Motor / Inestabilidad Funcional",
+          "clinical_pattern": "Sensación de enganche ('catching'), 'clunking', movimientos aberrantes en transiciones posturales y fatiga precoz.",
+          "key_tests": [
+            "Batería de Luomajoki (6 pruebas, Kappa >0.6): 1) Lazo del camarero (Waiter's bow), 2) Inclinación pélvica posterior, 3) Postura monopodal (Single-leg stance), 4) Extensión de rodilla sentado, 5) Balanceo en cuadrupedia adelante/atrás, 6) Flexión de rodilla en prono",
+            "Test de Inestabilidad en Prono de Hicks",
+            "Test de resistencia de Biering-Sørensen (referencia fatiga <176 s en hombres)"
+          ],
+          "treatment_focus": "Reeducación del control motor lumbopélvico, coordinación profunda y estabilización dinámica."
+        },
+        {
+          "profile_id": "MYOFASCIAL",
+          "name": "Perfil Miofascial / Sinergia Glúteo-Lumbar",
+          "clinical_pattern": "Dolor sordo o tirante tras posturas mantenidas o isometría prolongada; dolor pseudorradicular glúteo.",
+          "key_tests": [
+            "Test de Pace / FAIR (síndrome glúteo profundo / piriforme)",
+            "Signo de Trendelenburg",
+            "Evaluación de sinergia glúteo-lumbar (Puente)",
+            "Palpación de bandas tensas"
+          ],
+          "treatment_focus": "Ejercicio aeróbico, fortalecimiento glúteo y descarga/movilización progresiva."
+        }
+      ],
+      "hip_differential_tests": [
+        {
+          "test": "Maniobra de FABER / Patrick",
+          "interpretation": "Dolor anterior/inguinal orienta a cadera; dolor posterior orienta a ASI."
+        },
+        {
+          "test": "Maniobra de FADIR",
+          "interpretation": "Pinzamiento femoroacetabular / patología intraarticular de cadera."
+        },
+        {
+          "test": "Log Roll",
+          "interpretation": "Irritabilidad articular coxofemoral."
+        },
+        {
+          "test": "Test de Menell (3 fases)",
+          "interpretation": "Diferenciación secuencial cadera vs ASI vs lumbar."
+        }
+      ]
+    },
+    {
+      "phase_id": "PHASE_6",
+      "order": 6,
+      "name": "Fenotipado Transversal del Dolor (BACPAP) y Prescripción Estratificada",
+      "objective": "Determinar el mecanismo neurofisiológico predominante y la irritabilidad para dosificar la intervención.",
+      "bacpap_phenotypes": [
+        {
+          "id": "NOCICEPTIVE",
+          "name": "Nociceptivo Somático",
+          "criteria": "Dolor localizado o referido proporcional a la carga mecánica, comportamiento predecible de alivio/agravamiento, sin signos neuropáticos.",
+          "dosage_strategy": "Progresión objetiva basada en rendimiento (carga, series, tiempo bajo tensión) respetando ventana de síntomas aceptable."
+        },
+        {
+          "id": "NEUROPATHIC",
+          "name": "Neuropático Periférico",
+          "criteria": "Distribución dermatómica concordante, dolor quemante/descarga eléctrica/parestesias, signos neurológicos o neurodinámicos positivos.",
+          "dosage_strategy": "Neurodinamia dosificada (deslizamientos suaves sin provocar brotes), control de irritabilidad y seguimiento de fuerza/sensibilidad."
+        },
+        {
+          "id": "NOCIPLASTIC",
+          "name": "Nociplástico (Sensibilización Central)",
+          "criteria": "Dolor desproporcionado, difuso, errático, alodinia/hiperalgesia secundaria (umbrales de dolor a la presión - PPT bajos locales y distales, alteración discriminación de 2 puntos), fatiga, alteración del sueño y carga psicosocial.",
+          "dosage_strategy": "Progresión contingente al tiempo (no al dolor) con pequeños incrementos preestablecidos, PNE, CFT, higiene del sueño y exposición gradual."
+        },
+        {
+          "id": "MIXED",
+          "name": "Fenotipo Mixto",
+          "criteria": "Coexistencia de mecanismos nociceptivo, neuropático y/o nociplástico.",
+          "dosage_strategy": "Priorizar el mecanismo dominante y la irritabilidad basal (alta, moderada o baja)."
+        }
+      ],
+      "treatment_by_evolution": {
+        "acute_0_6_weeks": [
+          "Tranquilizar y educar sobre curso benigno y autolimitado",
+          "Evitar reposo en cama y mantener actividad diaria y laboral (Grado A)",
+          "Fármacos solo si precisos a demanda (AINE dosis mínima eficaz, tiempo limitado)",
+          "Evitar imagen innecesaria y lenguaje iatrogénico/nocebo"
+        ],
+        "subacute_chronic_over_6_weeks": [
+          "Ejercicio terapéutico estructurado y progresivo (Mecanotransducción / Principio SAID)",
+          "Educación en Neurociencia del Dolor (PNE) y Metáfora del Vaso",
+          "Terapia Cognitivo-Funcional (CFT) en perfiles con miedo-evitación o alta carga psicosocial",
+          "Monitorización longitudinal con RMDQ (MCID 2-3 pts), EVA/NRS y estado laboral"
+        ]
+      }
+    }
+  ],
+  "standardized_questionnaires": {
+    "start_back_screening_tool": {
+      "id": "SBST",
+      "name": "Keele STarT Back Screening Tool (Versión Española Validada)",
+      "purpose": "Estratificación pronóstica del riesgo de cronificación y discapacidad en Atención Primaria.",
+      "reference_timeframe": "Pensando en las últimas 2 semanas",
+      "total_items": 9,
+      "items": [
+        {
+          "number": 1,
+          "subscale": "physical",
+          "text": "Mi dolor de espalda se ha extendido hacia abajo por una o ambas piernas en algún momento en las últimas 2 semanas.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "subscale": "physical",
+          "text": "He tenido dolor en el hombro o en el cuello en algún momento en las últimas 2 semanas.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "subscale": "physical",
+          "text": "Solo he caminado distancias cortas debido a mi dolor de espalda.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "subscale": "physical",
+          "text": "En las últimas 2 semanas, me he vestido más despacio de lo habitual debido al dolor de espalda.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "subscale": "psychosocial",
+          "text": "No es realmente seguro que una persona en mi situación sea físicamente activa.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "subscale": "psychosocial",
+          "text": "He tenido pensamientos de preocupación durante mucho tiempo.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "subscale": "psychosocial",
+          "text": "Siento que mi dolor de espalda es terrible y pienso que nunca va a mejorar.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "subscale": "psychosocial",
+          "text": "En general, no he disfrutado de todas las cosas de las que solía disfrutar.",
+          "response_type": "binary",
+          "options": [
+            {
+              "label": "En desacuerdo",
+              "score": 0
+            },
+            {
+              "label": "De acuerdo",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "subscale": "psychosocial",
+          "text": "En general, ¿cuánto le ha molestado su dolor de espalda en las últimas 2 semanas?",
+          "response_type": "likert_5",
+          "options": [
+            {
+              "label": "Nada",
+              "score": 0
+            },
+            {
+              "label": "Un poco",
+              "score": 0
+            },
+            {
+              "label": "Moderadamente",
+              "score": 0
+            },
+            {
+              "label": "Mucho",
+              "score": 1
+            },
+            {
+              "label": "Muchísimo",
+              "score": 1
+            }
+          ]
+        }
+      ],
+      "scoring_logic": {
+        "total_score_formula": "sum(item_1 .. item_9)",
+        "total_score_range": [
+          0,
+          9
+        ],
+        "psychosocial_subscore_formula": "sum(item_5 .. item_9)",
+        "psychosocial_subscore_range": [
+          0,
+          5
+        ],
+        "risk_strata": [
+          {
+            "level": "LOW",
+            "label": "Riesgo Bajo",
+            "condition": "total_score <= 3",
+            "clinical_pathway": "Autogestión guiada en AP, educación para mantenerse activo, analgesia a demanda si precisa, evitar imagen y sobremedicalización."
+          },
+          {
+            "level": "MEDIUM",
+            "label": "Riesgo Medio",
+            "condition": "total_score >= 4 AND psychosocial_subscore <= 3",
+            "clinical_pathway": "Fisioterapia mecánica activa (progresión de carga, control motor, ejercicio terapéutico y educación)."
+          },
+          {
+            "level": "HIGH",
+            "label": "Riesgo Alto",
+            "condition": "total_score >= 4 AND psychosocial_subscore >= 4",
+            "clinical_pathway": "Abordaje biopsicosocial intensivo (fisioterapia psicológicamente informada / CFT / PNE / coordinación con RBEC o Psicología Clínica)."
+          }
+        ]
+      }
+    },
+    "roland_morris_disability_questionnaire": {
+      "id": "RMDQ",
+      "name": "Cuestionario de Incapacidad de Roland-Morris (Versión Española Validada - Kovacs et al.)",
+      "purpose": "Cuantificar la discapacidad funcional específica relacionada con el dolor lumbar en las actividades de la vida diaria.",
+      "instructions": "Marque únicamente las frases que describen su situación en el día de HOY debido a su dolor de espalda.",
+      "reference_timeframe": "Día de hoy",
+      "total_items": 24,
+      "response_type": "boolean_checkbox",
+      "score_per_checked_item": 1,
+      "items": [
+        {
+          "number": 1,
+          "text": "Me quedo en casa la mayor parte del tiempo por mi dolor de espalda.",
+          "linked_icf": [
+            "d460",
+            "d920"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Cambio de postura con frecuencia para intentar aliviar la espalda.",
+          "linked_icf": [
+            "d410",
+            "d415"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Debido a mi espalda, camino más lentamente de lo normal.",
+          "linked_icf": [
+            "d450"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Debido a mi espalda, no puedo hacer ninguna de las faenas que habitualmente hago en casa.",
+          "linked_icf": [
+            "d640"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Por mi espalda, uso el pasamanos para subir escaleras.",
+          "linked_icf": [
+            "d4551"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "A causa de mi espalda, debo acostarme más a menudo para descansar.",
+          "linked_icf": [
+            "d4150"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Debido a mi espalda, necesito agarrarme a algo para levantarme de los sillones o sofás.",
+          "linked_icf": [
+            "d4104"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Por culpa de mi espalda, pido a los demás que me hagan las cosas.",
+          "linked_icf": [
+            "e310",
+            "d640"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Me visto más lentamente de lo normal a causa de mi espalda.",
+          "linked_icf": [
+            "d540"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "A causa de mi espalda, solo me quedo de pie durante cortos períodos de tiempo.",
+          "linked_icf": [
+            "d4154"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "A causa de mi espalda, procuro evitar inclinarme o arrodillarme.",
+          "linked_icf": [
+            "d4102",
+            "d4105"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Me cuesta levantarme de una silla por culpa de mi espalda.",
+          "linked_icf": [
+            "d4104"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Me duele la espalda casi siempre.",
+          "linked_icf": [
+            "b28013"
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Me cuesta darme la vuelta en la cama por culpa de mi espalda.",
+          "linked_icf": [
+            "d4100"
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Debido a mi dolor de espalda, no tengo mucho apetito.",
+          "linked_icf": [
+            "b1302"
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Me cuesta ponerme los calcetines —o medias— por mi dolor de espalda.",
+          "linked_icf": [
+            "d540"
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Debido a mi dolor de espalda, tan solo ando distancias cortas.",
+          "linked_icf": [
+            "d4500"
+          ]
+        },
+        {
+          "number": 18,
+          "text": "Duermo peor debido a mi espalda.",
+          "linked_icf": [
+            "b134"
+          ]
+        },
+        {
+          "number": 19,
+          "text": "Por mi dolor de espalda, deben ayudarme a vestirme.",
+          "linked_icf": [
+            "d540",
+            "e310"
+          ]
+        },
+        {
+          "number": 20,
+          "text": "Estoy casi todo el día sentado a causa de mi espalda.",
+          "linked_icf": [
+            "d4153"
+          ]
+        },
+        {
+          "number": 21,
+          "text": "Evito hacer trabajos pesados en casa por culpa de mi espalda.",
+          "linked_icf": [
+            "d430",
+            "d640"
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Por mi dolor de espalda, estoy más irritable y de peor humor de lo normal.",
+          "linked_icf": [
+            "b152",
+            "d760"
+          ]
+        },
+        {
+          "number": 23,
+          "text": "A causa de mi espalda, subo las escaleras más lentamente de lo normal.",
+          "linked_icf": [
+            "d4551"
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Me quedo casi constantemente en la cama por mi espalda.",
+          "linked_icf": [
+            "d4150"
+          ]
+        }
+      ],
+      "scoring_logic": {
+        "total_score_formula": "count(checked_items)",
+        "range": [
+          0,
+          24
+        ],
+        "mcid_points": {
+          "clinical_practice": "2 a 3 puntos de cambio (Roland / Ostelo et al., 2008)",
+          "clinical_trials_conservative": "Hasta 5 puntos o 30% de reducción respecto al valor basal"
+        },
+        "severity_bands": [
+          {
+            "band": "MILD",
+            "label": "Discapacidad Leve / Mínima",
+            "min": 0,
+            "max": 8
+          },
+          {
+            "band": "MODERATE",
+            "label": "Discapacidad Moderada",
+            "min": 9,
+            "max": 16
+          },
+          {
+            "band": "SEVERE",
+            "label": "Discapacidad Severa / Alta",
+            "min": 17,
+            "max": 24
+          }
+        ]
+      }
+    },
+    "complementary_scales_reference": [
+      {
+        "id": "NRS_EVA",
+        "name": "Escala Numérica / Visual Analógica del Dolor",
+        "range": "0 - 10",
+        "mcid": "2 puntos o 30%"
+      },
+      {
+        "id": "ODI",
+        "name": "Índice de Discapacidad de Oswestry (Oswestry Disability Index)",
+        "range": "0% - 100%",
+        "mcid": "10 puntos porcentuales o 30%"
+      },
+      {
+        "id": "PCS",
+        "name": "Escala de Catastrofización del Dolor (Pain Catastrophizing Scale)",
+        "range": "0 - 52 (13 ítems)",
+        "cutoff_alert": "≥ 30 indica catastrofización elevada (no es diagnóstico aislado)"
+      },
+      {
+        "id": "EQ5D",
+        "name": "EuroQol EQ-5D",
+        "purpose": "Calidad de vida relacionada con la salud"
+      },
+      {
+        "id": "OMPSQ",
+        "name": "Örebro Musculoskeletal Pain Screening Questionnaire",
+        "purpose": "Riesgo de incapacidad laboral prolongada"
+      }
+    ]
+  },
+  "coding_systems": {
+    "cim10_catalog": [
+      {
+        "code": "M54.5",
+        "description": "Lumbago no especificado (Dolor lumbar inespecífico)",
+        "clinical_category": "NON_SPECIFIC",
+        "default_complexity_floor": "LOW"
+      },
+      {
+        "code": "M54.50",
+        "description": "Dolor lumbar bajo, no especificado",
+        "clinical_category": "NON_SPECIFIC",
+        "default_complexity_floor": "LOW"
+      },
+      {
+        "code": "M54.59",
+        "description": "Otro dolor lumbar (mecánico / miofascial / facetario inespecífico)",
+        "clinical_category": "NON_SPECIFIC",
+        "default_complexity_floor": "LOW"
+      },
+      {
+        "code": "M53.3",
+        "description": "Trastornos sacrococcígeos no clasificados bajo otro concepto (incluye disfunción ASI)",
+        "clinical_category": "MECHANICAL_SUBTYPE",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M54.16",
+        "description": "Radiculopatía, región lumbar",
+        "clinical_category": "RADICULAR",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M54.3",
+        "description": "Ciática (lumbociatalgia / dolor radicular)",
+        "clinical_category": "RADICULAR",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M54.4",
+        "description": "Lumbago con ciática",
+        "clinical_category": "RADICULAR",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M51.26",
+        "description": "Otro desplazamiento de disco intervertebral, región lumbar",
+        "clinical_category": "SPECIFIC_STRUCTURAL",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M51.16",
+        "description": "Trastornos de disco lumbar con radiculopatía",
+        "clinical_category": "RADICULAR",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M48.06",
+        "description": "Estenosis espinal, región lumbar (con o sin claudicación neurógena)",
+        "clinical_category": "SPECIFIC_STRUCTURAL",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M43.16",
+        "description": "Espondilolistesis, región lumbar",
+        "clinical_category": "SPECIFIC_STRUCTURAL",
+        "default_complexity_floor": "MODERATE"
+      },
+      {
+        "code": "M45.9",
+        "description": "Espondilitis anquilosante / Espondiloartritis axial (ASAS+)",
+        "clinical_category": "INFLAMMATORY_SYSTEMIC",
+        "default_complexity_floor": "SPECIFIC_SPECIALIST"
+      },
+      {
+        "code": "M46.47",
+        "description": "Discitis / Espondilodiscitis, región lumbosacra (Bandera Roja)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "M46.26",
+        "description": "Osteomielitis vertebral, región lumbar (Bandera Roja)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "M80.08",
+        "description": "Osteoporosis con fractura patológica vertebral (Bandera Roja)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "S32.0",
+        "description": "Fractura de vértebra lumbar traumática (Bandera Roja)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "G83.4",
+        "description": "Síndrome de la cola de caballo / Cauda Equina (Urgencia Quirúrgica)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "C79.51",
+        "description": "Neoplasia maligna secundaria de hueso / columna vertebral (Bandera Roja)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      },
+      {
+        "code": "N20.0",
+        "description": "Cálculo del riñón / Dolor referido de origen urológico-visceral",
+        "clinical_category": "VISCERAL_EXTRARACHIDEAN",
+        "default_complexity_floor": "SPECIFIC_SPECIALIST"
+      },
+      {
+        "code": "I71.4",
+        "description": "Aneurisma de la aorta abdominal (Urgencia Vascular)",
+        "clinical_category": "RED_FLAG",
+        "default_complexity_floor": "CRITICAL"
+      }
+    ],
+    "cif_core_set_lbp": {
+      "framework": "Clasificación Internacional del Funcionamiento, de la Discapacidad y de la Salud (OMS - Brief & Comprehensive Core Set para Dolor Lumbar)",
+      "generic_qualifiers_scale": [
+        {
+          "value": 0,
+          "label": "Sin problema",
+          "percentage_range": "0% - 4%"
+        },
+        {
+          "value": 1,
+          "label": "Problema ligero",
+          "percentage_range": "5% - 24%"
+        },
+        {
+          "value": 2,
+          "label": "Problema moderado",
+          "percentage_range": "25% - 49%"
+        },
+        {
+          "value": 3,
+          "label": "Problema grave",
+          "percentage_range": "50% - 95%"
+        },
+        {
+          "value": 4,
+          "label": "Problema completo",
+          "percentage_range": "96% - 100%"
+        }
+      ],
+      "environmental_qualifiers_note": "Para factores ambientales (e): negativo (.1 a .4) indica BARRERA; positivo (+1 a +4) indica FACILITADOR; 0 indica neutro.",
+      "domains": {
+        "body_functions": [
+          {
+            "code": "b28013",
+            "name": "Dolor en la espalda / región lumbar",
+            "core_set": "brief"
+          },
+          {
+            "code": "b134",
+            "name": "Funciones del sueño",
+            "core_set": "brief"
+          },
+          {
+            "code": "b152",
+            "name": "Funciones emocionales (ansiedad, estado de ánimo, miedo)",
+            "core_set": "brief"
+          },
+          {
+            "code": "b710",
+            "name": "Funciones relacionadas con la movilidad de las articulaciones",
+            "core_set": "brief"
+          },
+          {
+            "code": "b715",
+            "name": "Funciones relacionadas con la estabilidad de las articulaciones",
+            "core_set": "brief"
+          },
+          {
+            "code": "b730",
+            "name": "Funciones relacionadas con la fuerza muscular",
+            "core_set": "brief"
+          },
+          {
+            "code": "b735",
+            "name": "Funciones relacionadas con el tono muscular",
+            "core_set": "brief"
+          },
+          {
+            "code": "b740",
+            "name": "Funciones relacionadas con la resistencia muscular",
+            "core_set": "brief"
+          },
+          {
+            "code": "b455",
+            "name": "Funciones relacionadas con la tolerancia al ejercicio",
+            "core_set": "brief"
+          }
+        ],
+        "body_structures": [
+          {
+            "code": "s7600",
+            "name": "Estructura de la columna vertebral",
+            "core_set": "brief"
+          },
+          {
+            "code": "s76002",
+            "name": "Columna vertebral lumbar",
+            "core_set": "comprehensive"
+          },
+          {
+            "code": "s120",
+            "name": "Médula espinal y estructuras relacionadas (raíces nerviosas)",
+            "core_set": "brief"
+          },
+          {
+            "code": "s770",
+            "name": "Estructuras musculoesqueléticas adicionales relacionadas con el movimiento",
+            "core_set": "brief"
+          }
+        ],
+        "activities_and_participation": [
+          {
+            "code": "d240",
+            "name": "Llevar a cabo tareas con estrés y otras demandas psicológicas",
+            "core_set": "brief"
+          },
+          {
+            "code": "d410",
+            "name": "Cambiar las posturas corporales básicas (tumbarse, agacharse, levantarse)",
+            "core_set": "brief"
+          },
+          {
+            "code": "d415",
+            "name": "Mantener la posición del cuerpo (d4150 tumbado, d4153 sentado, d4154 de pie)",
+            "core_set": "brief"
+          },
+          {
+            "code": "d430",
+            "name": "Levantar y llevar objetos",
+            "core_set": "brief"
+          },
+          {
+            "code": "d450",
+            "name": "Andar / caminar distancias cortas o largas",
+            "core_set": "brief"
+          },
+          {
+            "code": "d530",
+            "name": "Higiene personal relacionada con procesos de excreción",
+            "core_set": "brief"
+          },
+          {
+            "code": "d540",
+            "name": "Vestirse",
+            "core_set": "brief"
+          },
+          {
+            "code": "d640",
+            "name": "Realizar los quehaceres de la casa",
+            "core_set": "brief"
+          },
+          {
+            "code": "d760",
+            "name": "Relaciones familiares",
+            "core_set": "brief"
+          },
+          {
+            "code": "d845",
+            "name": "Conseguir, mantener y finalizar un trabajo",
+            "core_set": "brief"
+          },
+          {
+            "code": "d850",
+            "name": "Trabajo remunerado (incapacidad temporal / retorno laboral)",
+            "core_set": "brief"
+          },
+          {
+            "code": "d920",
+            "name": "Tiempo libre y ocio",
+            "core_set": "comprehensive"
+          }
+        ],
+        "environmental_factors": [
+          {
+            "code": "e1101",
+            "name": "Medicamentos",
+            "core_set": "brief"
+          },
+          {
+            "code": "e135",
+            "name": "Productos y tecnología para el empleo (adaptación ergonómica)",
+            "core_set": "brief"
+          },
+          {
+            "code": "e310",
+            "name": "Familiares cercanos (apoyo vs sobreprotección)",
+            "core_set": "brief"
+          },
+          {
+            "code": "e355",
+            "name": "Profesionales de la salud",
+            "core_set": "brief"
+          },
+          {
+            "code": "e450",
+            "name": "Actitudes individuales de profesionales de la salud (efecto placebo/nocebo)",
+            "core_set": "brief"
+          },
+          {
+            "code": "e570",
+            "name": "Servicios, sistemas y políticas de seguridad social",
+            "core_set": "brief"
+          },
+          {
+            "code": "e580",
+            "name": "Servicios, sistemas y políticas sanitarias / mutuas laborales",
+            "core_set": "brief"
+          }
+        ]
+      }
+    }
+  },
+  "complexity_engine": {
+    "description": "Motor determinista para calcular el Nivel de Complejidad Resultante integrando Seguridad (Banderas Rojas), CIM-10, STarT Back (SBST), Roland-Morris (RMDQ) y perfil funcional CIF.",
+    "input_variables": [
+      "red_flags_critical_count",
+      "red_flags_high_count",
+      "asas_positive_count",
+      "visceral_suspect",
+      "hancock_positive_count",
+      "sbst_total_score",
+      "sbst_psychosocial_score",
+      "rmdq_total_score",
+      "cim10_code",
+      "cif_max_activity_qualifier",
+      "cif_work_d850_qualifier",
+      "cif_environmental_barriers_severe_count",
+      "black_flags_active"
+    ],
+    "evaluation_priority_order": [
+      {
+        "priority": 1,
+        "complexity_level": "CRITICAL",
+        "label": "Complejidad Crítica (Urgencia Médica / Quirúrgica)",
+        "color_hex": "#C53030",
+        "trigger_conditions": "red_flags_critical_count >= 1 OR red_flags_high_count >= 2 OR cim10_category == 'RED_FLAG'",
+        "care_pathway": "DETENER exploración mecánica y terapia manual. Derivación inmediata a Urgencias Hospitalarias (Neurocirugía / COT / Vascular) + RM o prueba de imagen urgente (<24-48h)."
+      },
+      {
+        "priority": 2,
+        "complexity_level": "SPECIFIC_SPECIALIST",
+        "label": "Complejidad Específica (Derivación Especializada Preferente)",
+        "color_hex": "#DD6B20",
+        "trigger_conditions": "asas_positive_count >= 4 OR visceral_suspect == true OR (hancock_positive_count >= 3 AND progressive_motor_deficit == true) OR cim10_category IN ['INFLAMMATORY_SYSTEMIC', 'VISCERAL_EXTRARACHIDEAN']",
+        "care_pathway": "Derivación preferente según sospecha: Reumatología (ASAS+ con VSG/PCR/HLA-B27), Urología/Medicina Interna (origen visceral) o COT/Unidad Raquis (radiculopatía severa/estenosis refractaria con RM)."
+      },
+      {
+        "priority": 3,
+        "complexity_level": "HIGH",
+        "label": "Alta Complejidad Biopsicosocial y Funcional",
+        "color_hex": "#9B2C2C",
+        "trigger_conditions": "(sbst_total_score >= 4 AND sbst_psychosocial_score >= 4) OR rmdq_total_score >= 17 OR cif_work_d850_qualifier == 4 OR black_flags_active == true OR cif_environmental_barriers_severe_count >= 2",
+        "care_pathway": "Pausar enfoque puramente mecánico. Abordaje Biopsicosocial Intensivo / Unidad Multidisciplinar: Educación en Neurociencia del Dolor (PNE), Terapia Cognitivo-Funcional (CFT), coordinación con RBEC / Psicología Clínica y gestión de retorno laboral."
+      },
+      {
+        "priority": 4,
+        "complexity_level": "MODERATE",
+        "label": "Moderada Complejidad Mecánica / Funcional",
+        "color_hex": "#D69E2E",
+        "trigger_conditions": "(sbst_total_score >= 4 AND sbst_psychosocial_score <= 3) OR (rmdq_total_score >= 9 AND rmdq_total_score <= 16) OR cif_max_activity_qualifier IN [2, 3] OR cim10_category IN ['RADICULAR', 'SPECIFIC_STRUCTURAL', 'MECHANICAL_SUBTYPE']",
+        "care_pathway": "Derivación preferente a Fisioterapia Activa (<7 días en contexto de IT): subclasificación física en camilla (Facetario, ASI, Control Motor, Miofascial o Radicular sin déficit progresivo), progresión de carga, control motor y exposición gradual."
+      },
+      {
+        "priority": 5,
+        "complexity_level": "LOW",
+        "label": "Baja Complejidad (Manejo Conservador en AP)",
+        "color_hex": "#2F855A",
+        "trigger_conditions": "sbst_total_score <= 3 AND rmdq_total_score <= 8 AND cif_max_activity_qualifier <= 1 AND cim10_category == 'NON_SPECIFIC'",
+        "care_pathway": "Autogestión guiada en Atención Primaria: educación desamenazante (Metáfora del Vaso), consejo de mantenerse activo y evitar reposo en cama, AINE a demanda si precisa. Evitar pruebas de imagen y sobremedicalización."
+      }
+    ],
+    "ehr_clinical_summary_template": "Paciente con dolor lumbar {evolution_phase} (CIM-10: {cim10_code} - {cim10_description}), {red_flags_status}, {radicular_status}. Fenotipo predominante: {bacpap_phenotype} ({mechanical_profile}). Discapacidad funcional RMDQ: {rmdq_total_score}/24 ({rmdq_band}). Riesgo pronóstico STarT Back: {sbst_total_score}/9 (Psicosocial: {sbst_psychosocial_score}/5 -> {sbst_risk_label}). Perfil CIF más afectado: {cif_top_domains}. NIVEL DE COMPLEJIDAD RESULTANTE: {complexity_label}. Conducta recomendada: {care_pathway}. Imagen: {imaging_recommendation}."
+  },
+  "bibliography": [
+    {
+      "id": "REF_01",
+      "authors": "Finucane LM, Downie A, Mercer C, Greenhalgh SM, Boissonnault WG, Pool-Goudzwaard AL, et al.",
+      "year": 2020,
+      "title": "International Framework for Red Flags for Potential Serious Spinal Pathologies",
+      "journal": "J Orthop Sports Phys Ther",
+      "volume_pages": "50(7):350-372",
+      "doi": "10.2519/jospt.2020.9971",
+      "url": "https://www.jospt.org/doi/10.2519/jospt.2020.9971",
+      "type": "Consenso Internacional"
+    },
+    {
+      "id": "REF_02",
+      "authors": "Hall AM, Aubrey-Bassler K, Thorne B, Maher CG",
+      "year": 2021,
+      "title": "Do not routinely offer imaging for uncomplicated low back pain",
+      "journal": "BMJ",
+      "volume_pages": "372:n291",
+      "doi": "10.1136/bmj.n291",
+      "url": "https://doi.org/10.1136/bmj.n291",
+      "type": "Guía / Revisión Clínica"
+    },
+    {
+      "id": "REF_03",
+      "authors": "Maher C, Underwood M, Buchbinder R",
+      "year": 2017,
+      "title": "Non-specific low back pain",
+      "journal": "The Lancet",
+      "volume_pages": "389(10070):736-747",
+      "doi": "10.1016/S0140-6736(16)30970-9",
+      "url": "https://doi.org/10.1016/S0140-6736(16)30970-9",
+      "type": "Revisión Clínica"
+    },
+    {
+      "id": "REF_04",
+      "authors": "Knezevic NN, Candido KD, Vlaeyen JWS, van Zundert J, Cohen SP",
+      "year": 2021,
+      "title": "Low back pain",
+      "journal": "The Lancet",
+      "volume_pages": "398(10294):78-92",
+      "doi": "10.1016/S0140-6736(21)00733-9",
+      "url": "https://doi.org/10.1016/S0140-6736(21)00733-9",
+      "type": "Revisión Clínica"
+    },
+    {
+      "id": "REF_05",
+      "authors": "Hartvigsen J, Hancock MJ, Kongsted A, Louw Q, Ferreira ML, Genevay S, et al.",
+      "year": 2018,
+      "title": "What low back pain is and why we need to pay attention",
+      "journal": "The Lancet",
+      "volume_pages": "391(10137):2356-2367",
+      "doi": "10.1016/S0140-6736(18)30480-X",
+      "url": "https://doi.org/10.1016/S0140-6736(18)30480-X",
+      "type": "Serie Lancet"
+    },
+    {
+      "id": "REF_06",
+      "authors": "Nijs J, Demoulin C, et al. (Consorcio BACPAP)",
+      "year": 2024,
+      "title": "Nociceptive, neuropathic, or nociplastic low back pain? The low back pain phenotyping consortium's international consensus",
+      "journal": "The Lancet Rheumatology",
+      "volume_pages": "",
+      "doi": "10.1016/S2665-9913(23)00324-7",
+      "url": "https://doi.org/10.1016/S2665-9913(23)00324-7",
+      "type": "Consenso Internacional"
+    },
+    {
+      "id": "REF_07",
+      "authors": "National Institute for Health and Care Excellence (NICE)",
+      "year": 2020,
+      "title": "Low back pain and sciatica in over 16s: assessment and management (NICE Guideline NG59)",
+      "journal": "NICE",
+      "volume_pages": "",
+      "doi": "",
+      "url": "https://www.nice.org.uk/guidance/ng59",
+      "type": "Guía de Práctica Clínica"
+    },
+    {
+      "id": "REF_08",
+      "authors": "Qaseem A, Wilt TJ, McLean RM, Forciea MA (American College of Physicians)",
+      "year": 2017,
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians",
+      "journal": "Ann Intern Med",
+      "volume_pages": "166(7):514-530",
+      "doi": "10.7326/M16-2367",
+      "url": "https://doi.org/10.7326/M16-2367",
+      "type": "Guía de Práctica Clínica"
+    },
+    {
+      "id": "REF_09",
+      "authors": "Luomajoki H, Kool J, de Bruin ED, Airaksinen O",
+      "year": 2007,
+      "title": "Reliability of movement control tests in the lumbar spine",
+      "journal": "BMC Musculoskelet Disord",
+      "volume_pages": "8:90",
+      "doi": "10.1186/1471-2474-8-90",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17850669/",
+      "type": "Estudio de Fiabilidad"
+    },
+    {
+      "id": "REF_10",
+      "authors": "Saueressig T, Owen PJ, Diemer F, Zebisch J, Belavy DL",
+      "year": 2021,
+      "title": "Diagnostic Accuracy of Clusters of Pain Provocation Tests for Detecting Sacroiliac Joint Pain: Systematic Review With Meta-analysis",
+      "journal": "J Orthop Sports Phys Ther",
+      "volume_pages": "51(9):422-431",
+      "doi": "10.2519/jospt.2021.10469",
+      "url": "https://doi.org/10.2519/jospt.2021.10469",
+      "type": "Metaanálisis"
+    },
+    {
+      "id": "REF_11",
+      "authors": "Ferdinandov D, et al.",
+      "year": 2024,
+      "title": "Local inflammatory phenotypes in low back pain (Modic changes and HIZ)",
+      "journal": "Frontiers in Medicine",
+      "volume_pages": "",
+      "doi": "10.3389/fmed.2024.1366514",
+      "url": "https://doi.org/10.3389/fmed.2024.1366514",
+      "type": "Revisión Científica"
+    },
+    {
+      "id": "REF_12",
+      "authors": "Ostelo RW, Deyo RA, Stratford P, Waddell G, Croft P, Von Korff M, et al.",
+      "year": 2008,
+      "title": "Interpreting change scores for pain and functional status in low back pain: Towards international consensus regarding minimal important change",
+      "journal": "Spine (Phila Pa 1976)",
+      "volume_pages": "33(1):90-94",
+      "doi": "10.1097/BRS.0b013e31815e3a10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18165753/",
+      "type": "Consenso Internacional (MCID)"
+    },
+    {
+      "id": "REF_13",
+      "authors": "Sigl T, Cieza A, Brockow T, Chatterji S, Kostanjsek N, Stucki G",
+      "year": 2006,
+      "title": "Content comparison of low back pain-specific measures based on the International Classification of Functioning, Disability and Health (ICF)",
+      "journal": "Clin J Pain",
+      "volume_pages": "22(2):147-153",
+      "doi": "",
+      "url": "",
+      "type": "Estudio Metodológico CIF"
+    },
+    {
+      "id": "REF_14",
+      "authors": "Kuijer W, Brouwer S, Preuper HRS, Groothoff JW, Geertzen JHB, Dijkstra PU",
+      "year": 2006,
+      "title": "Work status and chronic low back pain: exploring the International Classification of Functioning, Disability and Health",
+      "journal": "Disabil Rehabil",
+      "volume_pages": "28(6):379-388",
+      "doi": "",
+      "url": "",
+      "type": "Estudio CIF y Trabajo"
+    },
+    {
+      "id": "REF_15",
+      "authors": "Stiefel FC, De Jonge P, Huyse FJ, Slaets JPJ, et al.",
+      "year": 1999,
+      "title": "INTERMED—an assessment and classification system for case complexity: results in patients with low back pain",
+      "journal": "Spine",
+      "volume_pages": "24(4):378-385",
+      "doi": "",
+      "url": "",
+      "type": "Sistema de Complejidad Clínica"
+    },
+    {
+      "id": "REF_16",
+      "authors": "Hill JC, Dunn KM, Lewis M, Mullis R, Main CJ, Foster NE, Hay EM (Keele University)",
+      "year": 2008,
+      "title": "A primary care back pain screening tool: identifying patient subgroups for initial treatment (STarT Back Screening Tool)",
+      "journal": "Arthritis Rheum",
+      "volume_pages": "59(5):632-641",
+      "doi": "10.1002/art.23563",
+      "url": "https://doi.org/10.1002/art.23563",
+      "type": "Herramienta Validada (SBST)"
+    },
+    {
+      "id": "REF_17",
+      "authors": "Roland M, Fairbank J",
+      "year": 2000,
+      "title": "The Roland-Morris Disability Questionnaire and the Oswestry Disability Questionnaire",
+      "journal": "Spine",
+      "volume_pages": "25(24):3115-3124",
+      "doi": "",
+      "url": "",
+      "type": "Revisión Psicométrica (RMDQ/ODI)"
+    },
+    {
+      "id": "REF_18",
+      "authors": "Juanola-Roura X, Collantes-Estévez E, León-Vázquez F, et al.",
+      "year": 2015,
+      "title": "Recomendaciones para la detección, investigación y derivación del dolor lumbar inflamatorio en Atención Primaria",
+      "journal": "Reumatol Clin",
+      "volume_pages": "11(2):90-98",
+      "doi": "10.1016/j.reuma.2014.04.007",
+      "url": "http://dx.doi.org/10.1016/j.reuma.2014.04.007",
+      "type": "Consenso Clínico (ASAS)"
+    },
+    {
+      "id": "REF_19",
+      "authors": "Pérez Irazusta I, Alcorta Michelena I, Aguirre Lejarcegui G, et al. (Osakidetza / Osteba)",
+      "year": 2007,
+      "title": "Guía de práctica clínica sobre Lumbalgia (GPC 2007/1)",
+      "journal": "Departamento de Sanidad del Gobierno Vasco",
+      "volume_pages": "",
+      "doi": "",
+      "url": "https://www.euskadi.eus/contenidos/informacion/osteba_publicaciones/es_osteba/adjuntos/gpc_07-1%20lumbalgia.pdf",
+      "type": "Guía de Práctica Clínica"
+    },
+    {
+      "id": "REF_20",
+      "authors": "Gómez Martínez JC, Llisterri Caro JL, et al. (SEMERGEN & SEFAC)",
+      "year": 2016,
+      "title": "Documento de consenso en dolor de espalda: Síntomas y tratamiento",
+      "journal": "EDITTEC",
+      "volume_pages": "ISBN: 978-84-945168-7-0",
+      "doi": "",
+      "url": "https://www.semergen.es/resources/files/documentosConsenso/documento-consenso-dolor-espalda.pdf",
+      "type": "Documento de Consenso"
+    },
+    {
+      "id": "REF_21",
+      "authors": "Karayannis NV, Jull GA, Hodges PW",
+      "year": 2012,
+      "title": "Physiotherapy movement based classification approaches to low back pain: comparison of subgroups through review and developer/expert survey",
+      "journal": "BMC Musculoskelet Disord",
+      "volume_pages": "13:24",
+      "doi": "10.1186/1471-2474-13-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22348236/",
+      "type": "Revisión de Clasificación Clínica"
+    },
+    {
+      "id": "REF_22",
+      "authors": "Downie AS, Hancock MJ, Rzewuska M, Williams CM, Lin C-WC, Maher CG",
+      "year": 2016,
+      "title": "Trajectories of acute low back pain: a latent class growth analysis",
+      "journal": "Pain",
+      "volume_pages": "157(1):225-234",
+      "doi": "",
+      "url": "",
+      "type": "Estudio de Pronóstico"
+    },
+    {
+      "id": "REF_23",
+      "authors": "Kosek E, Clauw D, Nijs J, Baron R, Gilron I, Harris RE, et al.",
+      "year": 2021,
+      "title": "Chronic nociplastic pain affecting the musculoskeletal system: clinical criteria and grading system",
+      "journal": "Pain",
+      "volume_pages": "162(11):2629-2634",
+      "doi": "",
+      "url": "",
+      "type": "Criterios Clínicos IASP"
+    },
+    {
+      "id": "REF_24",
+      "authors": "Gifford L",
+      "year": 2014,
+      "title": "Aches and Pains (Mature Organism Model & ABCDEFW)",
+      "journal": "CNS Press",
+      "volume_pages": "",
+      "doi": "",
+      "url": "https://giffordsachesandpains.com/",
+      "type": "Marco Conceptual Clínico"
+    },
+    {
+      "id": "REF_25",
+      "authors": "Spitzer WO, et al. (Quebec Task Force on Spinal Disorders)",
+      "year": 1987,
+      "title": "Scientific approach to the assessment and management of activity-related spinal disorders",
+      "journal": "Spine",
+      "volume_pages": "12(7 Suppl):S1-S59",
+      "doi": "",
+      "url": "",
+      "type": "Monografía / Consenso Clásico"
+    },
+    {
+      "id": "REF_26",
+      "authors": "Waddell G",
+      "year": 2004,
+      "title": "The Back Pain Revolution (2nd ed.)",
+      "journal": "Churchill Livingstone",
+      "volume_pages": "475 p.",
+      "doi": "",
+      "url": "",
+      "type": "Referencia Modelo Biopsicosocial"
+    }
+  ]
+}
