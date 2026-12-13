@@ -1,0 +1,1535 @@
+{
+  "metadata": {
+    "id": "CRIBADO_HOMBRO_RCRSP_APIC_CATSALUT_V1",
+    "region": "shoulder",
+    "title": "Hoja Clínica de Cribado, Estratificación y Derivación en Dolor de Hombro / RCRSP (ICS · APiC / CatSalut)",
+    "version": "1.0.0",
+    "last_updated": "2026-12-13",
+    "language": "es-ES",
+    "single_source_of_truth": true,
+    "clinical_alignment": "Institut Català de la Salut (ICS), Pla de Rehabilitació de Catalunya 2022 (escala 6-19 pts), Pla Funcional FisioAPiC, GPC JOSPT/APTA 2025 (Desmeules et al.), AAOS 2025 (Rotator Cuff & GJO), BESS/BOA Patient Care Pathways, ACR Appropriateness Criteria, Alberta Primary Care Shoulder Pathway, STAR-Shoulder (McClure & Michener 2015), Guía SEFID."
+  },
+  "branding_ics": {
+    "organization_name": "Institut Català de la Salut (ICS)",
+    "department_subtitle": "Atenció Primària i Comunitària (APiC) · Servei Català de la Salut",
+    "palette": {
+      "primary_blue": "#0066A1",
+      "primary_dark_navy": "#003B5C",
+      "secondary_sky": "#009CDE",
+      "soft_blue_bg": "#F4F8FB",
+      "soft_blue_tint": "#E6F2FA",
+      "border_blue_gray": "#CBDCEB",
+      "card_surface": "#FFFFFF",
+      "text_main": "#0F172A",
+      "text_muted": "#475569",
+      "status_ok_green": "#15803D",
+      "status_warn_amber": "#B45309",
+      "status_urgent_red": "#DC2626",
+      "status_insufficient_slate": "#64748B"
+    },
+    "logos": {
+      "ics_logo_asset_path": "/assets/logo-ics.svg",
+      "salut_logo_asset_path": "/assets/logo-salut.svg",
+      "fallback_behavior": "Si el archivo SVG/PNG oficial no está aún en /public/assets/, renderizar emblema vectorial corporativo ICS en #0066A1."
+    },
+    "print_header_spec": "Todas las hojas imprimibles (Informe SOAP/eCAP, Body Chart de Hombro y Hoja de Ejercicios por Irritabilidad) llevan cabecera institucional azul ICS (#0066A1), título del documento y fecha."
+  },
+  "ui_layout_spec": {
+    "pattern": "UNIFIED_MSK_SELECTOR_PLUS_TWO_VIEW_CLINICAL_WORKFLOW",
+    "home_selector_spec": {
+      "title": "Suite Clínica de Cribado Musculoesquelético (ICS · APiC / CatSalut)",
+      "subtitle": "Seleccione la región anatómica para iniciar una valoración clínica estructurada, sin almacenamiento de datos identificativos (RGPD).",
+      "options": [
+        {
+          "id": "lumbar",
+          "title": "Columna Lumbar",
+          "subtitle": "Lumbalgia, dolor radicular, estenosis, ASAS y FisioAPiC (v9.1.0)",
+          "badge": "Canal Salut · 6 PDFs",
+          "accent_color": "#0066A1"
+        },
+        {
+          "id": "shoulder",
+          "title": "Hombro · Manguito Rotador (RCRSP)",
+          "subtitle": "Cribado cervical, ROM pasivo, clusters Michener/Park, STAR-Shoulder y SOAP/eCAP (v1.0.0)",
+          "badge": "JOSPT 2025 · BESS/BOA",
+          "accent_color": "#0066A1"
+        }
+      ]
+    },
+    "view_1_clinical_sheet": {
+      "layout": "VERTICAL_DECISION_ACCORDIONS",
+      "description": "Hoja clínica vertical estilo algoritmo de decisión con identidad corporativa azul ICS. Los 7 módulos clínicos + Apartado 8 (Inclusión Grupal) aparecen apilados verticalmente y CERRADOS por defecto.",
+      "default_accordion_state": "ALL_COLLAPSED",
+      "header_utilities_only": [
+        "Cambiar Patología (Inicio)",
+        "Educación y Metáforas (modal único)",
+        "Guías Clínicas y Bibliografía (modal ordenado por año)",
+        "Criterios Derivación / Imagen AP-AH",
+        "Nuevo Paciente"
+      ],
+      "compact_sidebar_right": "Semáforo preliminar de complejidad en vivo, nivel de irritabilidad tisular (STAR-Shoulder), semáforo de inclusión grupal FisioAPiC y botón principal 'Abrir Informe Completo SOAP y Vista Previa eCAP →'."
+    },
+    "view_2_ecap_report_page": {
+      "layout": "DEDICATED_FULL_PAGE_REPORT",
+      "navigation": "Pantalla completa dedicada con cabecera azul ICS y botones: '← Volver a la Hoja Clínica', 'Copiar Texto SOAP para eCAP', 'Imprimir Informe Clínico' e 'Imprimir Hoja para el Paciente (Ejercicios + Semáforo 24-48h)'.",
+      "sections_in_order": [
+        {
+          "section": 1,
+          "id": "COMPLEXITY_VERDICT_AND_SIMPLIFIED_AUDIT",
+          "title": "1. Dictamen de Complejidad, Irritabilidad Tisular y Auditoría de Baremos"
+        },
+        {
+          "section": 2,
+          "id": "REGISTERED_DATA_AND_DECODED_CIF",
+          "title": "2. Resumen de Datos Registrados (Clusters, ROM, PROMs) y Perfil CIF Explicado"
+        },
+        {
+          "section": 3,
+          "id": "REFERRAL_AND_IMAGING_REQUIREMENTS",
+          "title": "3. Requisitos de Derivación y Estrategia de Imagen (Choosing Wisely / ACR)"
+        },
+        {
+          "section": 4,
+          "id": "ACTION_PLAN_EXERCISES_AND_SAFETY",
+          "title": "4. Plan de Acción (Factores Modificables, Prescripción STAR-Shoulder, Regla 24-48h y Red de Seguridad)"
+        },
+        {
+          "section": 5,
+          "id": "ECAP_SOAP_PLAIN_TEXT_EXPORT",
+          "title": "5. Texto Estructurado Formato SOAP Listo para Copiar a eCAP"
+        }
+      ]
+    }
+  },
+  "body_chart_tool": {
+    "id": "PRINTABLE_SHOULDER_BODY_CHART",
+    "location_in_app": "Desplegable compacto integrado dentro de MOD_01_CONTEXTO_ALICIA, justo debajo del campo 'L - Localización'",
+    "trigger_label": "Mapa Corporal de Hombro y Extremidad Superior (Body Chart imprimible)",
+    "default_open": false,
+    "purpose": "Diferenciar dolor anterolateral deltoideo (RCRSP/subacromial), dolor puntual en articulación AC, dolor profundo articular/capsular, dolor escapular dorsal o irradiación distal al codo (sospecha cervical/radicular).",
+    "visual_views": [
+      "Vista Anterior: columna cervical, clavícula, articulación esternoclavicular, articulación acromioclavicular, cara anterior del hombro/bíceps y extremidad superior hasta mano",
+      "Vista Posterior: columna cervical-torácica, escápulas, región subacromial/infraespinoso y cara posterior del brazo y antebrazo"
+    ],
+    "pain_symbol_legend": [
+      {
+        "symbol": "/// (Rojo)",
+        "meaning": "Dolor sordo, profundo o mecánico (subacromial / articular)"
+      },
+      {
+        "symbol": "⚡ / ZZZ (Naranja)",
+        "meaning": "Dolor eléctrico, punzante o quemante (posible origen cervical / neuropático)"
+      },
+      {
+        "symbol": "••• (Azul)",
+        "meaning": "Hormigueo, parestesias o acorchamiento (distal al codo -> cribar cuello)"
+      },
+      {
+        "symbol": "XXX (Morado)",
+        "meaning": "Sensación de debilidad, fatiga o inestabilidad / aprehensión"
+      }
+    ],
+    "patient_instructions_print": "Dibuje sobre las figuras exactamente dónde nota el dolor, si baja por debajo del codo y marque con la leyenda qué sensación percibe. Indique su dolor actual del 0 (sin dolor) al 10."
+  },
+  "exercise_prescription_engine": {
+    "id": "STAR_SHOULDER_EXERCISE_PRESCRIBER",
+    "source_authority": "Modelo STAR-Shoulder (McClure & Michener 2015; Kelley et al. 2013), GPC JOSPT 2025 (Desmeules et al.), Guía SEFID y Formación Col·legi de Fisioterapeutes de Catalunya",
+    "location_in_app": "Desplegable interactivo dentro de la Sección 4 ('Plan de Acción') en la Vista 2 de Informe",
+    "trigger_label": "Prescripción de Ejercicio Terapéutico por Irritabilidad Tisular (STAR-Shoulder, FITT, Semáforo 24-48h y PDF)",
+    "default_open": false,
+    "pdf_delivery_architecture": {
+      "recommended_mode": "ICS_COVER_PAGE_PLUS_OPTIONAL_OFFICIAL_PDF",
+      "local_pdf_folder_path": "/public/pdfs/canal-salut-hombro/",
+      "expected_filenames": [
+        "exercicis-espatlla-alta-irritabilitat.pdf",
+        "exercicis-espatlla-moderada-irritabilitat.pdf",
+        "exercicis-espatlla-baixa-irritabilitat.pdf"
+      ],
+      "fallback_if_local_pdfs_missing": "Genera un PDF completo y limpio de prescripción ICS (Portada + pauta FITT personalizada + tabla de ejercicios seleccionados + Regla del Semáforo 24-48h) sin requerir archivos externos; si se añaden PDFs oficiales de Canal Salut en /public/pdfs/canal-salut-hombro/, los fusiona detrás automáticamente con pdf-lib."
+    },
+    "traffic_light_24_48h_rules": [
+      {
+        "zone": "VERDE",
+        "pain_range": "0 - 3 / 10",
+        "color": "#15803D",
+        "action": "Es seguro continuar. Molestias leves o nulas durante el ejercicio sin riesgo para el tendón."
+      },
+      {
+        "zone": "AMARILLA",
+        "pain_range": "4 - 5 / 10",
+        "color": "#B45309",
+        "action": "Precaución / zona aceptable de adaptación. Mantener si el dolor mejora o regresa a su nivel basal en 24-48 horas sin aumentar el dolor nocturno ni de reposo."
+      },
+      {
+        "zone": "ROJA",
+        "pain_range": "> 5 / 10",
+        "color": "#DC2626",
+        "action": "Parar y reevaluar. Detener el ejercicio, descansar y reducir carga, palanca o rango en la siguiente sesión."
+      }
+    ],
+    "rpe_borg_cr10_reference": [
+      {
+        "rpe": "1-3",
+        "label": "Suave / Descarga",
+        "meaning": "Ideal en Alta Irritabilidad: modulación del dolor sin fatiga ni sobrecarga mecánica."
+      },
+      {
+        "rpe": "4-6",
+        "label": "Moderado controlado",
+        "meaning": "Ideal en Irritabilidad Moderada: trabajo muscular claro con control escapular limpio."
+      },
+      {
+        "rpe": "7-8",
+        "label": "Intenso controlado (RIR 2-3)",
+        "meaning": "Ideal en Baja Irritabilidad: estímulo de mecanotransducción y sobrecarga progresiva."
+      }
+    ],
+    "irritability_levels": [
+      {
+        "level_id": "STAR_ALTA_IRRITABILIDAD",
+        "stage_code": "Nivel 1 · Alta Irritabilidad",
+        "traffic_light_badge": "Semáforo Rojo / Protección Relativa",
+        "official_title": "Fase 1 · Modulación del Dolor, Protección Relativa e Isométricos Analgésicos",
+        "local_pdf_filename": "exercicis-espatlla-alta-irritabilitat.pdf",
+        "clinical_auto_selection_criteria": "Dolor alto (EVA ≥ 7/10), dolor constante en reposo o nocturno que impide dormir sobre el lado afecto, dolor antes del final del rango (EROM), AROM < PROM por dolor o alta kinesiofobia (TSK-11 elevada).",
+        "dosage": {
+          "session_time_min": "10 - 15 minutos por sesión",
+          "weekly_frequency": "Diario (4 - 7 días/semana) en dosis breves y no fatigantes",
+          "sets_and_reps_start": "Isométricos: 3 - 5 series × 30 - 40 s al 30-50% de fuerza sin dolor agudo (descanso 60-90 s). Movilidad asistida: 2 × 8-10 reps suaves.",
+          "target_rpe": "RPE 3 - 4 / 10 (Zona Verde 0-3/10; evitar provocar brotes nocturnos)",
+          "aerobic_complement": "Caminata diaria 20-30 min y modificación relativa de cargas overhead (NO inmovilizar con cabestrillo)."
+        },
+        "progressive_overload_plan": [
+          "Semana 1: Priorizar control del dolor nocturno, deslizamientos apoyados en mesa (mejor tolerados que péndulos si hay kinesiofobia) e isométricos submáximos.",
+          "Semana 2: Aumentar rango activo-asistido sin provocar dolor > 3/10 ni empeoramiento en 24-48h."
+        ],
+        "phase_duration_before_next": "1 a 3 semanas",
+        "criteria_to_advance": "Dolor basal disminuye a ≤ 5-6/10, cede el dolor nocturno constante y tolera isométricos y movilidad asistida sin repunte a las 24-48 horas.",
+        "step_back_rule": "Si el dolor nocturno empeora o persiste un brote > 48h, reducir tiempo de isométrico a 20 s y mantener solo descarga y deslizamiento en mesa.",
+        "exercises": [
+          {
+            "num": 1,
+            "name": "Deslizamiento anterior apoyado en mesa (Tabletop Slide)",
+            "position": "Sentado frente a mesa",
+            "focus": "Movilidad en flexión sin carga gravitatoria (ideal si hay kinesiofobia)",
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": "Isométrico de rotación externa en neutro (0° ABD)",
+            "position": "De pie junto a pared / marco de puerta",
+            "focus": "Analgesia tendinosa y activación infraespinoso/redondo menor (3-5 × 30-40 s)",
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": "Isométrico de abducción suave en plano escapular",
+            "position": "De pie contra pared (cojín entre codo y tronco)",
+            "focus": "Modulación del dolor y coaptación humeral (3-5 × 30-40 s)",
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": "Retracción y depresión escapular suave (Setting escapular)",
+            "position": "Sentado o de pie",
+            "focus": "Control postural cervicotorácico y descarga subacromial",
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": "Flexión pasiva/asistida con pica en decúbito supino",
+            "position": "Supino (cama/colchoneta)",
+            "focus": "Mantener rango sin vencer gravedad en fase irritable",
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": "Movilidad torácica suave en extensión sentado",
+            "position": "Sentado con respaldo",
+            "focus": "Optimizar extensión C7-T4 para descargar el espacio subacromial",
+            "default_selected": true
+          }
+        ]
+      },
+      {
+        "level_id": "STAR_MODERADA_IRRITABILIDAD",
+        "stage_code": "Nivel 2 · Moderada Irritabilidad",
+        "traffic_light_badge": "Semáforo Amarillo / Carga Controlada",
+        "official_title": "Fase 2 · Fortalecimiento Progresivo del Manguito, Control Escapular y Cadena Cinética",
+        "local_pdf_filename": "exercicis-espatlla-moderada-irritabilitat.pdf",
+        "clinical_auto_selection_criteria": "Dolor moderado (EVA 4 - 6/10), dolor en reposo o nocturno solo intermitente, dolor únicamente al final del rango (EROM), AROM y PROM similares y discapacidad moderada (SPADI 30 - 60%).",
+        "dosage": {
+          "session_time_min": "20 - 30 minutos por sesión",
+          "weekly_frequency": "3 - 4 días/semana (en días alternos para ejercicios de fuerza: descanso 48h)",
+          "sets_and_reps_start": "3 series × 10 - 12 repeticiones (tempo controlado 2-3 s subida / 3 s bajada; descanso 60-90 s)",
+          "target_rpe": "RPE 5 - 6 / 10 (Zona Verde-Amarilla ≤ 4-5/10 con retorno basal en < 24-48h)",
+          "aerobic_complement": "Actividad aeróbica moderada ≥ 150 min/semana + reincorporación progresiva a tareas hasta nivel del hombro."
+        },
+        "progressive_overload_plan": [
+          "Semanas 1-2: Consolidar 3 × 10 reps con banda elástica suave/media y control escapular limpio sin encoger el trapecio superior.",
+          "Semanas 3-4: Progresar a 3 × 12-15 reps, aumentar resistencia de banda o elevar el plano de trabajo progresivamente."
+        ],
+        "phase_duration_before_next": "3 a 4 semanas",
+        "criteria_to_advance": "Completa 3 × 12-15 reps con RPE ≤ 5/10, AROM funcional simétrico casi completo, sin dolor nocturno y respuesta estable a las 24-48h.",
+        "step_back_rule": "Si el dolor supera 5/10 durante la sesión o deja rigidez/dolor > 48h, reducir resistencia un nivel o bajar a 2 series durante una semana.",
+        "exercises": [
+          {
+            "num": 1,
+            "name": "Rotación externa con banda elástica a 0° ABD (toalla bajo axila)",
+            "position": "De pie",
+            "focus": "Fortalecimiento infraespinoso/redondo menor con coaptación",
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": "Rotación interna con banda elástica a 0° ABD",
+            "position": "De pie",
+            "focus": "Fortalecimiento del subescapular (par de fuerzas anterior)",
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": "Deslizamiento en pared con antebrazos y banda (Wall Slide + Serrato)",
+            "position": "De pie frente a pared",
+            "focus": "Rotación ascendente escapular y elevación controlada",
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": "Remo bajo con banda elástica (Low Row)",
+            "position": "De pie o sentado",
+            "focus": "Trapecio medio/inferior y romboides (estabilidad escapular)",
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": "Elevación en plano escapular (Scaption / Full Can) con carga ligera",
+            "position": "De pie (pulgar arriba, 30° anterior)",
+            "focus": "Supraespinoso y deltoides con mínima compresión subacromial",
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": "Push-Up Plus en pared",
+            "position": "De pie apoyado en pared",
+            "focus": "Activación selectiva de serrato anterior en cadena cerrada",
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name": "Integración de cadena cinética (paso contralateral + elevación)",
+            "position": "De pie",
+            "focus": "Transferencia de fuerza desde tronco y cadera hacia el hombro",
+            "default_selected": true
+          }
+        ]
+      },
+      {
+        "level_id": "STAR_BAJA_IRRITABILIDAD",
+        "stage_code": "Nivel 3 · Baja Irritabilidad y Readaptación",
+        "traffic_light_badge": "Semáforo Verde / Sobrecarga Progresiva",
+        "official_title": "Fase 3 · Alta Capacidad Tisular, Resistencia Pesada Lenta y Retorno Overhead / Laboral",
+        "local_pdf_filename": "exercicis-espatlla-baixa-irritabilitat.pdf",
+        "clinical_auto_selection_criteria": "Dolor bajo (EVA ≤ 3/10), ausencia de dolor nocturno y en reposo, dolor solo con sobrepresión o cargas altas, AROM = PROM completo y baja discapacidad (SPADI < 30%).",
+        "dosage": {
+          "session_time_min": "30 - 40 minutos por sesión",
+          "weekly_frequency": "2 - 3 días/semana (espaciado 48 - 72 h para favorecer mecanotransducción tendinosa)",
+          "sets_and_reps_start": "3 - 4 series × 8 - 12 repeticiones (resistencia pesada lenta / heavy slow resistance; descanso 90 s)",
+          "target_rpe": "RPE 7 - 8 / 10 (RIR 2-3; tolerancia hasta 4/10 siempre que normalice en < 24h)",
+          "aerobic_complement": "Retorno completo a deporte recreativo y gestos laborales por encima de la cabeza (Principio SAID)."
+        },
+        "progressive_overload_plan": [
+          "Semanas 1-3: Incrementar carga externa (+5-10% en mancuerna/banda) en rotaciones a 90° ABD y prensa overhead controlada.",
+          "Semanas 4-6+: Transferencia a gestos específicos laborales/deportivos (tracción, empuje, diagonales PNF) y mantenimiento 2 días/semana."
+        ],
+        "phase_duration_before_next": "4 a 6 semanas (completar ciclo de 12 semanas totales antes de considerar fracaso conservador)",
+        "criteria_to_advance": "Alta clínica: SPADI supera MCID (reducción ≥ 13-18 pts), fuerza simétrica en ABD/RE (> 85-90% contralateral), ROM simétrico indoloro y alta autoeficacia (PSEQ).",
+        "step_back_rule": "Ante un repunte tras carga alta, reducir carga externa un 20% durante 5-7 días sin abandonar el entrenamiento.",
+        "exercises": [
+          {
+            "num": 1,
+            "name": "Rotación externa a 90° de abducción con banda/polea",
+            "position": "De pie o decúbito lateral/prono",
+            "focus": "Capacidad excéntrica y concéntrica del manguito en posición funcional overhead",
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": "Prensa por encima de la cabeza controlada (Landmine / Overhead Press)",
+            "position": "De pie (plano escapular)",
+            "focus": "Tolerancia real a cargas por encima de la cabeza",
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": "Push-Up Plus en plano inclinado o suelo",
+            "position": "Cuadrupedia / plancha inclinada",
+            "focus": "Alta demanda de serrato anterior y estabilidad escapulotorácica",
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": "Diagonales funcionales con banda (D1/D2 FNP)",
+            "position": "De pie con cadena cinética activa",
+            "focus": "Coordinación tridimensional manguito-escápula-tronco",
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": "Y-T-W en prono o inclinado con mancuernas ligeras",
+            "position": "Inclinado / banco",
+            "focus": "Resistencia de trapecio inferior, medio y rotadores externos",
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": "Carga excéntrica en abducción / plano escapular (3-4 s bajada)",
+            "position": "De pie con mancuerna",
+            "focus": "Mecanotransducción tendinosa del supraespinoso",
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name": "Transporte de carga (Farmer's / Bottom-Up Kettlebell Carry)",
+            "position": "De pie caminando",
+            "focus": "Coaptación dinámica glenohumeral y transferencia laboral",
+            "default_selected": true
+          }
+        ]
+      }
+    ]
+  },
+  "clinical_modules": [
+    {
+      "module_id": "MOD_01_CONTEXTO_ALICIA",
+      "step_number": 1,
+      "title": "1. Contexto Clínico, Ocupación, Anamnesis (ALÍCIA + Body Chart) e Irritabilidad",
+      "subtitle": "Edad, lado/dominancia, trabajo repetitivo (Kuijpers), EVA, dolor nocturno, irritabilidad STAR-Shoulder y comorbilidades metabólicas",
+      "default_open": false,
+      "fields": [
+        {
+          "id": "age",
+          "label": "Edad (años)",
+          "type": "number",
+          "triggers": [
+            "<40 (perfil inestabilidad glenohumeral; 10-35 típico)",
+            "35-75 (rango habitual RCRSP / subacromial)",
+            "40-65 (rango típico capsulitis adhesiva / hombro congelado)",
+            ">50 (cribar polimialgia reumática y vigilancia oncológica)",
+            ">60 (prevalencia artrosis glenohumeral 32% -> valorar Rx si rigidez)",
+            ">65 (roturas asintomáticas frecuentes en imagen)",
+            ">75 (roturas masivas generalmente no reparables)"
+          ]
+        },
+        {
+          "id": "sex",
+          "label": "Sexo",
+          "type": "select",
+          "options": [
+            "Mujer",
+            "Hombre",
+            "Otro"
+          ]
+        },
+        {
+          "id": "dominant_hand",
+          "label": "Mano dominante",
+          "type": "select",
+          "options": [
+            "Derecha",
+            "Izquierda",
+            "Ambidiestra"
+          ]
+        },
+        {
+          "id": "affected_side",
+          "label": "Hombro afectado",
+          "type": "select",
+          "options": [
+            "Derecho",
+            "Izquierdo",
+            "Bilateral"
+          ]
+        },
+        {
+          "id": "work_status",
+          "label": "Situación laboral / IT",
+          "type": "select",
+          "options": [
+            "Activo sin IT",
+            "En Incapacidad Temporal (IT) por dolor de hombro",
+            "Susceptible de IT (>2 semanas previstas)",
+            "Jubilado / Desempleado / Estudiante"
+          ]
+        },
+        {
+          "id": "repetitive_overhead_work",
+          "label": "Trabajo repetitivo a nivel del hombro o por encima de la cabeza (Criterio Kuijpers)",
+          "type": "boolean"
+        },
+        {
+          "id": "alicia_tiempo",
+          "label": "A - Tiempo de evolución",
+          "type": "select",
+          "options": [
+            "Agudo (<6 semanas)",
+            "Subagudo (6-12 semanas)",
+            "Crónico (>12 semanas)"
+          ]
+        },
+        {
+          "id": "alicia_inicio",
+          "label": "A - Modo de inicio / mecanismo",
+          "type": "select",
+          "options": [
+            "Insidioso / progresivo sin trauma claro",
+            "Sobrecarga reciente o gesto repetitivo overhead",
+            "Traumatismo agudo / caída sobre brazo o muñón del hombro",
+            "Post-inmovilización o post-cirugía"
+          ]
+        },
+        {
+          "id": "alicia_localizacion",
+          "label": "L - Localización del dolor (incluye desplegable Body Chart)",
+          "type": "multiselect",
+          "has_body_chart_dropdown": true,
+          "options": [
+            "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)",
+            "Articulación acromioclavicular (cima del hombro, puntual)",
+            "Cara anterior / corredera bicipital",
+            "Dolor profundo articular / axilar difuso",
+            "Región escapular dorsal / trapecio superior",
+            "Irradiado distal al codo / antebrazo / mano (alerta cervical)"
+          ]
+        },
+        {
+          "id": "alicia_eva",
+          "label": "I - Intensidad de dolor actual / peor 24h (NPRS / EVA 0-10)",
+          "type": "slider",
+          "min": 0,
+          "max": 10
+        },
+        {
+          "id": "night_rest_pain",
+          "label": "Comportamiento nocturno y en reposo (clave STAR-Shoulder)",
+          "type": "select",
+          "options": [
+            "Sin dolor en reposo ni nocturno",
+            "Dolor nocturno intermitente al apoyarse sobre el lado afecto",
+            "Dolor nocturno y en reposo constante / despierta cada noche"
+          ]
+        },
+        {
+          "id": "alicia_agravantes",
+          "label": "A - Agravantes",
+          "type": "multiselect",
+          "options": [
+            "Actividades por encima de la cabeza (overhead) / alcanzar estantes",
+            "Vestirse, abrocharse detrás de la espalda o aseo personal",
+            "Dormir sobre el hombro afectado",
+            "Empuje, tracción o llevar cargas / mochila",
+            "Movimientos del cuello (alerta origen cervical)",
+            "Sensación de que el hombro se sale / aprehensión en deporte"
+          ]
+        },
+        {
+          "id": "modifiable_risk_factors",
+          "label": "Comorbilidades metabólicas y factores modificables",
+          "type": "multiselect",
+          "options": [
+            "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)",
+            "Patología tiroidea (hipotiroidismo)",
+            "Dislipidemia / Síndrome metabólico",
+            "Sobrepeso / Obesidad (IMC elevado)",
+            "Tabaquismo",
+            "Sedentarismo / desacondicionamiento físico",
+            "Mala calidad del sueño / estrés elevado",
+            "Afectación de otras articulaciones / enfermedad reumática",
+            "Infiltraciones previas de corticoides (≥2 infiltraciones)"
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_02_BANDERAS_ROJAS",
+      "step_number": 2,
+      "title": "2. Puerta de Seguridad: Banderas Rojas de Hombro",
+      "subtitle": "Rotura traumática aguda, fractura/luxación, infección, tumor y origen cardiopulmonar/visceral",
+      "default_open": false,
+      "groups": [
+        {
+          "id": "RF_TRAUMA_CUFF_TENDON",
+          "label": "Sospecha de Rotura Aguda Traumática de Manguito / Pectoral / Bíceps Distal (Derivación Urgente COT)",
+          "items": [
+            {
+              "id": "rf_sh_acute_tear",
+              "label": "Traumatismo agudo con dolor severo y pérdida súbita de abducción/fuerza (especialmente <65 años o tras luxación en >40 años)",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_pec_biceps",
+              "label": "Sospecha rotura aguda de pectoral mayor (pérdida pliegue axilar + equimosis) o bíceps distal en codo",
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_FRACTURA_LUXACION",
+          "label": "Fractura o Luxación No Reducida (Urgencias Hospitalarias mismo día)",
+          "items": [
+            {
+              "id": "rf_sh_dislocation",
+              "label": "Traumatismo, crisis epiléptica o descarga eléctrica con deformidad/contorno anormal y pérdida total de rotación",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_sc_posterior",
+              "label": "Trauma esternoclavicular posterior con disnea, disfagia o compromiso vascular",
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_INFECCION",
+          "label": "Sospecha de Infección / Artritis Séptica (Urgencias <24h)",
+          "items": [
+            {
+              "id": "rf_sh_infection",
+              "label": "Piel eritematosa/caliente, tumefacción articular aguda, fiebre (>38°C) o malestar sistémico",
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_TUMOR",
+          "label": "Sospecha Oncológica / Tumoral (Vía rápida <1-2 semanas)",
+          "items": [
+            {
+              "id": "rf_sh_mass",
+              "label": "Masa o tumefacción ósea/partes blandas inexplicable en cintura escapular",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_cancer_hx",
+              "label": "Antecedente de neoplasia, pérdida de peso inexplicable o dolor nocturno no mecánico constante que no cede con postura",
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_CARDIO_VASC_SYS",
+          "label": "Origen Cardiopulmonar, Vascular o Arteritis de Células Gigantes (Urgencias)",
+          "items": [
+            {
+              "id": "rf_sh_cardio",
+              "label": "Dolor torácico/hombro izquierdo atípico con disnea, sudoración o relación con esfuerzo cardíaco/pulmonar",
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_gca",
+              "label": "Rigidez bilateral >50 años con cefalea temporal, claudicación mandibular o alteración visual (sospecha ACG)",
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_03_CRIBADO_CERVICAL_ROM_FUERZA",
+      "step_number": 3,
+      "title": "3. Cribado Cervical, Movilidad Activa/Pasiva (ROM), Escápula y Fuerza",
+      "subtitle": "Diferenciación Cuello vs. Hombro, Rotación Externa Pasiva (discriminador clave), valoración escapular (<1 min) y dinamometría HHD",
+      "default_open": false,
+      "cervical_screen": {
+        "title": "Paso 1 · Cribado de Columna Cervical (¿Cuello u Hombro?)",
+        "items": [
+          {
+            "id": "cerv_reproduces_pain",
+            "label": "El movimiento activo cervical reproduce el dolor principal del hombro"
+          },
+          {
+            "id": "cerv_distal_elbow",
+            "label": "Dolor irradiado distal al codo con parestesias / hormigueo en antebrazo o mano"
+          },
+          {
+            "id": "cerv_spurling_neuro",
+            "label": "Test de Spurling positivo o déficit neurológico (miotoma/dermatoma/ROT C5-T1)"
+          }
+        ],
+        "rule": "Si el dolor se reproduce con el cuello o existe radiculopatía cervical -> seguir la vía clínica de columna cervical."
+      },
+      "rom_and_passive_er": {
+        "title": "Paso 2 · Rango de Movimiento Bilateral (AROM vs. PROM) y Rotación Externa Pasiva",
+        "fields": [
+          {
+            "id": "rom_flexion_active",
+            "label": "Flexión anterior activa (grados / estado)",
+            "type": "select",
+            "options": [
+              "No valorado",
+              "Completa indolora (~170-180°)",
+              "Completa con dolor / arco doloroso",
+              "Limitada por dolor (<140°)",
+              "Severamente limitada (<90°)"
+            ]
+          },
+          {
+            "id": "rom_abduction_active",
+            "label": "Abducción / Escapción activa",
+            "type": "select",
+            "options": [
+              "No valorado",
+              "Completa indolora",
+              "Arco doloroso 60°-120°",
+              "Arco doloroso alto 160°-180° (AC)",
+              "Limitada <90°"
+            ]
+          },
+          {
+            "id": "rom_passive_er",
+            "label": "Rotación Externa PASIVA (0° ABD) — DISCRIMINADOR CLAVE",
+            "type": "select",
+            "options": [
+              "No valorado",
+              "Conservada y simétrica (descarta capsulitis/artrosis)",
+              "Limitación leve (<50% respecto contralateral)",
+              "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)"
+            ]
+          },
+          {
+            "id": "rom_arom_vs_prom",
+            "label": "Relación AROM vs. PROM (Irritabilidad STAR-Shoulder)",
+            "type": "select",
+            "options": [
+              "No valorado",
+              "AROM = PROM completo (Baja irritabilidad)",
+              "AROM ≈ PROM con dolor solo al final del rango (Moderada)",
+              "AROM significativamente menor que PROM / dolor antes del fin de rango (Alta)"
+            ]
+          },
+          {
+            "id": "rom_ir_vertebral",
+            "label": "Rotación interna funcional (nivel vertebral con pulgar / mano-espalda)",
+            "type": "select",
+            "options": [
+              "No valorado",
+              "Simétrica (T7-T10)",
+              "Limitada moderada (L1-L5)",
+              "Muy limitada (glúteo / trocánter)"
+            ]
+          }
+        ]
+      },
+      "scapula_and_strength": {
+        "title": "Paso 3 · Valoración Escapular (<1 min) y Fuerza (HHD / MRC)",
+        "items": [
+          {
+            "id": "scap_dyskinesis",
+            "label": "Discinesia escapular visible o alteración del ritmo escapulohumeral"
+          },
+          {
+            "id": "scap_sat_positive",
+            "label": "Scapular Assistance Test (SAT) o Retraction Test (SRT) positivo (mejora dolor/fuerza al asistir escápula)"
+          },
+          {
+            "id": "strength_abd_deficit",
+            "label": "Déficit de fuerza o dolor en Abducción resistida (HHD / MRC <5/5)"
+          },
+          {
+            "id": "strength_er_deficit",
+            "label": "Déficit de fuerza o dolor en Rotación Externa resistida a 0° (HHD / MRC <5/5)"
+          }
+        ],
+        "hhd_note": "La dinamometría manual estabilizada con cincha (Belt-Stabilized HHD) ofrece excelente fiabilidad (ICC 0.91-0.99); recordar que el dolor agudo produce inhibición neurofisiológica de la fuerza."
+      }
+    },
+    {
+      "module_id": "MOD_04_CLUSTERS_Y_DIFERENCIAL",
+      "step_number": 4,
+      "title": "4. Clusters Diagnósticos Especiales y Diagnóstico Diferencial Estructurado",
+      "subtitle": "Michener (RCRSP), Park (Rotura completa), Subescapular, Capsulitis/Artrosis, AC, Bíceps/SLAP, Inestabilidad y Polimialgia",
+      "default_open": false,
+      "clusters": [
+        {
+          "cluster_id": "CLUSTER_MICHENER",
+          "title": "A. Clúster de Michener et al. (2009) — Dolor Subacromial / RCRSP",
+          "cutoff": "≥ 3 de 5 pruebas positivas confirma RCRSP (Sn 75%, Sp 74%, +LR 2.93; <3/5 -LR 0.34). Hawkins/Neer negativos descartan (SnNout).",
+          "items": [
+            {
+              "id": "mich_hawkins",
+              "label": "Test de Hawkins-Kennedy positivo"
+            },
+            {
+              "id": "mich_neer",
+              "label": "Signo de Neer positivo"
+            },
+            {
+              "id": "mich_painful_arc",
+              "label": "Arco Doloroso (60° - 120°) positivo (SpPin)"
+            },
+            {
+              "id": "mich_jobe",
+              "label": "Test de Jobe (Empty Can / Full Can) positivo"
+            },
+            {
+              "id": "mich_er_resisted",
+              "label": "Dolor/debilidad en Rotación Externa resistida"
+            }
+          ]
+        },
+        {
+          "cluster_id": "CLUSTER_PARK",
+          "title": "B. Clúster de Park et al. (2005) y Lag Signs — Rotura de Espesor Completo",
+          "cutoff": "3/3 positivos en Park -> +LR 15.57 (91% probabilidad post-test de rotura completa). Drop-arm o ERLS positivo justifica valorar imagen.",
+          "items": [
+            {
+              "id": "park_painful_arc",
+              "label": "Arco doloroso positivo"
+            },
+            {
+              "id": "park_drop_arm",
+              "label": "Signo de caída del brazo (Drop-Arm Test) positivo (Sp 88-98%)"
+            },
+            {
+              "id": "park_er_weakness",
+              "label": "Debilidad en Rotación Externa resistida con brazo al costado (Sp 87%)"
+            },
+            {
+              "id": "lag_erls",
+              "label": "External Rotation Lag Sign (ERLS) o Hornblower positivo"
+            }
+          ]
+        },
+        {
+          "cluster_id": "CLUSTER_SUBESCAPULAR",
+          "title": "C. Clúster del Subescapular",
+          "items": [
+            {
+              "id": "sub_liftoff",
+              "label": "Lift-Off Test (despegue) positivo"
+            },
+            {
+              "id": "sub_belly_bear",
+              "label": "Belly-Press / Bear-Hug o Rotación Interna resistida positiva"
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_AC_BICEPS_SLAP",
+          "title": "D. Articulación Acromioclavicular (AC), Bíceps (Rosas) y SLAP",
+          "items": [
+            {
+              "id": "ac_palpation",
+              "label": "Dolor selectivo a la palpación de la articulación AC"
+            },
+            {
+              "id": "ac_cross_arm",
+              "label": "Cross-Arm Adduction Test (Aducción horizontal) positivo (+LR 3.67) / Paxinos +"
+            },
+            {
+              "id": "biceps_rosas",
+              "label": "Clúster Bíceps (Uppercut + dolor corredera bicipital; o Speed / Yergason +)"
+            },
+            {
+              "id": "slap_obrien",
+              "label": "Test de O'Brien (dolor profundo) + Anterior Slide Test positivos (sospecha SLAP)"
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_INESTABILIDAD",
+          "title": "E. Inestabilidad Glenohumeral (10-35/40 años) e Hiperlaxitud",
+          "cutoff": "Aprehensión + Recolocación anterior: Sp 96-99%, +LR >10. Jerk + Kim combinados: Sn 97% para inestabilidad posterior.",
+          "items": [
+            {
+              "id": "inst_apprehension_reloc",
+              "label": "Par Aprehensión Anterior + Recolocación positivo (aprehensión, no solo dolor)"
+            },
+            {
+              "id": "inst_posterior_jerk_kim",
+              "label": "Inestabilidad posterior: Jerk Test y/o Kim Test positivos"
+            },
+            {
+              "id": "inst_sulcus_beighton",
+              "label": "Hiperlaxitud (Beighton ≥4-5/9 o Sulcus Sign >2 cm) — perfil atraumático"
+            },
+            {
+              "id": "inst_traumatic_hx",
+              "label": "Antecedente de luxación traumática o visitas repetidas a Urgencias"
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_RIGIDEZ_SISTEMICO",
+          "title": "F. Capsulitis Adhesiva, Artrosis GH y Sospecha Reumatológica / Neurológica",
+          "items": [
+            {
+              "id": "dif_capsulitis",
+              "label": "Patrón capsular (RE > ABD > RI pasivas reducidas ≥50%) + dolor coracoideo (40-65 años)"
+            },
+            {
+              "id": "dif_gh_oa",
+              "label": "Sospecha Artrosis Glenohumeral (>60 años, crepitación, pérdida pasiva -> confirmar con Rx AP + Axilar)"
+            },
+            {
+              "id": "dif_pmr",
+              "label": "Sospecha Polimialgia Reumática (>50 años, rigidez bilateral hombros/caderas >45 min -> pedir VSG/PCR)"
+            },
+            {
+              "id": "dif_neuro_suprascap",
+              "label": "Sospecha neuropatía periférica (Parsonage-Turner / nervio supraescapular / atrofia fosa infraespinosa)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_05_BIOPSICOSOCIAL_PRONOSTICO_PROMS",
+      "step_number": 5,
+      "title": "5. Filtro Biopsicosocial, Regla de Kuijpers y Escalas (SPADI, PSEQ, TSK-11, PCS, EQ-5D)",
+      "subtitle": "Pronóstico a 6 semanas (Kuijpers), banderas amarillas/PainDETECT y PROMs con cálculo de MCID",
+      "default_open": false,
+      "kuijpers_cpr": {
+        "title": "Regla de Predicción Clínica Pronóstica de Kuijpers (Persistencia a 6 semanas en AP)",
+        "items": [
+          {
+            "id": "kuij_high_pain",
+            "label": "Alta intensidad basal de dolor en el hombro (EVA ≥ 7/10)"
+          },
+          {
+            "id": "kuij_repetitive_work",
+            "label": "Movimientos repetitivos en el puesto de trabajo"
+          },
+          {
+            "id": "kuij_gradual_long",
+            "label": "Inicio gradual y larga duración previa de los síntomas (>3 meses)"
+          },
+          {
+            "id": "kuij_psych_neck",
+            "label": "Quejas psicológicas concomitantes o dolor cervical asociado"
+          }
+        ]
+      },
+      "flags": [
+        {
+          "id": "paindetect_gt19",
+          "type": "YELLOW",
+          "label": "PainDETECT > 19 (sospecha componente neuropático / sensibilización central)",
+          "input": "boolean"
+        },
+        {
+          "id": "flag_conflicto_laboral",
+          "type": "BLACK",
+          "label": "Conflicto laboral explícito, litigio activo o disputa con mutua",
+          "input": "boolean"
+        },
+        {
+          "id": "flag_psiquiatria_grave",
+          "type": "ORANGE",
+          "label": "Psicopatología grave descompensada o barrera emocional severa",
+          "input": "boolean"
+        }
+      ],
+      "proms_definitions": [
+        {
+          "id": "spadi_score",
+          "label": "SPADI (Shoulder Pain and Disability Index, 0-100%)",
+          "min": 0,
+          "max": 100,
+          "mcid": "MCID: 8-13 puntos (18 pts cambio sólido). Mayor puntuación = mayor discapacidad."
+        },
+        {
+          "id": "pseq_score",
+          "label": "PSEQ (Autoeficacia ante el Dolor, 0-60)",
+          "min": 0,
+          "max": 60,
+          "cutoff": "< 20-30 indica baja autoeficacia (predictor clave de respuesta a fisioterapia)."
+        },
+        {
+          "id": "tsk11_score",
+          "label": "TSK-11 (Kinesiofobia, 11-44)",
+          "min": 11,
+          "max": 44,
+          "cutoff": "≥ 27 indica kinesiofobia elevada (iniciar con ejercicios apoyados en mesa)."
+        },
+        {
+          "id": "pcs_score",
+          "label": "PCS (Catastrofismo ante el Dolor, 0-52)",
+          "min": 0,
+          "max": 52,
+          "cutoff": "≥ 30 indica catastrofismo clínicamente relevante."
+        },
+        {
+          "id": "eq5d_vas",
+          "label": "EuroQoL EQ-VAS (0-100)",
+          "min": 0,
+          "max": 100,
+          "cutoff": "≥ 60 compatible con Baja Complejidad FisioAPiC."
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_06_IMAGEN_Y_COMPLEJIDAD",
+      "step_number": 6,
+      "title": "6. Uso Racional de Imagen (Choosing Wisely / ACR) y Autonomía Funcional",
+      "subtitle": "Protección frente a Eco/RMN precoz (<12 sem), antecedentes de rehabilitación/infiltraciones y Barthel",
+      "default_open": false,
+      "fields": [
+        {
+          "id": "failed_12w_physio",
+          "label": "¿Ha completado ≥12 semanas de fisioterapia activa bien ejecutada sin mejoría (fracaso conservador)?",
+          "type": "boolean"
+        },
+        {
+          "id": "corticoid_injections_count",
+          "label": "Número de infiltraciones de corticoides previas en este hombro",
+          "type": "select",
+          "options": [
+            "0",
+            "1",
+            "2 (límite máximo recomendado)",
+            "≥3 (evitar nuevas infiltraciones por daño tendinoso)"
+          ]
+        },
+        {
+          "id": "xray_done",
+          "label": "Radiografía simple (AP verdadera Grashey + Axilar)",
+          "type": "select",
+          "options": [
+            "No realizada / No indicada",
+            "Normal (descarta artrosis/calcificación)",
+            "Artrosis glenohumeral confirmada",
+            "Tendinitis calcificante confirmada",
+            "Fractura / Luxación"
+          ]
+        },
+        {
+          "id": "ex_barthel_ge80",
+          "label": "Autonomía en ABVD conservada (Índice de Barthel ≥ 80)",
+          "type": "select",
+          "options": [
+            "No valorado",
+            "Sí (Barthel ≥ 80)",
+            "No (Barthel < 80 -> criterio SR)"
+          ]
+        }
+      ],
+      "choosing_wisely_rules": [
+        "NO solicitar ecografía ni RM durante las primeras 12 semanas en RCRSP atraumático sin banderas rojas (Grado F, JOSPT 2025).",
+        "Radiografía simple (AP verdadera + Axilar) indicada solo ante traumatismo agudo, rigidez pasiva >40-60 años (diferenciar capsulitis vs artrosis) o sospecha de tendinitis calcificante.",
+        "Tras fracaso de 12 semanas de ejercicio terapéutico activo: preferir Ecografía diagnóstica frente a RM de rutina (sensibilidad equivalente para roturas, menor coste).",
+        "NO solicitar RM ni TC en Atención Primaria en artrosis glenohumeral confirmada por Rx ni en inestabilidad atraumática (10-35 años)."
+      ]
+    },
+    {
+      "module_id": "MOD_07_CIM10_CIF",
+      "step_number": 7,
+      "title": "7. Codificación Integrada (CIM-10 + Matriz Funcional CIF Explicada) y Acuerdo Activo",
+      "subtitle": "Diagnóstico de trabajo CIM-10, perfil CIF de miembro superior y compromiso compartido",
+      "default_open": false,
+      "cim10_options": [
+        {
+          "code": "M75.4",
+          "label": "M75.4 - Dolor subacromial / RCRSP (Síndrome de pinzamiento del hombro)",
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.1",
+          "label": "M75.1 - Síndrome / Tendinopatía del manguito rotador (o rotura degenerativa)",
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.2",
+          "label": "M75.2 - Tendinopatía de la porción larga del bíceps",
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.0",
+          "label": "M75.0 - Capsulitis adhesiva del hombro (Hombro congelado)",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M75.3",
+          "label": "M75.3 - Tendinitis calcificante del hombro",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M19.01",
+          "label": "M19.01 - Artrosis primaria del hombro (glenohumeral o AC)",
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M25.31",
+          "label": "M25.31 - Inestabilidad atraumática de hombro",
+          "fisioapic_basic": true
+        },
+        {
+          "code": "S43.0",
+          "label": "S43.0 - Luxación / Inestabilidad traumática de hombro",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "S46.0",
+          "label": "S46.0 - Rotura traumática aguda del manguito rotador (URGENTE COT)",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M35.3",
+          "label": "M35.3 - Polimialgia reumática (REUMATOLOGÍA)",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M00.9",
+          "label": "M00.9 - Artritis séptica / Infección articular (URGENCIA)",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "S42.2",
+          "label": "S42.2 - Fractura de extremo proximal de húmero (URGENCIA)",
+          "fisioapic_basic": false
+        },
+        {
+          "code": "C40.0",
+          "label": "C40.0 - Sospecha neoplasia cintura escapular (URGENCIA)",
+          "fisioapic_basic": false
+        }
+      ],
+      "cif_domains_detailed": {
+        "b_functions": [
+          {
+            "code": "b28016",
+            "name": "Dolor en hombro / extremidad superior",
+            "affects": "Intensidad del dolor anterolateral/articular y dolor nocturno."
+          },
+          {
+            "code": "b134",
+            "name": "Funciones del sueño",
+            "affects": "Despertares nocturnos al apoyarse sobre el hombro afecto."
+          },
+          {
+            "code": "b152",
+            "name": "Funciones emocionales",
+            "affects": "Kinesiofobia (TSK-11), catastrofismo (PCS) y autoeficacia (PSEQ)."
+          },
+          {
+            "code": "b710",
+            "name": "Movilidad de las articulaciones",
+            "affects": "Elevación, rotación externa pasiva y movilidad escapulotorácica."
+          },
+          {
+            "code": "b730",
+            "name": "Fuerza muscular",
+            "affects": "Fuerza relativa en abducción y rotación externa (HHD) / inhibición por dolor."
+          },
+          {
+            "code": "b715",
+            "name": "Estabilidad articular",
+            "affects": "Control sensoriomotor y aprehensión glenohumeral."
+          }
+        ],
+        "s_structures": [
+          {
+            "code": "s720",
+            "name": "Estructura de la región del hombro",
+            "affects": "Manguito rotador, cápsula glenohumeral, articulación AC y labrum."
+          }
+        ],
+        "d_activities": [
+          {
+            "code": "d430",
+            "name": "Levantar y llevar objetos",
+            "affects": "Cargar bolsas, cajas o herramientas con el brazo afecto."
+          },
+          {
+            "code": "d445",
+            "name": "Uso de la mano y el brazo (Overhead)",
+            "affects": "Alcanzar objetos en alto, empujar, tirar o lanzar."
+          },
+          {
+            "code": "d510",
+            "name": "Lavarse / aseo personal",
+            "affects": "Lavarse el cabello o la espalda."
+          },
+          {
+            "code": "d540",
+            "name": "Vestirse",
+            "affects": "Ponerse chaqueta, camiseta o abrocharse detrás de la espalda."
+          },
+          {
+            "code": "d640",
+            "name": "Realizar tareas domésticas",
+            "affects": "Tender ropa, limpiar o cocinar."
+          },
+          {
+            "code": "d850",
+            "name": "Trabajo remunerado (IT)",
+            "affects": "Desempeño de trabajo repetitivo/overhead o incapacidad temporal."
+          }
+        ],
+        "e_environment": [
+          {
+            "code": "e135",
+            "name": "Ergonomía y demandas laborales",
+            "affects": "Tareas repetitivas por encima de la cabeza o cargas pesadas."
+          },
+          {
+            "code": "e310",
+            "name": "Apoyo familiar cercano",
+            "affects": "Facilitador para adherencia vs. sobreprotección."
+          },
+          {
+            "code": "e450",
+            "name": "Actitudes de profesionales sanitarios",
+            "affects": "Evitar lenguaje nocebo ('pinzamiento/hueso roza tendón') y promover autoeficacia."
+          },
+          {
+            "code": "e580",
+            "name": "Servicios sanitarios y mutuas",
+            "affects": "Acceso rápido a fisioterapia activa vs. litigio laboral."
+          }
+        ]
+      },
+      "shared_decision": [
+        {
+          "id": "sdm_compromiso_activo",
+          "label": "Compromiso activo explícito del paciente con programa de ejercicio (requisito FisioAPiC)",
+          "type": "boolean"
+        },
+        {
+          "id": "sdm_objetivo",
+          "label": "Objetivo funcional pactado con el paciente (ej. dormir sin dolor, volver a trabajo overhead)",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "catsalut_2022_engine": {
+    "core_principle": "En RCRSP atraumático sin signos de alarma, el eje de primera línea es Educación + Ejercicio Terapéutico progresivo durante 12 semanas SIN pruebas de imagen rutinarias (JOSPT 2025 Grado A/F, BESS/BOA, Pla Funcional FisioAPiC). Las banderas rojas, el origen cervical, la rotura traumática aguda y las patologías sistémicas se redirigen de forma inmediata a su circuito específico.",
+    "priority_rules": [
+      {
+        "priority": 1,
+        "code": "URG_HOSP",
+        "label": "Urgencias Hospitalarias (<24h) / Vía Rápida COT-Oncología",
+        "color": "#DC2626",
+        "trigger": "Bandera Roja CRITICAL >=1 (infección, luxación no reducida, fractura, cardiopulmonar, ACG, masa inexplicable o rotura traumática aguda masiva)"
+      },
+      {
+        "priority": 2,
+        "code": "CERVICAL_OR_REUMA_OR_NEURO",
+        "label": "Redirección Específica (Vía Columna Cervical / Reumatología / Neurología)",
+        "color": "#EA580C",
+        "trigger": "Dolor reproducido por cuello o radiculopatía distal al codo -> Vía Cervical | Polimialgia / poliartritis -> Reumatología (VSG/PCR) | Parsonage-Turner / supraescapular -> Neurología/SR"
+      },
+      {
+        "priority": 3,
+        "code": "COT_EARLY_TRAUMA",
+        "label": "Derivación Preferente a COT / Unidad de Hombro",
+        "color": "#B91C1C",
+        "trigger": "Rotura traumática aguda (Park 3/3 o Drop-arm+ tras trauma) OR Inestabilidad traumática recurrente OR Fracaso tras ≥12 semanas de fisioterapia activa bien ejecutada"
+      },
+      {
+        "priority": 4,
+        "code": "FISIOAPIC_LOW",
+        "label": "Baja Complejidad — Atención Primaria / FisioAPiC (9E / FIS01 · 12 semanas sin imagen)",
+        "color": "#15803D",
+        "trigger": "RCRSP (Michener ≥3/5) o tendinopatía/inestabilidad atraumática sin banderas rojas, sin restricción pasiva severa, Barthel ≥80, EQ-VAS ≥60, sin conflicto laboral/psicopatología grave y con compromiso activo"
+      },
+      {
+        "priority": 5,
+        "code": "SR_INTERMEDIATE_HIGH",
+        "label": "Complejidad Intermedia-Alta — Servei de Rehabilitació (11-19 pts)",
+        "color": "#B45309",
+        "trigger": "Capsulitis adhesiva con restricción severa (valorar infiltración IA + RHB), alta irritabilidad refractaria, Barthel <80, SPADI grave persistente con CIF d ≥3, o fracaso de programa FisioAPiC"
+      },
+      {
+        "priority": 6,
+        "code": "MULTIDISCIPLINARY_PAIN",
+        "label": "Circuito Multidisciplinar (RBEC / Salud Mental / Clínica del Dolor)",
+        "color": "#991B1B",
+        "trigger": "PainDETECT >19 con alta discapacidad, TSK-11/PCS extremos con psicopatología grave o conflicto laboral/litigio activo"
+      }
+    ],
+    "cutoff_audit_definitions": [
+      {
+        "id": "audit_red_flags",
+        "dimension": "Seguridad (Banderas Rojas de Hombro)",
+        "low_cutoff": "0 banderas rojas",
+        "high_cutoff": "≥1 bandera roja crítica (Urgencias / COT rápida)"
+      },
+      {
+        "id": "audit_cervical",
+        "dimension": "Cribado Cervical (Cuello vs. Hombro)",
+        "low_cutoff": "Cuello negativo, sin dolor distal al codo",
+        "high_cutoff": "Dolor reproducido por cuello o radiculopatía -> Vía Cervical"
+      },
+      {
+        "id": "audit_passive_er",
+        "dimension": "Rotación Externa Pasiva (Capsulitis / Artrosis)",
+        "low_cutoff": "RE pasiva conservada (<50% pérdida)",
+        "high_cutoff": "RE pasiva reducida ≥50% (Capsulitis / Artrosis GH -> valorar Rx)"
+      },
+      {
+        "id": "audit_park",
+        "dimension": "Integridad del Manguito (Clúster de Park / Trauma)",
+        "low_cutoff": "Park <3/3, sin Drop-Arm ni trauma agudo",
+        "high_cutoff": "Park 3/3 o Drop-Arm+ tras trauma -> valorar imagen / COT"
+      },
+      {
+        "id": "audit_irritability",
+        "dimension": "Irritabilidad Tisular y Dolor (STAR-Shoulder / EVA)",
+        "low_cutoff": "Irritabilidad Baja-Moderada (EVA ≤6)",
+        "high_cutoff": "Alta irritabilidad persistente (EVA ≥7, dolor nocturno constante)"
+      },
+      {
+        "id": "audit_proms",
+        "dimension": "Discapacidad y Calidad de Vida (SPADI / EQ-5D)",
+        "low_cutoff": "SPADI ≤60% · EQ-VAS ≥60/100",
+        "high_cutoff": "SPADI >60% refractario o EQ-VAS <60/100 (-> SR)"
+      },
+      {
+        "id": "audit_autonomy",
+        "dimension": "Autonomía Funcional (Barthel / CIF)",
+        "low_cutoff": "Barthel ≥80 · CIF Actividades d ≤2",
+        "high_cutoff": "Barthel <80 o CIF d .3-.4 (-> SR)"
+      },
+      {
+        "id": "audit_psychosocial",
+        "dimension": "Esfera Biopsicosocial y Pronóstico (Kuijpers / PainDETECT)",
+        "low_cutoff": "PainDETECT ≤19 · Sin conflicto laboral · Compromiso activo",
+        "high_cutoff": "PainDETECT >19, psicopatología grave, conflicto laboral o rechazo activo"
+      }
+    ],
+    "specialty_referral_requirements": [
+      {
+        "service": "Atención Primaria / FisioAPiC (9E / FIS01)",
+        "tests": "NO solicitar Ecografía ni RM inicial (<12 semanas en RCRSP atraumático, Grado F). Documentar en SOAP: lado afecto, cribado cervical negativo, RE pasiva, clúster Michener, irritabilidad STAR-Shoulder, SPADI/EVA y compromiso activo."
+      },
+      {
+        "service": "Urgencias Hospitalarias",
+        "tests": "Exploración neurovascular y de contorno -> Radiografía AP verdadera + Axilar/Y escapular en trauma/luxación; analítica/artrocentesis si sospecha infección."
+      },
+      {
+        "service": "Servei de Rehabilitació (SR)",
+        "tests": "Volante SOAP con CIM-10, cribado de seguridad, ROM activo/pasivo (RE pasiva), clústers, SPADI, perfil CIF y Rx simple si sospecha artrosis o calcificación."
+      },
+      {
+        "service": "COT / Unidad de Hombro",
+        "tests": "Tras fracaso de ≥12 semanas de fisioterapia activa (o trauma agudo): Radiografía AP verdadera + Axilar + Ecografía diagnóstica (preferida a RM de rutina en AP) + informe SOAP con SPADI y evolución."
+      },
+      {
+        "service": "Reumatología",
+        "tests": "Analítica con VSG, PCR, hemograma y bioquímica si sospecha Polimialgia Reumática (>50 años, rigidez bilateral >45 min) o poliartritis."
+      }
+    ]
+  },
+  "education_and_metaphors_single_source": {
+    "note_for_ui": "RENDERIZAR EN UN ÚNICO MODAL ('Educación y Metáforas de Hombro').",
+    "natural_history_for_doctor": {
+      "title": "Historia Natural y Evidencia de Primera Línea (Pirámide Terapéutica)",
+      "content": "El RCRSP representa el 85% de las consultas por hombro en AP. Entre el 65% y el 80% mejoran de forma clínicamente relevante con 12 semanas de educación y ejercicio progresivo sin necesidad de cirugía (Evidencia Fuerte AAOS en roturas pequeñas-medianas). En mayores de 65 años es habitual encontrar tendinopatías o roturas parciales en personas totalmente asintomáticas ('arrugas internas')."
+    },
+    "metaphor_1_burkhart_bridge": {
+      "title": "1. El Puente Colgante de Burkhart (Cable Rotador vs. Media Luna)",
+      "content": "El manguito rotador cuenta con un 'cable maestro' grueso (cable rotador) que rodea la zona más fina y sensible (media luna). Aunque existan fibras desgastadas o una pequeña rotura en el centro, si fortalecemos los pilares del puente (manguito sano y escápula), el hombro transmite toda la fuerza sin colapsar."
+    },
+    "metaphor_2_star_irritability": {
+      "title": "2. Fronteras de Tolerancia Tisular y Regla del Semáforo (24-48h)",
+      "content": "El dolor agudo no significa que el hueso esté cortando el tendón, sino que el tejido está sensibilizado y su umbral de tolerancia ha bajado temporalmente. El ejercicio en Zona Verde (0-3/10) o Amarilla (4-5/10 que cede en 24-48h) es el estímulo biológico que vuelve a ensanchar la tolerancia del tendón."
+    },
+    "metaphor_3_pyramid": {
+      "title": "3. La Pirámide de Tratamiento (TODOS / ALGUNOS / POCOS)",
+      "zones": [
+        "Base (1ª Línea · Para TODOS): Educación tranquilizadora, ejercicio terapéutico progresivo y hábitos saludables (control de peso/metabolismo).",
+        "Centro (2ª Línea · Para ALGUNOS): Terapia manual puntual, analgesia/AINEs a corto plazo o infiltración (máximo 1-2) si la irritabilidad bloquea el ejercicio.",
+        "Cúspide (3ª Línea · Para POCOS): Cirugía reservada a roturas traumáticas agudas específicas o fracaso real tras 12 semanas de rehabilitación activa."
+      ]
+    }
+  },
+  "actionable_recommendations": [
+    {
+      "trigger": "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)",
+      "action": "Explicar relación metabólica con rigidez capsular y tendinopatía; optimizar control glucémico junto con progresión de carga más gradual."
+    },
+    {
+      "trigger": "Tabaquismo",
+      "action": "Consejo breve antitabaco: reduce la microvascularización tendinosa del manguito y empeora el pronóstico conservador y quirúrgico."
+    },
+    {
+      "trigger": "Sobrepeso / Obesidad (IMC elevado)",
+      "action": "Abordar el estado proinflamatorio metabólico (base de la pirámide terapéutica) mediante actividad aeróbica regular y consejo nutricional."
+    },
+    {
+      "trigger": "Trabajo repetitivo overhead (Kuijpers)",
+      "action": "Adaptación temporal de tareas por encima de la cabeza sin reposo absoluto; programar pausas y entrenamiento específico de resistencia escapulohumeral."
+    },
+    {
+      "trigger": "YELLOW_FLAGS",
+      "action": "Kinesiofobia (TSK-11), catastrofismo (PCS) o baja autoeficacia (PSEQ): desactivar nocebo de imagen, explicar inhibición refleja por dolor e iniciar con ejercicios apoyados en mesa."
+    },
+    {
+      "trigger": "CORTICOID_LIMIT",
+      "action": "Límite de seguridad alcanzado (≥2 infiltraciones): evitar nuevas infiltraciones de corticosteroides por riesgo de deterioro de la síntesis de colágeno tendinoso."
+    },
+    {
+      "trigger": "SAFETY_NET",
+      "action": "Red de seguridad: reconsultar de inmediato si aparece fiebre/enrojecimiento articular, traumatismo nuevo con pérdida brusca de elevación, hormigueo/debilidad en mano o dolor torácico atípico."
+    }
+  ],
+  "bibliography": {
+    "section_1_clinical_practice_guidelines_by_year": [
+      {
+        "id": "GPC_2025_JOSPT",
+        "year": 2025,
+        "organization": "APTA / JOSPT",
+        "authors": "Desmeules F, Roy JS, Lafrance S, et al.",
+        "title": "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline",
+        "publication": "J Orthop Sports Phys Ther. 2025",
+        "summary": "Guía clínica de referencia: ejercicio activo como 1ª línea (Grado A), clústers Michener/Park (Grado B) y no solicitar Eco/RM en las primeras 12 semanas (Grado F)."
+      },
+      {
+        "id": "GPC_2025_AAOS",
+        "year": 2025,
+        "organization": "American Academy of Orthopaedic Surgeons (AAOS)",
+        "authors": "AAOS Work Group",
+        "title": "Clinical Practice Guidelines: Management of Rotator Cuff Injuries & Glenohumeral Joint Osteoarthritis",
+        "publication": "AAOS, 2025",
+        "summary": "Evidencia fuerte de mejora equivalente entre fisioterapia y cirugía en roturas pequeñas-medianas sintomáticas; desaconseja ácido hialurónico/PRP en artrosis GH."
+      },
+      {
+        "id": "GPC_2025_BESS",
+        "year": 2025,
+        "organization": "BESS / BOA",
+        "authors": "Thomas M, Rangan A, Rees J, et al.",
+        "title": "BESS/BOA Patient Care Pathways for Shoulder Pain in Primary Care",
+        "publication": "Shoulder & Elbow / BESS-BOA",
+        "summary": "Vías clínicas de Atención Primaria: banderas rojas, diferenciación cuello-hombro, rotación externa pasiva y pirámide de decisiones compartidas."
+      },
+      {
+        "id": "GPC_2024_ALBERTA",
+        "year": 2024,
+        "organization": "Alberta Health Services",
+        "authors": "Alberta Primary Care Networks",
+        "title": "Primary Care Clinical Pathway for Shoulder Pain",
+        "publication": "AHS, revisión 2027",
+        "summary": "Algoritmo práctico en AP con listas de verificación pre-derivación y restricción de imagen precoz."
+      },
+      {
+        "id": "GPC_2022_CATSALUT",
+        "year": 2022,
+        "organization": "CatSalut / ICS",
+        "authors": "Departament de Salut — Generalitat de Catalunya",
+        "title": "Pla de Rehabilitació de Catalunya 2022 i Pla Funcional FisioAPiC",
+        "publication": "Generalitat de Catalunya, 2022",
+        "summary": "Estratificación de complejidad funcional (6-19 pts, CIM-10 + CIF) para coordinación entre FisioAPiC y Servei de Rehabilitació."
+      },
+      {
+        "id": "GPC_ACR",
+        "year": 2022,
+        "organization": "American College of Radiology (ACR)",
+        "authors": "ACR Expert Panel on Musculoskeletal Imaging",
+        "title": "ACR Appropriateness Criteria: Acute & Chronic Shoulder Pain",
+        "publication": "JACR",
+        "summary": "Adecuación de radiografía inicial en trauma/rigidez y preferencia por ecografía frente a RM rutinaria tras fracaso conservador."
+      },
+      {
+        "id": "GPC_2013_KELLEY",
+        "year": 2013,
+        "organization": "APTA Orthopaedic Section",
+        "authors": "Kelley MJ, Shaffer MA, Kuhn JE, et al.",
+        "title": "Shoulder Pain and Mobility Deficits: Adhesive Capsulitis (ICF-linked CPG)",
+        "publication": "J Orthop Sports Phys Ther. 2013;43(5):A1-A31",
+        "summary": "Clasificación basada en déficits CIF y niveles operativos de irritabilidad tisular."
+      }
+    ],
+    "section_2_supporting_scientific_evidence_by_year": [
+      {
+        "id": "EV_2026_COOK",
+        "year": 2026,
+        "authors": "Cook T, et al.",
+        "title": "Sussex MSK Health Trial: Relative force indices (HHD) and psychometric scales (PSEQ, PCS, TSK-11) with SPADI in RCRSP",
+        "publication": "2026",
+        "summary": "Demuestra mayor peso predictivo de autoeficacia (PSEQ), catastrofismo (PCS) y kinesiofobia (TSK-11) sobre SPADI frente a fuerza aislada."
+      },
+      {
+        "id": "EV_2024_SINGH",
+        "year": 2024,
+        "authors": "Singh V, Berry A, Cramp F",
+        "title": "Rotator cuff-related shoulder pain (RCRSP): patient interviews on barriers and enablers to rehabilitation exercises",
+        "publication": "BMJ Open Sport Exerc Med. 2024;10(4):e001978",
+        "summary": "Barreras y facilitadores de adherencia al ejercicio terapéutico en RCRSP."
+      },
+      {
+        "id": "EV_2021_CHAMORRO",
+        "year": 2021,
+        "authors": "Chamorro C, et al.",
+        "title": "Absolute reliability and concurrent validity of hand-held dynamometry for shoulder strength",
+        "publication": "Int J Environ Res Public Health. 2021",
+        "summary": "Fiabilidad intraevaluador excelente (ICC 0.91-0.99) de la dinamometría estabilizada con cincha."
+      },
+      {
+        "id": "EV_2020_RANGAN",
+        "year": 2020,
+        "authors": "Rangan A, et al. (UK FROST)",
+        "title": "Management of adults with primary frozen shoulder in secondary care",
+        "publication": "The Lancet. 2020",
+        "summary": "Evidencia comparativa en hombro congelado: fisioterapia estructurada con infiltración de corticosteroide como opción coste-efectiva."
+      },
+      {
+        "id": "EV_2017_ROSAS",
+        "year": 2017,
+        "authors": "Rosas S, et al.",
+        "title": "Clinical evaluation of long head of biceps tendinopathy (Uppercut + palpation cluster)",
+        "publication": "2017",
+        "summary": "Clúster bicipital con Sn 88.3% y Sp 93.3%."
+      },
+      {
+        "id": "EV_2016_LEWIS",
+        "year": 2016,
+        "authors": "Lewis J",
+        "title": "Rotator cuff related shoulder pain: Assessment, management and uncertainties",
+        "publication": "Man Ther. 2016",
+        "summary": "Introducción del paradigma RCRSP frente al pinzamiento subacromial clásico."
+      },
+      {
+        "id": "EV_2015_MCCLURE",
+        "year": 2015,
+        "authors": "McClure PW, Michener LA",
+        "title": "Staged Approach for Rehabilitation Classification: Shoulder Disorders (STAR-Shoulder)",
+        "publication": "Phys Ther. 2015;95(5):791-800",
+        "summary": "Marco operativo de clasificación por irritabilidad tisular (Alta, Moderada, Baja) para dosificar el estrés físico."
+      },
+      {
+        "id": "EV_2012_HEGEDUS",
+        "year": 2012,
+        "authors": "Hegedus EJ, Goode AP, Cook CE, et al.",
+        "title": "Which physical examination tests provide clinicians with the most value when examining the shoulder?",
+        "publication": "Br J Sports Med. 2012",
+        "summary": "Metaanálisis psicométrico de pruebas especiales de hombro (SnNout, SpPin, inestabilidad Sp 99%)."
+      },
+      {
+        "id": "EV_2010_KUIJPERS",
+        "year": 2010,
+        "authors": "Kuijpers T, van der Windt DA, et al.",
+        "title": "A clinical prediction rule for the prognosis of shoulder pain in general practice",
+        "publication": "Pain / Primary Care, 2006-2010",
+        "summary": "Regla pronóstica en AP: alta intensidad basal + trabajo repetitivo predicen persistencia a 6 semanas."
+      },
+      {
+        "id": "EV_2009_MICHENER",
+        "year": 2009,
+        "authors": "Michener LA, Walsworth MK, Doukas WC, Murphy KP",
+        "title": "Reliability and diagnostic accuracy of 5 physical examination tests and combination of tests for subacromial impingement",
+        "publication": "Arch Phys Med Rehabil. 2009",
+        "summary": "Clúster de 5 pruebas (≥3/5: Sn 75%, Sp 74%, +LR 2.93)."
+      },
+      {
+        "id": "EV_2005_PARK",
+        "year": 2005,
+        "authors": "Park HB, Yokota A, Gill HS, El Rassi G, McFarland EG",
+        "title": "Diagnostic accuracy of clinical tests for the different degrees of subacromial impingement syndrome",
+        "publication": "J Bone Joint Surg Am. 2005",
+        "summary": "Clúster de Park para rotura completa (Arco doloroso + Drop-Arm + debilidad RE: +LR 15.57, 91% prob. post-test)."
+      }
+    ]
+  }
+}
