@@ -2,8 +2,8 @@
   "metadata": {
     "id": "CRIBADO_LUMBAR_APIC_CATSALUT_V9",
     "title": "Hoja Clínica de Cribado, Estratificación y Derivación en Dolor Lumbar (ICS · APiC / CatSalut)",
-    "version": "9.1.0",
-    "last_updated": "2026-12-03",
+    "version": "9.2.0",
+    "last_updated": "2026-12-14",
     "language": "es-ES",
     "single_source_of_truth": true,
     "clinical_alignment": "Institut Català de la Salut (ICS), Canal Salut (Exercicis FisioAPiC Columna Lumbar Sessions 2-7), Pla de Rehabilitació de Catalunya 2022 (escala 6-19 pts), Pla Funcional FisioAPiC, KNGF 2024, WFNS 2024, BACPAP 2024, OMS 2023, VA/DoD 2022, APTA 2021, NASS 2020, NICE NG59."
@@ -1574,8 +1574,8 @@
           "type": "select",
           "options": [
             "No valorado",
-            "Sí (apto para grupo FisioAPiC)",
-            "No (incapaz de ir al suelo -> valorar 9R o SR)"
+            "Sí (apto para grupo lumbar FisioAPiC)",
+            "No (excluido de grupo lumbar -> si edad avanzada/fragilidad valorar Grupo Fragilidad FisioAPiC; resto valorar 9R o SR)"
           ]
         },
         {
@@ -2018,7 +2018,7 @@
     }
   ],
   "catsalut_2022_engine": {
-    "core_principle": "El código CIM-10 aislado NO define la complejidad. Una lumbalgia de cartera básica (M54, M54.2, M54.5) se mantiene en Baja Complejidad (FisioAPiC, 7-10 pts) SOLO si cumple TODOS los baremos clínicos, funcionales y contextuales; superar UNA sola dimensión la sitúa en Complejidad Intermedia-Alta (11-19 pts -> SR o Especializada). PROTECCIÓN TEMPORAL: ningún cuadro agudo (<6 semanas) sin banderas rojas ni déficit motor grave (MRC ≤3/5) se deriva precozmente a Servei de Rehabilitació.",
+    "core_principle": "El código CIM-10 aislado NO define la complejidad. Una lumbalgia de cartera básica (M54, M54.2, M54.5, M53.3) se mantiene en Baja Complejidad (FisioAPiC, 7-10 pts) SOLO si cumple TODOS los baremos clínicos, funcionales y contextuales. PROTECCIÓN TEMPORAL: ningún cuadro agudo (<6 semanas) sin banderas rojas ni déficit motor grave (MRC <=3/5) se deriva precozmente a FisioAPiC ni a SR. MATIZ SUBAGUDO EVA 7 AISLADO: en >6 semanas con EVA == 7 aislado pero función preservada (RMDQ <=13, EQ-5D 1-2, Lasègue -, va al suelo), se opta por Baja Complejidad condicionada (optimizar analgesia en AP 2 semanas y derivar a FisioAPiC al bajar EVA <=6; SR solo si persiste EVA >=7). PRUEBA DE SUELO NEGATIVA: excluye el grupo lumbar; si es paciente de edad avanzada (≥65-70 años) con limitaciones funcionales globales sin alarma ni fractura reciente (<1 mes), sugerir valoración para Grupo de Prefragilidad/Fragilidad FisioAPiC (10-12 sesiones, SPPB + EQ-5D).",
     "cutoff_audit_definitions": [
       {
         "id": "audit_red_flags",
@@ -2035,8 +2035,8 @@
       {
         "id": "audit_eva",
         "dimension": "Intensidad del Dolor (EVA)",
-        "low_cutoff": "EVA ≤ 6/10",
-        "high_cutoff": "EVA > 6/10 persistente (SR / Clínica del Dolor si >3-6m refractario)"
+        "low_cutoff": "EVA <= 6/10 (EVA 7 aislado >6 sem con buena función = Baja Complejidad condicionada a optimizar analgesia 2 sem)",
+        "high_cutoff": "EVA >= 8/10, EVA 7 con otro criterio de complejidad, o EVA >= 7 persistente tras ajuste analgésico (-> SR / Clínica del Dolor)"
       },
       {
         "id": "audit_rmdq",
@@ -2059,8 +2059,8 @@
       {
         "id": "audit_autonomy",
         "dimension": "Autonomía (Prueba Suelo, Barthel, CIF)",
-        "low_cutoff": "Va al suelo · Barthel ≥ 80 · CIF .0-.1",
-        "high_cutoff": "No va al suelo, Barthel < 80 o CIF .3-.4 (-> SR)"
+        "low_cutoff": "Va al suelo · Barthel >= 80 · CIF d .0-.2",
+        "high_cutoff": "No va al suelo (excluye grupo lumbar -> si edad avanzada valorar Grupo Fragilidad FisioAPiC; si discapacidad/radicular -> SR) · Barthel < 80 · CIF d .3-.4"
       },
       {
         "id": "audit_psychosocial",
@@ -2089,28 +2089,42 @@
         "code": "ACUTE_AP_CONSERVATIVE",
         "label": "Baja Complejidad — Manejo Conservador en Atención Primaria (Ventana Aguda <6 sem)",
         "color": "#0066A1",
-        "trigger": "alicia_tiempo == 'Agudo (<6 semanas)' AND red_flags == 0 AND mrc_min >= 4 (si está en IT sin Lasègue+ ni conflicto laboral -> valorar vía preferente Protocolo IT FisioAPiC)"
+        "trigger": "alicia_tiempo == 'Agudo (<6 semanas)' AND red_flags == 0 AND mrc_min >= 4 (salvo recurrencia >=3 episodios/año)"
       },
       {
         "priority": 4,
-        "code": "FISIOAPIC_LOW",
-        "label": "Baja Complejidad — FisioAPiC (7-10 pts · Agenda 9E / FIS01)",
+        "code": "FISIOAPIC_LOW_GROUP",
+        "label": "Baja Complejidad — FisioAPiC Grupo Lumbar (7-10 pts · Agenda 9E / FIS01)",
         "color": "#15803D",
-        "trigger": "Evolución >6 sem (o ≥3 ep/año) AND CIM-10 básico AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo = Sí AND Barthel >=80 AND CIF d <=2 AND compromiso activo"
+        "trigger": "Evolución >6 sem (o >=3 ep/año) AND CIM-10 básico AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 AND compromiso activo"
       },
       {
         "priority": 5,
-        "code": "SR_INTERMEDIATE_HIGH",
-        "label": "Complejidad Intermedia-Alta — Servei de Rehabilitació (11-19 pts)",
-        "color": "#B45309",
-        "trigger": "Evolución >6 sem AND (Lasègue + OR RMDQ >=14 OR EVA >6 OR EQ-5D >=3 OR EQ-VAS <60 OR no va al suelo con discapacidad moderada-grave OR Barthel <80 OR CIF d >=3 OR fractura estabilizada OR fracaso grupo APiC)"
+        "code": "FISIOAPIC_CONDITIONED_EVA7",
+        "label": "Baja Complejidad Condicionada — Optimizar analgesia en AP (2 sem) y derivar a FisioAPiC al bajar EVA <=6",
+        "color": "#0284C7",
+        "trigger": "Evolución >6 sem AND EVA == 7 (aislado) AND CIM-10 básico AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 (reservar SR solo si persiste EVA >=7 tras 2 semanas de ajuste analgésico)"
       },
       {
         "priority": 6,
+        "code": "FISIOAPIC_FRAGILITY_GROUP",
+        "label": "Excluido de Grupo Lumbar (No va al suelo) — Valorar Grupo de Prefragilidad/Fragilidad FisioAPiC",
+        "color": "#0D9488",
+        "trigger": "Evolución >6 sem AND autonomía suelo == No AND edad avanzada (>=65 años) AND 0 banderas rojas AND sin fractura reciente (<1 mes) AND Lasègue negativo AND MRC 5/5 AND EVA <=6 (10-12 sesiones de 1h, máx. 10 participantes; valoración inicial SPPB + EuroQoL-5D)"
+      },
+      {
+        "priority": 7,
+        "code": "SR_INTERMEDIATE_HIGH",
+        "label": "Complejidad Intermedia-Alta — Servei de Rehabilitació (11-19 pts)",
+        "color": "#B45309",
+        "trigger": "Evolución >6 sem AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 con otro criterio de complejidad o refractario >2 sem) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al suelo en <65a o con discapacidad grave) OR Barthel <80 OR CIF d >=3 OR fractura estabilizada OR fracaso tras grupo APiC)"
+      },
+      {
+        "priority": 8,
         "code": "COT_OR_PAIN_OR_MULTI",
         "label": "Atención Especializada Hospitalaria (COT / Clínica del Dolor / Multidisciplinar)",
         "color": "#991B1B",
-        "trigger": "Radiculopatía >6 sem refractaria con RMN / Estenosis invalidante -> COT-TeleCOT | Dolor crónico >3-6m refractario EVA >6 -> Clínica del Dolor | Conflicto laboral / Psicopatología grave / Waddell ≥3/5 -> Circuito Multidisciplinar (RBEC / Salud Mental / Trabajo Social)"
+        "trigger": "Radiculopatía >6 sem refractaria con RMN / Estenosis invalidante -> COT-TeleCOT | Dolor crónico >3-6m refractario EVA >6 -> Clínica del Dolor | Conflicto laboral / Psicopatología grave / Waddell >=3/5 -> Circuito Multidisciplinar (RBEC / Salud Mental / Trabajo Social)"
       }
     ],
     "specialty_referral_requirements": [
@@ -2125,6 +2139,10 @@
       {
         "service": "FisioAPiC (9E / FIS01)",
         "tests": "NO requiere imagen (contraindicada de rutina). Registro obligatorio en eCAP: CIM-10 + EVA + EuroQoL-5D + Roland-Morris + prueba de suelo + anotar grupo en MEA[P] + interconsulta 9E tipo CONS."
+      },
+      {
+        "service": "FisioAPiC — Grupo de Prefragilidad y Fragilidad (Excluido de Grupo Lumbar por suelo)",
+        "tests": "NO requiere imagen (contraindicado si fractura reciente en el último mes). Destinado a personas de edad avanzada con limitaciones funcionales que impiden bajar al suelo. 10-12 sesiones (1h/sem, máx. 10 personas). Valoración inicial recomendada (10-15 min) con SPPB y EuroQoL-5D."
       },
       {
         "service": "Servei de Rehabilitació (SR)",
