@@ -6,7 +6,7 @@
     "ca",
     "es"
   ],
-  "github_raw_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/data/",
+  "github_raw_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/data_modular_v2/data/",
   "shared": {
     "branding_ics": "shared/branding_ics.json",
     "cif_qualifiers": "shared/cif_qualifiers.json"

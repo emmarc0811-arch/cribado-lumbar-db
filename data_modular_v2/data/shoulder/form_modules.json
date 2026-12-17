@@ -1397,6 +1397,12 @@
               "es": "Artrosis glenohumeral confirmada"
             },
             {
+              "id": "artrosis_glenohumeral_avanzada_refractaria",
+              "key": "Artrosis glenohumeral avanzada refractaria",
+              "ca": "Artrosi glenohumeral avançada refractària (fracàs del tractament conservador)",
+              "es": "Artrosis glenohumeral avanzada refractaria (fracaso del tratamiento conservador)"
+            },
+            {
               "id": "tendinitis_calcificante_confirmada",
               "key": "Tendinitis calcificante confirmada",
               "ca": "Tendinitis calcificant confirmada",
@@ -1509,7 +1515,7 @@
             "ca": "M75.3 - Tendinitis calcificant de l'espatlla",
             "es": "M75.3 - Tendinitis calcificante del hombro"
           },
-          "fisioapic_basic": false
+          "fisioapic_basic": true
         },
         {
           "code": "M19.01",

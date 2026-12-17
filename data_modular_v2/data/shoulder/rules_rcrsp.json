@@ -79,8 +79,8 @@
         },
         "color": "#B45309",
         "trigger": {
-          "ca": "Fracàs de finestra terapèutica (infiltració CS realitzada sense millora i persisteix EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidesa passiva ≥50% RE / antepulsió <100° OR Tendinitis calcificant refractària (ESWT/barbotatge) OR Artrosi GH limitant (>60a) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracàs grup FisioAPiC",
-          "es": "Fracaso de ventana terapéutica (infiltración CS realizada sin mejoría y persiste EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidez pasiva ≥50% RE / antepulsión <100° OR Tendinitis calcificante refractaria (ESWT/barbotaje) OR Artrosis GH limitante (>60a) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracaso grupo FisioAPiC"
+          "ca": "Fracàs de finestra terapèutica (infiltració CS realitzada sense millora i persisteix EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidesa passiva ≥50% RE / antepulsió <100° OR Tendinitis calcificant refractària amb límit superat (EVA ≥7/SPADI >60%/infiltració sense millora → ESWT/barbotatge) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracàs grup FisioAPiC. NOTA: l'artrosi GH i la tendinitis calcificant NO són motiu de derivació per si soles; es decideix pels mateixos punts de tall que el dolor relacionat amb el maneguet (SDRMR)",
+          "es": "Fracaso de ventana terapéutica (infiltración CS realizada sin mejoría y persiste EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidez pasiva ≥50% RE / antepulsión <100° OR Tendinitis calcificante refractaria con límite superado (EVA ≥7/SPADI >60%/infiltración sin mejoría → ESWT/barbotaje) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracaso grupo FisioAPiC. NOTA: la artrosis GH y la tendinitis calcificante NO son motivo de derivación por sí solas; se decide con los mismos puntos de corte que el dolor relacionado con el manguito (RCRSP)"
         }
       },
       {
@@ -92,8 +92,8 @@
         },
         "color": "#991B1B",
         "trigger": {
-          "ca": "Fracàs després de cicle complet ≥12 setmanes de fisioteràpia activa ben executada (sense assolir MCID SPADI 8-13 pts) OR Inestabilitat traumàtica recurrent OR Inestabilitat atraumàtica refractària 6m (o visites repetides Urgències / subluxació persistent / IT >3m) OR Artrosi GH severa refractària OR SLAP en joves després de 3-6m",
-          "es": "Fracaso tras ciclo completo ≥12 semanas de fisioterapia activa bien ejecutada (sin alcanzar MCID SPADI 8-13 pts) OR Inestabilidad traumática recurrente OR Inestabilidad atraumática refractaria 6m (o visitas repetidas Urgencias / subluxación persistente / IT >3m) OR Artrosis GH severa refractaria OR SLAP en jóvenes tras 3-6m"
+          "ca": "Fracàs després de cicle complet ≥12 setmanes de fisioteràpia activa ben executada (sense assolir MCID SPADI 8-13 pts) OR Inestabilitat traumàtica recurrent OR Inestabilitat atraumàtica refractària 6m (o visites repetides Urgències / subluxació persistent / IT >3m) OR Artrosi GH avançada refractària (fracàs del tractament conservador) OR SLAP en joves després de 3-6m",
+          "es": "Fracaso tras ciclo completo ≥12 semanas de fisioterapia activa bien ejecutada (sin alcanzar MCID SPADI 8-13 pts) OR Inestabilidad traumática recurrente OR Inestabilidad atraumática refractaria 6m (o visitas repetidas Urgencias / subluxación persistente / IT >3m) OR Artrosis GH avanzada refractaria (fracaso del tratamiento conservador) OR SLAP en jóvenes tras 3-6m"
         }
       },
       {
@@ -152,8 +152,8 @@
           "es": "RE pasiva conservada (<50% pérdida) · Antepulsión >100°"
         },
         "high_cutoff": {
-          "ca": "RE passiva reduïda ≥50% o antepulsió <100° (Capsulitis / Artrosi GH -> Rx + SR)",
-          "es": "RE pasiva reducida ≥50% o antepulsión <100° (Capsulitis / Artrosis GH -> Rx + SR)"
+          "ca": "RE passiva reduïda ≥50% o antepulsió <100° (Capsulitis → Rx + SR; l'artrosi GH sola no exclou de FisioAPiC)",
+          "es": "RE pasiva reducida ≥50% o antepulsión <100° (Capsulitis → Rx + SR; la artrosis GH sola no excluye de FisioAPiC)"
         }
       },
       {
