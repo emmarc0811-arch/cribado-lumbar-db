@@ -1,0 +1,127 @@
+{
+  "education_and_metaphors_single_source": {
+    "note_for_ui": {
+      "ca": "RENDERITZAR EN UN ÚNIC MODAL ('Educació i Metàfores'). NO duplicar a la resta de l'app.",
+      "es": "RENDERIZAR EN UN ÚNICO MODAL ('Educación y Metáforas'). NO duplicar en el resto de la app."
+    },
+    "natural_history_for_doctor": {
+      "title": {
+        "ca": "Història Natural de la Patologia (Guió per al Professional)",
+        "es": "Historia Natural de la Patología (Guion para el Médico)"
+      },
+      "content": {
+        "ca": "El 85-90% dels episodis de dolor lumbar són benignes i inespecífics, amb una història natural molt favorable: el 70-80% milloren de forma notable en 4-6 setmanes (90-95% en 3 mesos) mantenint activitat habitual i evitant repòs al llit. Fins i tot en hèrnies discals amb dolor radicular, les extrusions presenten alta taxa de reabsorció espontània immunològica (3-12 mesos) i la recuperació fisiològica del bloqueig de conducció nerviós ronda les 10 setmanes sense cirurgia.",
+        "es": "El 85-90% de los episodios de dolor lumbar son benignos e inespecíficos, con una historia natural muy favorable: el 70-80% mejoran de forma notable en 4-6 semanas (90-95% en 3 meses) manteniendo actividad habitual y evitando reposo en cama. Incluso en hernias discales con dolor radicular, las extrusiones presentan alta tasa de reabsorción espontánea inmunológica (3-12 meses) y la recuperación fisiológica del bloqueo de conducción nervioso ronda las 10 semanas sin cirugía."
+      }
+    },
+    "metaphor_1_scott_dye": {
+      "title": {
+        "ca": "1. L'Embolcall de la Funció (Scott Dye) — Capacitat vs. Demanda Tissular",
+        "es": "1. El Envoltorio de la Función (Scott Dye) — Capacidad vs. Demanda Tisular"
+      },
+      "zones": [
+        {
+          "ca": "Zona de Subcàrrega Fisiològica: repòs excessiu/evitació -> descondicionament i atròfia (encongeix l'embolcall).",
+          "es": "Zona de Subcarga Fisiológica: reposo excesivo/evitación -> desacondicionamiento y atrofia (encoge el envoltorio)."
+        },
+        {
+          "ca": "Zona d'Homeòstasi (L'Embolcall de la Funció): equilibri biològic i tolerància a AVD sense irritació.",
+          "es": "Zona de Homeostasis (Envoltorio de la Función): equilibrio biológico y tolerancia a AVD sin irritación."
+        },
+        {
+          "ca": "Zona de Sobrecàrrega Suprafisiològica: altera l'homeòstasi i genera dolor/irritabilitat SENSE ruptura estructural; estímul clau per expandir l'embolcall (mecanotransducció).",
+          "es": "Zona de Sobrecarga Suprafisiológica: altera homeostasis y genera dolor/irritabilidad SIN rotura estructural; estímulo clave para expandir el envoltorio (mecanotransducción)."
+        },
+        {
+          "ca": "Zona de Fallada Estructural: càrrega massiva o freqüència extrema sense descans que supera la resistència física.",
+          "es": "Zona de Fallo Estructural: carga masiva o frecuencia extrema sin descanso que supera resistencia física."
+        }
+      ]
+    },
+    "metaphor_2_multidimensional_load": {
+      "title": {
+        "ca": "2. Càrrega Multidimensional i Biopsicosocial Acumulativa",
+        "es": "2. Carga Multidimensional y Biopsicosocial Acumulativa"
+      },
+      "content": {
+        "ca": "El sistema nerviós suma de forma acumulativa l'Estrès Mecànic (kg, velocitat, repeticions, postures mantingudes/isquèmia) i l'Estrès Psicosocial (kinesiofòbia, estrès emocional crònic, privació del son, nutrició i alerta central/Gatekeeper actiu).",
+        "es": "El sistema nervioso suma de forma acumulativa el Estrés Mecánico (kg, velocidad, repeticiones, posturas mantenidas/isquemia) y el Estrés Psicosocial (kinesiofobia, estrés emocional crónico, privación del sueño, nutrición y alerta central/Gatekeeper activo)."
+      }
+    },
+    "metaphor_3_cup": {
+      "title": {
+        "ca": "3. La Metàfora del Got (Louis Gifford / Paul Lagerman)",
+        "es": "3. La Metáfora del Vaso (Louis Gifford / Paul Lagerman)"
+      },
+      "content": {
+        "ca": "El Got és la capacitat actual; l'Aigua són les demandes acumulades (càrrega física, estrès, mal son, por); l'Aigua Vessada és el dolor. El dolor no vol dir que el got estigui trencat. L'educació i tècniques passives buiden aigua temporalment, però l'exercici progressiu és l'única cosa que FA EL GOT MÉS GRAN.",
+        "es": "El Vaso es la capacidad actual; el Agua son las demandas acumuladas (carga física, estrés, mal sueño, miedo); el Agua Derramada es el dolor. El dolor no significa que el vaso esté roto. La educación y técnicas pasivas vacían agua temporalmente, pero el ejercicio progresivo es lo único que HACE EL VASO MÁS GRANDE."
+      }
+    }
+  },
+  "actionable_recommendations": [
+    {
+      "trigger": "Tabaquismo",
+      "action": {
+        "ca": "Consell breu antitabac: la nicotina produeix vasoconstricció als platets vertebrals, empitjora la nutrició discal i amplifica el dolor.",
+        "es": "Consejo breve antitabaco: la nicotina produce vasoconstricción en los platillos vertebrales, empeora la nutrición discal y amplifica el dolor."
+      }
+    },
+    {
+      "trigger": "Sobrepeso / Obesidad (IMC elevado)",
+      "action": {
+        "ca": "Abordar càrrega mecànica i estat proinflamatori sistèmic mitjançant exercici aeròbic gradual de baix impacte i consell nutricional positiu.",
+        "es": "Abordar carga mecánica y estado proinflamatorio sistémico mediante ejercicio aeróbico gradual de bajo impacto y consejo nutricional positivo."
+      }
+    },
+    {
+      "trigger": "Sedentarismo / baja actividad física",
+      "action": {
+        "ca": "Evitar repòs al llit (Grau A). Explicar L'Embolcall de la Funció (Scott Dye): caminar diàriament i mobilitzar-se expandeix la tolerància tissular.",
+        "es": "Evitar reposo en cama (Grado A). Explicar el Envoltorio de la Función de Scott Dye: caminar a diario y movilizarse expande la tolerancia tisular."
+      }
+    },
+    {
+      "trigger": "Sobrecarga ergonómica laboral / posturas mantenidas",
+      "action": {
+        "ca": "Prioritzar variabilitat postural (micropauses cada 30-45 min), ús de frontissa de maluc (hip hinge) i exposició progressiva a càrregues reals del lloc.",
+        "es": "Priorizar variabilidad postural (micropausas cada 30-45 min), uso de bisagra de cadera (hip hinge) y exposición progresiva a cargas reales del puesto."
+      }
+    },
+    {
+      "trigger": "Mala calidad del sueño / estrés elevado",
+      "action": {
+        "ca": "Higiene del son i regulació de l'estrès: dormir malament redueix el llindar nociceptiu i omple el got de demandes al·lostàtiques.",
+        "es": "Higiene del sueño y regulación del estrés: dormir mal reduce el umbral nociceptivo y llena el vaso de demandas alostáticas."
+      }
+    },
+    {
+      "trigger": "YELLOW_FLAGS",
+      "action": {
+        "ca": "Aplicar La Metàfora del Got (Louis Gifford) i senyals de seguretat (SIMs): desmitificar 'desgast = canes interiors' i pautar exposició gradual contingent al temps.",
+        "es": "Aplicar Metáfora del Vaso y señales de seguridad (SIMs): desmitificar 'desgaste = canas interiores' y pautar exposición gradual contingente al tiempo."
+      }
+    },
+    {
+      "trigger": "ORANGE_FLAGS",
+      "action": {
+        "ca": "Valorar estat d'ànim (PHQ-9/HADS), fomentar activitats gratificants progressives i valorar suport per RBEC a AP.",
+        "es": "Valorar estado de ánimo (PHQ-9/HADS), fomentar actividades gratificantes progresivas y valorar soporte por RBEC en AP."
+      }
+    },
+    {
+      "trigger": "BLUE_BLACK_FLAGS",
+      "action": {
+        "ca": "Evitar baixa laboral passiva prolongada; pla de retorn progressiu i, si existeix conflicte laboral actiu, derivar a circuit multidisciplinari.",
+        "es": "Evitar baja laboral pasiva prolongada; plan de retorno progresivo y, si existe conflicto laboral activo, derivar a circuito multidisciplinar."
+      }
+    },
+    {
+      "trigger": "SAFETY_NET",
+      "action": {
+        "ca": "Xarxa de seguretat (sempre visible en alta a AP): reconsultar urgentment si apareix debilitat nova a les cames, anestèsia perineal, alteració d'esfínters, febre o dolor nocturn progressiu.",
+        "es": "Red de seguridad (siempre visible en alta a AP): reconsultar urgente si aparece debilidad nueva en piernas, anestesia perineal, alteración de esfínteres, fiebre o dolor nocturno progresivo."
+      }
+    }
+  ]
+}

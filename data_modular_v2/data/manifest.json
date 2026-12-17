@@ -1,0 +1,42 @@
+{
+  "schema_format": "ics-msk-modular-v2",
+  "version": "2.0.0",
+  "last_updated": "2026-12-15",
+  "languages": [
+    "ca",
+    "es"
+  ],
+  "github_raw_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/data/",
+  "shared": {
+    "branding_ics": "shared/branding_ics.json",
+    "cif_qualifiers": "shared/cif_qualifiers.json"
+  },
+  "pathologies": {
+    "lumbar": {
+      "version": "9.2.0",
+      "files": {
+        "meta_ui": "lumbar/meta_ui.json",
+        "form_modules": "lumbar/form_modules.json",
+        "rules": "lumbar/rules_catsalut.json",
+        "education_recommendations": "lumbar/education_recommendations.json",
+        "exercises": "lumbar/exercises_canal_salut.json",
+        "bibliography": "lumbar/bibliography.json",
+        "guides_visuals": "lumbar/guides_visuals.json",
+        "demos": "lumbar/demos.json"
+      }
+    },
+    "shoulder": {
+      "version": "1.2.0",
+      "files": {
+        "meta_ui": "shoulder/meta_ui.json",
+        "form_modules": "shoulder/form_modules.json",
+        "rules": "shoulder/rules_rcrsp.json",
+        "education_recommendations": "shoulder/education_recommendations.json",
+        "exercises": "shoulder/exercises_star.json",
+        "bibliography": "shoulder/bibliography.json",
+        "guides_visuals": "shoulder/guides_visuals.json",
+        "demos": "shoulder/demos.json"
+      }
+    }
+  }
+}

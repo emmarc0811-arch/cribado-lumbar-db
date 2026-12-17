@@ -1,0 +1,1303 @@
+{
+  "exercise_prescription_engine": {
+    "id": "CANAL_SALUT_EXERCISE_PRESCRIBER",
+    "source_authority": "Canal Salut — Departament de Salut (Generalitat de Catalunya) · Material de suport FisioAPiC",
+    "official_portal_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+    "location_in_app": {
+      "ca": "Desplegable interactiu dins de la Secció 4 ('Pla d'Acció') a la Vista 2 d'Informe",
+      "es": "Desplegable interactivo dentro de la Sección 4 ('Plan de Acción') en la Vista 2 de Informe"
+    },
+    "trigger_label": {
+      "ca": "Prescripció Oficial Canal Salut (Nivell, Sobrecàrrega Progressiva, RPE, Durada i PDF Imprimible)",
+      "es": "Prescripción Oficial Canal Salut (Nivel, Sobrecarga Progresiva, RPE, Duración y PDF Imprimible)"
+    },
+    "default_open": false,
+    "pdf_delivery_architecture": {
+      "recommended_mode": "ICS_COVER_PAGE_PLUS_INTACT_OFFICIAL_PDF",
+      "legal_and_layout_rationale": {
+        "ca": "Els PDFs oficials de Canal Salut (Generalitat de Catalunya / ProET-CFC) estan subjectes a llicència CC BY-NC-ND (Sense Obres Derivades) i ocupen tota la superfície útil (especialment S2, de 2 pàgines completes). Per això, l'app genera una Pàgina 1 pròpia (Portada de Prescripció Personalitzada ICS) i fusiona darrere, intactes, totes les pàgines del PDF oficial mitjançant pdf-lib.",
+        "es": "Los PDFs oficiales de Canal Salut (Generalitat de Catalunya / ProET-CFC) están sujetos a licencia CC BY-NC-ND (Sin Obras Derivadas) y ocupan toda la superficie útil (especialmente S2, de 2 páginas completas). Por ello, la app genera una Página 1 propia (Portada de Prescripción Personalizada ICS) y fusiona detrás, intactas, todas las páginas del PDF oficial mediante pdf-lib."
+      },
+      "local_pdf_folder_path": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/",
+      "expected_filenames": [
+        "exercicis-columna-lumbar-S1.pdf",
+        "exercicis-columna-lumbar-S2.pdf",
+        "exercicis-columna-lumbar-S3.pdf",
+        "exercicis-columna-lumbar-S4.pdf",
+        "exercicis-columna-lumbar-S5.pdf",
+        "exercicis-columna-lumbar-S6.pdf"
+      ],
+      "official_footer_pain_nuance": {
+        "ca": "Nota clínica sobre el peu de pàgina de la fitxa oficial ('No has de sentir dolor mentre els fas'): una molèstia lleu-moderada tolerable durant l'exercici (fins a 3-4/10) és segura i acceptable sempre que desaparegui i torni al nivell basal en menys de 24 hores (Regla de les 24h / Green Channel). Aturar només davant dolor agut/punxant (>5/10) o irradiació nova cap a la cama.",
+        "es": "Nota clínica sobre el pie de página de la ficha oficial ('No has de sentir dolor mentre els fas'): una molestia leve-moderada tolerable durante el ejercicio (hasta 3-4/10) es segura y aceptable siempre que desaparezca y regrese a su nivel basal en menos de 24 horas (Regla de las 24h / Green Channel). Detener solo ante dolor agudo/punzante (>5/10) o irradiación nueva hacia la pierna."
+      },
+      "fallback_if_local_pdfs_missing": {
+        "ca": "Si els 6 PDFs oficials no es poden descarregar, l'app descarrega la Pàgina 1 (Portada de Prescripció ICS completa amb els números seleccionats i codi QR cap a canalsalut.gencat.cat/fisioapic-lumbar) i ofereix l'enllaç directe al portal oficial.",
+        "es": "Si algún PDF no pudiera cargarse desde GitHub Raw, la app descarga la Página 1 (Portada de Prescripción ICS completa con los números seleccionados y código QR hacia canalsalut.gencat.cat/fisioapic-lumbar) y ofrece el enlace directo al portal oficial."
+      },
+      "github_raw_pdf_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/"
+    },
+    "progression_algorithm_by_pain_mechanism": [
+      {
+        "mechanism": {
+          "ca": "Nociceptiu amb baixa irritabilitat",
+          "es": "Nociceptivo con baja irritabilidad"
+        },
+        "strategy": {
+          "ca": "Progressió objectiva basada en el rendiment (pujar repeticions, sèries, temps sota tensió o resistència en increments petits).",
+          "es": "Progresión objetiva basada en rendimiento (subir repeticiones, series, tiempo bajo tensión o resistencia en incrementos pequeños)."
+        },
+        "monitoring": {
+          "ca": "Dolor tolerable durant la sessió (EVA ≤ 3-4/10) amb retorn obligatori al nivell basal abans de 24 hores (Green Channel).",
+          "es": "Dolor tolerable durante la sesión (EVA ≤ 3-4/10) con retorno obligatorio al nivel basal antes de 24 horas (Green Channel)."
+        }
+      },
+      {
+        "mechanism": {
+          "ca": "Nociceptiu amb irritabilitat moderada/alta (inclou Modic 1 / HIZ)",
+          "es": "Nociceptivo con irritabilidad moderada/alta (incluye Modic 1 / HIZ)"
+        },
+        "strategy": {
+          "ca": "Model híbrid conservador: prioritzar freqüència suau, evitar compressions axials altes i progressar només després de 3 sessions sense brot.",
+          "es": "Modelo híbrido conservador: priorizar frecuencia suave, evitar compresiones axiales altas y progresar solo tras 3 sesiones sin brote."
+        },
+        "monitoring": {
+          "ca": "Comprovació estricta a les 24-48 hores (dolor, rigidesa matinal, son). Si hi ha brot prolongat: pausar o retrocedir un nivell (Hold / Step-back).",
+          "es": "Chequeo estricto a las 24-48 horas (dolor, rigidez matinal, sueño). Si hay brote prolongado: pausar o retroceder un nivel (Hold / Step-back)."
+        }
+      },
+      {
+        "mechanism": {
+          "ca": "Nociplàstic / Sensibilització Central / Alta Kinesiofòbia (STarT Back Alt)",
+          "es": "Nociplástico / Sensibilización Central / Alta Kinesiofobia (STarT Back Alto)"
+        },
+        "strategy": {
+          "ca": "Progressió contingent al TEMPS (quotes preestablertes), començant al 70% de la tolerància basal i incrementant 10-15% per setmana.",
+          "es": "Progresión contingente al TIEMPO (cuotas preestablecidas), empezando al 70% de la tolerancia basal e incrementando 10-15% por semana."
+        },
+        "monitoring": {
+          "ca": "Prioritzar consistència, confiança i exposició gradual per sobre de petites fluctuacions puntuals del dolor.",
+          "es": "Priorizar consistencia, confianza y exposición gradual por encima de pequeñas fluctuaciones puntuales del dolor."
+        }
+      },
+      {
+        "mechanism": {
+          "ca": "Dolor Radicular / Neuropàtic Perifèric (sense dèficit motor greu MRC < 4/5)",
+          "es": "Dolor Radicular / Neuropático Periférico (sin déficit motor MRC < 4/5)"
+        },
+        "strategy": {
+          "ca": "Afegir obertura foraminal i lliscaments suaus (sliders) abans de la fitxa de Canal Salut; suspendre qualsevol exercici que periferitzi símptomes cap a la cama.",
+          "es": "Añadir apertura foraminal y deslizamientos suaves (sliders) antes de la ficha de Canal Salut; suspender cualquier ejercicio que periferice síntomas hacia la pierna."
+        },
+        "monitoring": {
+          "ca": "Buscar centralització o estabilitat de símptomes distals i control a 24 hores.",
+          "es": "Buscar centralización o estabilidad de síntomas distales y control a 24 horas."
+        }
+      }
+    ],
+    "rpe_borg_cr10_reference": [
+      {
+        "rpe": "1-2",
+        "label": {
+          "ca": "Molt suau",
+          "es": "Muy suave"
+        },
+        "meaning": {
+          "ca": "Esforç mínim, respiració totalment normal.",
+          "es": "Esfuerzo mínimo, respiración totalmente normal."
+        }
+      },
+      {
+        "rpe": "3-4",
+        "label": {
+          "ca": "Suau / Lleuger",
+          "es": "Suave / Ligero"
+        },
+        "meaning": {
+          "ca": "Treball còmode i fluid; permet parlar sense esforç (ideal Nivell Inicial 1).",
+          "es": "Trabajo cómodo y fluido; permite hablar sin esfuerzo (ideal Nivell Inicial 1)."
+        }
+      },
+      {
+        "rpe": "5-6",
+        "label": {
+          "ca": "Moderat",
+          "es": "Moderado"
+        },
+        "meaning": {
+          "ca": "Es nota el treball muscular en les darreres repeticions amb tècnica neta (ideal Inicial 2 / Intermedi 1).",
+          "es": "Se nota el trabajo muscular en las últimas repeticiones con técnica limpia (ideal Inicial 2 / Intermedi 1)."
+        }
+      },
+      {
+        "rpe": "7-8",
+        "label": {
+          "ca": "Intens controlat",
+          "es": "Intenso controlado"
+        },
+        "meaning": {
+          "ca": "Desafiant però segur; queden 2-3 repeticions en reserva (RIR 2-3) sense perdre alineació (ideal Intermedi 2 / Avançat).",
+          "es": "Desafiante pero seguro; quedan 2-3 repeticiones en reserva (RIR 2-3) sin perder alineación (ideal Intermedi 2 / Avançat)."
+        }
+      },
+      {
+        "rpe": "9-10",
+        "label": {
+          "ca": "Màxim",
+          "es": "Máximo"
+        },
+        "meaning": {
+          "ca": "NO recomanat en rehabilitació lumbar a Atenció Primària.",
+          "es": "NO recomendado en rehabilitación lumbar en Atención Primaria."
+        }
+      }
+    ],
+    "canal_salut_levels": [
+      {
+        "level_id": "CS_S2_INICIAL_1",
+        "session_code": "2.1",
+        "official_title": "Exercicis columna lumbar. Sessió 2. Nivell inicial 1",
+        "level_group": "Nivell Inicial",
+        "local_pdf_filename": "exercicis-columna-lumbar-S1.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Recomanat en fase aguda/subaguda amb irritabilitat moderada-alta (EVA 5-6), alta kinesiofòbia/STarT Back Alt, dificultat per baixar a terra (exercicis en cadira i supí) o descondicionament acusat.",
+          "es": "Recomendado en fase aguda/subaguda con irritabilidad moderada-alta (EVA 5-6), alta kinesiofobia/STarT Back Alto, dificultad para bajar al suelo (ejercicios en silla y supino) o desacondicionamiento acusado."
+        },
+        "acute_note": {
+          "ca": "En lumbàlgia aguda (<6 setm.) inespecífica sense alarma, les GPC indiquen que l'eix principal és mantenir-se actiu i evitar repòs; aquesta fitxa actua com a suport suau de mobilitat i confiança sense sobrecàrrega.",
+          "es": "En lumbalgia aguda (<6 sem) inespecífica sin alarma, las GPC indican que el eje principal es mantenerse activo y evitar reposo; esta ficha actúa como apoyo suave de movilidad y confianza sin sobrecarga."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "15 - 20 minuts per sessió",
+            "es": "15 - 20 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "4 - 5 dies/setmana (es pot realitzar diàriament per la seva baixa càrrega mecànica)",
+            "es": "4 - 5 días/semana (puede realizarse a diario por su baja carga mecánica)"
+          },
+          "sets_and_reps_start": {
+            "ca": "2 sèries × 8 - 10 repeticions (retencions suaus de 2 - 3 segons, descans 60 s)",
+            "es": "2 series × 8 - 10 repeticiones (retenciones suaves de 2 - 3 segundos, descanso 60 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 3 - 4 / 10 (Suau i fluid, sense contenir la respiració)",
+            "es": "RPE 3 - 4 / 10 (Suave y fluido, sin contener la respiración)"
+          },
+          "aerobic_complement": {
+            "ca": "Caminada fraccionada diària: 2 blocs de 10 - 15 min en terreny pla (RPE 3-4/10).",
+            "es": "Caminata fraccionada diaria: 2 bloques de 10 - 15 min en terreno llano (RPE 3-4/10)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmana 1: Prioritzar tècnica, respiració fluida i perdre por al moviment (2×8-10 reps).",
+            "es": "Semana 1: Priorizar técnica, respiración fluida y perder miedo al movimiento (2×8-10 reps)."
+          },
+          {
+            "ca": "Setmana 2: Augmentar a 3 sèries × 10-12 reps o prolongar l'activació suau a 4-5 segons i sumar +5 min de caminada diària.",
+            "es": "Semana 2: Aumentar a 3 series × 10-12 reps o prolongar la activación suave a 4-5 segundos y sumar +5 min de caminata diaria."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "1 a 2 setmanes",
+          "es": "1 a 2 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "Completa 3 sessions consecutives a 3×12 reps amb tècnica còmoda, RPE percebut ≤ 3/10 i dolor durant l'exercici ≤ 3/10 que torna al nivell basal en < 24 hores (Green Channel).",
+          "es": "Completa 3 sesiones consecutivas a 3×12 reps con técnica cómoda, RPE percibido ≤ 3/10 y dolor durante el ejercicio ≤ 3/10 que regresa a su nivel basal en < 24 horas (Green Channel)."
+        },
+        "step_back_rule": {
+          "ca": "Si apareix un brot que no cedeix en 24-48h, reduir repeticions un 30% i mantenir només respiració i caminada suau 48h.",
+          "es": "Si aparece un brote que no cede en 24-48h, reducir repeticiones un 30% y mantener solo respiración y caminata suave 48h."
+        },
+        "pdf_pages": 3,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Ventilació abdominodiafragmàtica",
+            "position": {
+              "ca": "Supí (llit/màrfega)",
+              "es": "Supino (cama/colchoneta)"
+            },
+            "focus": {
+              "ca": "Respiració i modulació autonòmica (3s-2s-5s)",
+              "es": "Respiración y modulación autonómica (3s-2s-5s)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "Girs",
+            "position": "En cadira",
+            "focus": {
+              "ca": "Mobilitat toracolumbar suau en rotació",
+              "es": "Movilidad toracolumbar suave en rotación"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name_ca": "Gat vaca en cadira",
+            "position": "En cadira",
+            "focus": {
+              "ca": "Flexoextensió suau sense baixar a terra",
+              "es": "Flexo-extensión suave sin bajar al suelo"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Activació del transvers abdominal",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Control abdominal suau (2s activar / 4s relaxar)",
+              "es": "Control abdominal suave (2s activar / 4s relajar)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name_ca": "Basculació pelviana",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Mobilitat lumbopèlvica sagital",
+              "es": "Movilidad lumbopélvica sagital"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name_ca": "Rellotge pelvià",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Control propioceptiu pelvià multidireccional",
+              "es": "Control propioceptivo pélvico multidireccional"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name_ca": "Rotació lumbar estirats",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Mobilitat en rotació suau",
+              "es": "Movilidad en rotación suave"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament lumbar",
+            "position": {
+              "ca": "Supí (genolls al pit)",
+              "es": "Supino (rodillas al pecho)"
+            },
+            "focus": {
+              "ca": "Descàrrega lumbar en flexió",
+              "es": "Descarga lumbar en flexión"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Útil en patró facetari o estenosi; dosificar si hi ha alta irritabilitat discal en flexió.",
+              "es": "Útil en patrón facetario o estenosis; dosificar si hay alta irritabilidad discal en flexión."
+            }
+          },
+          {
+            "num": 9,
+            "name_ca": "Estirament lumbar en rotació",
+            "position": {
+              "ca": "Supí (braços en creu)",
+              "es": "Supino (brazos en cruz)"
+            },
+            "focus": {
+              "ca": "Flexibilitat i descàrrega en rotació",
+              "es": "Flexibilidad y descarga en rotación"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S1.pdf"
+      },
+      {
+        "level_id": "CS_S3_INICIAL_2",
+        "session_code": "3.1",
+        "official_title": "Exercicis columna lumbar. Sessió 3. Nivell inicial 2",
+        "level_group": "Nivell Inicial",
+        "local_pdf_filename": "exercicis-columna-lumbar-S2.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Recomanat en agut en resolució o subagut (6-12 setm.) amb irritabilitat moderada-baixa (EVA 4-5, RMDQ 8-13), que tolera bé el decúbit i busca consolidar mobilitat i control basal.",
+          "es": "Recomendado en agudo en resolución o subagudo (6-12 sem) con irritabilidad moderada-baja (EVA 4-5, RMDQ 8-13), que tolera bien el decúbito y busca consolidar movilidad y control basal."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "20 - 25 minuts per sessió",
+            "es": "20 - 25 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "3 - 4 dies/setmana",
+            "es": "3 - 4 días/semana"
+          },
+          "sets_and_reps_start": {
+            "ca": "2 - 3 sèries × 10 repeticions (retencions de 5 segons, descans 60 - 90 s)",
+            "es": "2 - 3 series × 10 repeticiones (retenciones de 5 segundos, descanso 60 - 90 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 4 - 5 / 10 (Moderat-suau, controlant el moviment)",
+            "es": "RPE 4 - 5 / 10 (Moderado-suave, controlando el movimiento)"
+          },
+          "aerobic_complement": {
+            "ca": "Caminada contínua o bicicleta estàtica: 20 - 25 min, 3 - 5 dies/setmana (RPE 4-5/10).",
+            "es": "Caminata continua o bicicleta estática: 20 - 25 min, 3 - 5 días/semana (RPE 4-5/10)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmana 1: Consolidar 2-3 sèries × 10 repeticions amb bona alineació lumbopèlvica.",
+            "es": "Semana 1: Consolidar 2-3 series × 10 repeticiones con buena alineación lumbopélvica."
+          },
+          {
+            "ca": "Setmana 2: Pujar volum a 3 sèries × 12 repeticions o augmentar isometries a 6-8 segons.",
+            "es": "Semana 2: Subir volumen a 3 series × 12 repeticiones o aumentar isometrías a 6-8 segundos."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "2 setmanes",
+          "es": "2 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "Realitza 3×12 repeticions amb control fluid, sense fatiga excessiva (RPE baixa a ≤ 4/10) i sense augment del dolor a les 24-48 hores.",
+          "es": "Realiza 3×12 repeticiones con control fluido, sin fatiga excesiva (RPE desciende a ≤ 4/10) y sin aumento del dolor a las 24-48 horas."
+        },
+        "step_back_rule": {
+          "ca": "Si el dolor supera 4/10 durant la sessió o persisteix > 24h, mantenir a Nivell Inicial 1 una setmana addicional.",
+          "es": "Si el dolor supera 4/10 durante la sesión o persiste > 24h, mantener en Nivell Inicial 1 una semana adicional."
+        },
+        "pdf_pages": 2,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Ventilació costodiafragmàtica",
+            "position": "En cadira",
+            "focus": {
+              "ca": "Control respiratori costal (3s-2s-5s)",
+              "es": "Control respiratorio costal (3s-2s-5s)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "Flexió de genoll amb control abdominal",
+            "position": {
+              "ca": "Pron (coixí sota abdomen)",
+              "es": "Prono (cojín bajo abdomen)"
+            },
+            "focus": {
+              "ca": "Dissociació genoll-pelvis en pron",
+              "es": "Disociación rodilla-pelvis en prono"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Vigilar tolerància si hi ha irritació radicular alta (L2-L4 / test femoral positiu).",
+              "es": "Vigilar tolerancia si hay irritación radicular alta (L2-L4 / test femoral positivo)."
+            }
+          },
+          {
+            "num": 3,
+            "name_ca": "Elevació de la pelvis",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Pont pelvià bàsic (cadena posterior)",
+              "es": "Puente pélvico básico (cadena posterior)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Isomètric de gluti",
+            "position": {
+              "ca": "Supí (cames estirades)",
+              "es": "Supino (piernas estiradas)"
+            },
+            "focus": {
+              "ca": "Activació glútia suau sense càrrega articular",
+              "es": "Activación glútea suave sin carga articular"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name_ca": "Isomètric abdominal amb flexió de genoll i maluc",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Estabilitat abdominal isomètrica (pressió mà-cuixa)",
+              "es": "Estabilidad abdominal isométrica (presión mano-muslo)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name_ca": "Lliscament d'extremitats inferiors",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Control pelvià dinàmic lliscant taló",
+              "es": "Control pélvico dinámico deslizando talón"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name_ca": "Baixada alterna de cames flexionades a 90°",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Control abdominal en palanca mitjana",
+              "es": "Control abdominal en palanca media"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament de la musculatura glútia i piramidal",
+            "position": {
+              "ca": "Supí (figura 4)",
+              "es": "Supino (figura 4)"
+            },
+            "focus": {
+              "ca": "Descàrrega glútia i rotadors externs",
+              "es": "Descarga glútea y rotadores externos"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S2.pdf"
+      },
+      {
+        "level_id": "CS_S4_INTERMEDI_1",
+        "session_code": "4.1",
+        "official_title": "Exercicis columna lumbar. Sessió 4. Nivell intermedi 1",
+        "level_group": "Nivell Intermedi",
+        "local_pdf_filename": "exercicis-columna-lumbar-S3.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Nivell d'entrada habitual en dolor subagut o crònic mecànic amb dolor controlat (EVA ≤ 4-5, RMDQ ≤ 13, baixa irritabilitat i capaç d'anar a terra de forma autònoma).",
+          "es": "Nivel de entrada habitual en dolor subagudo o crónico mecánico con dolor controlado (EVA ≤ 4-5, RMDQ ≤ 13, baja irritabilidad y capaz de ir al suelo de forma autónoma)."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "25 - 30 minuts per sessió",
+            "es": "25 - 30 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "3 dies/setmana (en dies alterns per afavorir l'adaptació tissular en el descans)",
+            "es": "3 días/semana (en días alternos para favorecer la adaptación tisular en el descanso)"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 sèries × 10 repeticions (o 15-20 s en isomètrics; descans 60 s)",
+            "es": "3 series × 10 repeticiones (o 15-20 s en isométricos; descanso 60 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 5 - 6 / 10 (Moderat; les darreres 2-3 repeticions suposen un esforç clar)",
+            "es": "RPE 5 - 6 / 10 (Moderado; las últimas 2-3 repeticiones suponen un esfuerzo claro)"
+          },
+          "aerobic_complement": {
+            "ca": "Caminada ràpida, bicicleta o natació: 25 - 30 min, 3 - 5 dies/setmana (RPE 5-6/10).",
+            "es": "Caminata rápida, bicicleta o natación: 25 - 30 min, 3 - 5 días/semana (RPE 5-6/10)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmanes 1-2: 3 sèries × 10 repeticions a ritme controlat (2 s pujada / 2 s baixada).",
+            "es": "Semanas 1-2: 3 series × 10 repeticiones a ritmo controlado (2 s subida / 2 s bajada)."
+          },
+          {
+            "ca": "Setmana 3: Augmentar a 3 sèries × 12-15 repeticions o afegir 2-3 s de pausa isomètrica en el punt de màxima contracció.",
+            "es": "Semana 3: Aumentar a 3 series × 12-15 repeticiones o añadir 2-3 s de pausa isométrica en el punto de máxima contracción."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "2 a 3 setmanes",
+          "es": "2 a 3 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "Completa 3×12-15 reps amb RPE ≤ 5/10, excel·lent qualitat tècnica sense compensacions i resposta estable a 24h.",
+          "es": "Completa 3×12-15 reps con RPE ≤ 5/10, excelente calidad técnica sin compensaciones y respuesta estable a 24h."
+        },
+        "step_back_rule": {
+          "ca": "Si la tècnica es deteriora o hi ha brot > 24-48h, reduir a 2 sèries o intercalar 1 setmana de Nivell Inicial 2.",
+          "es": "Si la técnica se deteriora o hay brote > 24-48h, reducir a 2 series o intercalar 1 semana de Nivell Inicial 2."
+        },
+        "pdf_pages": 3,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Elevació de la cama lateral",
+            "position": {
+              "ca": "Decúbit lateral",
+              "es": "Decúbito lateral"
+            },
+            "focus": {
+              "ca": "Força gluti mitjà / estabilitat frontal",
+              "es": "Fuerza glúteo medio / estabilidad frontal"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "La cloïssa",
+            "position": {
+              "ca": "Decúbit lateral (90°)",
+              "es": "Decúbito lateral (90°)"
+            },
+            "focus": {
+              "ca": "Rotadors externs i gluti mitjà (Clamshell)",
+              "es": "Rotadores externos y glúteo medio (Clamshell)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name_ca": "Pont de pelvis",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Força glútia amb retroversió controlada",
+              "es": "Fuerza glútea con retroversión controlada"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Elevació de la cama",
+            "position": {
+              "ca": "Supí (cama estesa)",
+              "es": "Supino (pierna extendida)"
+            },
+            "focus": {
+              "ca": "Control abdominal + flexor de maluc",
+              "es": "Control abdominal + flexor cadera"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Ometre o adaptar si reprodueix dolor radicular (SLR positiu).",
+              "es": "Omitir o adaptar si reproduce dolor radicular (SLR positivo)."
+            }
+          },
+          {
+            "num": 5,
+            "name_ca": "Mobilització de pilota/pes",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Estabilitat lumbopèlvica amb càrrega de braços",
+              "es": "Estabilidad lumbopélvica con carga de brazos"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name_ca": "Mig esquat isomètric",
+            "position": {
+              "ca": "Dret a paret (90°)",
+              "es": "De pie en pared (90°)"
+            },
+            "focus": {
+              "ca": "Resistència de quàdriceps i control axial",
+              "es": "Resistencia de cuádriceps y control axial"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name_ca": "Estirament de gluti i isquiotibials",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Flexibilitat cadena posterior",
+              "es": "Flexibilidad cadena posterior"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "En perfil radicular realitzar suau tipus slider sense provocar tensió neural aguda.",
+              "es": "En perfil radicular realizar suave tipo slider sin provocar tensión neural aguda."
+            }
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament d'extensors de maluc drets",
+            "position": {
+              "ca": "Dret (cames creuades)",
+              "es": "De pie (piernas cruzadas)"
+            },
+            "focus": {
+              "ca": "Flexió anterior global en càrrega",
+              "es": "Flexión anterior global en carga"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Ometre en fases d'alta irritabilitat discal en flexió o radiculàlgia activa.",
+              "es": "Omitir en fases de alta irritabilidad discal en flexión o radiculalgia activa."
+            }
+          },
+          {
+            "num": 9,
+            "name_ca": "Estirament de quàdriceps drets",
+            "position": {
+              "ca": "Dret",
+              "es": "De pie"
+            },
+            "focus": {
+              "ca": "Flexibilitat cadena anterior",
+              "es": "Flexibilidad cadena anterior"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S3.pdf"
+      },
+      {
+        "level_id": "CS_S5_INTERMEDI_2",
+        "session_code": "5.1",
+        "official_title": "Exercicis columna lumbar. Sessió 5. Nivell intermedi 2",
+        "level_group": "Nivell Intermedi",
+        "local_pdf_filename": "exercicis-columna-lumbar-S4.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Recomanat després de superar Intermedi 1 o en lumbàlgia crònica/recurrent amb bona capacitat física basal (EVA ≤ 3-4, RMDQ ≤ 8) que necessita expandir el seu Embolcall de la Funció.",
+          "es": "Recomendado tras superar Intermedi 1 o en lumbalgia crónica/recurrente con buena capacidad física basal (EVA ≤ 3-4, RMDQ ≤ 8) que necesita expandir su Envoltorio de la Función."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "30 minuts per sessió",
+            "es": "30 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "3 dies/setmana (dies alterns)",
+            "es": "3 días/semana (días alternos)"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 sèries × 10 - 12 repeticions (o 20-30 s en isomètrics; descans 60 s)",
+            "es": "3 series × 10 - 12 repeticiones (o 20-30 s en isométricos; descanso 60 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 6 - 7 / 10 (Moderat-intens, deixant 3 repeticions en reserva)",
+            "es": "RPE 6 - 7 / 10 (Moderado-intenso, dejando 3 repeticiones en reserva)"
+          },
+          "aerobic_complement": {
+            "ca": "Activitat aeròbica moderada: 30 min, 3 - 5 dies/setmana (RPE 6/10).",
+            "es": "Actividad aeróbica moderada: 30 min, 3 - 5 días/semana (RPE 6/10)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmana 1: Adaptació a la nova complexitat coordinativa (3×10 reps, RPE 6).",
+            "es": "Semana 1: Adaptación a la nueva complejidad coordinativa (3×10 reps, RPE 6)."
+          },
+          {
+            "ca": "Setmana 2: Progressar a 3×12 reps o augmentar el temps sota tensió (baixada lenta en 3 segons).",
+            "es": "Semana 2: Progresar a 3×12 reps o aumentar el tiempo bajo tensión (bajada lenta en 3 segundos)."
+          },
+          {
+            "ca": "Setmana 3: Reduir descans a 45 s o introduir banda elàstica suau / palanca més llarga.",
+            "es": "Semana 3: Reducir descanso a 45 s o introducir banda elástica suave / palanca más larga."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "3 setmanes (mesocicle d'adaptació)",
+          "es": "3 semanas (mesociclo de adaptación)"
+        },
+        "criteria_to_advance": {
+          "ca": "Tolera 3 setmanes completes a 3×12 reps amb RPE ≤ 5-6/10, millora en activitats quotidianes (AVD) i recuperació completa en < 24h.",
+          "es": "Tolera 3 semanas completas a 3×12 reps con RPE ≤ 5-6/10, mejoría en actividades cotidianas (AVD) y recuperación completa en < 24h."
+        },
+        "step_back_rule": {
+          "ca": "Mantenir una setmana extra sense pujar càrrega si apareix fatiga acumulada o rigidesa matinal > 45 min l'endemà.",
+          "es": "Mantener una semana extra sin subir carga si aparece fatiga acumulada o rigidez matinal > 45 min al día siguiente."
+        },
+        "pdf_pages": 3,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Pont de glutis amb extensió de braços",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": "Cadena posterior + control troncal",
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "Mobilitat activa gat i gos",
+            "position": {
+              "ca": "Quadrupèdia",
+              "es": "Cuadrupedia"
+            },
+            "focus": {
+              "ca": "Mobilitat segmentària global (Cat-Camel)",
+              "es": "Movilidad segmentaria global (Cat-Camel)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name_ca": "Balanceig en quadrupèdia",
+            "position": {
+              "ca": "Quadrupèdia",
+              "es": "Cuadrupedia"
+            },
+            "focus": {
+              "ca": "Dissociació maluc-lumbar en càrrega parcial",
+              "es": "Disociación cadera-lumbar en carga parcial"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Elevació alterna de braç i cama, de genolls",
+            "position": {
+              "ca": "Quadrupèdia",
+              "es": "Cuadrupedia"
+            },
+            "focus": {
+              "ca": "Estabilitat antirotacional i extensors (Bird-Dog)",
+              "es": "Estabilidad antirotacional y extensores (Bird-Dog)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name_ca": "Planxa amb suport de genolls",
+            "position": {
+              "ca": "Pron (avantbraços i genolls)",
+              "es": "Prono (antebrazos y rodillas)"
+            },
+            "focus": {
+              "ca": "Resistència paret abdominal anterior",
+              "es": "Resistencia pared abdominal anterior"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name_ca": "Dard",
+            "position": {
+              "ca": "Pron",
+              "es": "Prono"
+            },
+            "focus": {
+              "ca": "Força extensora global d'esquena",
+              "es": "Fuerza extensora global de espalda"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Ometre o dosificar en estenosi de canal o dolor facetari molt irritable a l'extensió.",
+              "es": "Omitir o dosificar en estenosis de canal o dolor facetario muy irritable a la extensión."
+            }
+          },
+          {
+            "num": 7,
+            "name_ca": "Estirament \"enfilar l'agulla\"",
+            "position": {
+              "ca": "Quadrupèdia",
+              "es": "Cuadrupedia"
+            },
+            "focus": {
+              "ca": "Mobilitat toràcica en rotació",
+              "es": "Movilidad torácica en rotación"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament de gluti",
+            "position": {
+              "ca": "Assegut a terra",
+              "es": "Sentado en suelo"
+            },
+            "focus": {
+              "ca": "Mobilitat maluc / estirament gluti",
+              "es": "Movilidad cadera / estiramiento glúteo"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 9,
+            "name_ca": "Estirament lumbar de genolls",
+            "position": {
+              "ca": "Quadrupèdia (sobre talons)",
+              "es": "Cuadrupedia (sobre talones)"
+            },
+            "focus": {
+              "ca": "Descàrrega lumbar en flexió (postura del nen)",
+              "es": "Descarga lumbar en flexión (postura del niño)"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S4.pdf"
+      },
+      {
+        "level_id": "CS_S6_AVANCAT_1",
+        "session_code": "6.1",
+        "official_title": "Exercicis columna lumbar. Sessió 6. Nivell avançat 1",
+        "level_group": "Nivell Avançat",
+        "local_pdf_filename": "exercicis-columna-lumbar-S5.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Recomanat en fase de readaptació funcional (EVA ≤ 2-3, RMDQ ≤ 6, sense por al moviment) per a pacients que tornen a treballs amb càrrega física o esport recreatiu.",
+          "es": "Recomendado en fase de readaptación funcional (EVA ≤ 2-3, RMDQ ≤ 6, sin miedo al movimiento) para pacientes que regresan a trabajos con carga física o deporte recreativo."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "30 - 40 minuts per sessió",
+            "es": "30 - 40 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "3 dies/setmana (dies alterns; 48h de descans entre sessions de força)",
+            "es": "3 días/semana (días alternos; 48h de descanso entre sesiones de fuerza)"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 sèries × 10 - 12 repeticions (descans 60 - 90 s)",
+            "es": "3 series × 10 - 12 repeticiones (descanso 60 - 90 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 7 - 8 / 10 (Intens controlat; 2-3 repeticions en reserva / RIR 2-3)",
+            "es": "RPE 7 - 8 / 10 (Intenso controlado; 2-3 repeticiones en reserva / RIR 2-3)"
+          },
+          "aerobic_complement": {
+            "ca": "Activitat aeròbica vigorosa-moderada: 30 - 45 min, 3 - 5 dies/setmana (≥150 min/setm. OMS).",
+            "es": "Actividad aeróbica vigorosa-moderada: 30 - 45 min, 3 - 5 días/semana (≥150 min/sem OMS)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmanes 1-2: Consolidar tècnica en càrrega funcional (3×10 reps, RPE 7).",
+            "es": "Semanas 1-2: Consolidar técnica en carga funcional (3×10 reps, RPE 7)."
+          },
+          {
+            "ca": "Setmanes 3-4: Aplicar microsobrecàrrega controlada (+5-10% càrrega externa: manuelles/garrafes/bandes de major resistència o variants unilaterals) fins a 3×12 reps.",
+            "es": "Semanas 3-4: Aplicar micro-sobrecarga controlada (+5-10% carga externa: mancuernas/garrafas/bandas de mayor resistencia o variantes unilaterales) hasta 3×12 reps."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "3 a 4 setmanes",
+          "es": "3 a 4 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "Domina gestos funcionals amb càrrega (esquat, frontissa, estabilització dinàmica) a RPE ≤ 6/10 i tolera la seva jornada laboral/esportiva habitual sense brots.",
+          "es": "Domina gestos funcionales con carga (sentadilla, bisagra, estabilización dinámica) a RPE ≤ 6/10 y tolera su jornada laboral/deportiva habitual sin brotes."
+        },
+        "step_back_rule": {
+          "ca": "Si sorgeix sobrecàrrega, reduir la càrrega externa un 15-20% durant 1 setmana mantenint l'hàbit d'entrenament.",
+          "es": "Si surge sobrecarga, reducir la carga externa un 15-20% durante 1 semana manteniendo el hábito de entrenamiento."
+        },
+        "pdf_pages": 3,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Bitxo mort a",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Control abdominal avançat (Dead Bug complet)",
+              "es": "Control abdominal avanzado (Dead Bug completo)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "Bitxo mort b (regressió)",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Alternativa progressiva (Dead Bug genoll doblegat)",
+              "es": "Alternativa progresiva (Dead Bug rodilla doblada)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name_ca": "Planxa lateral amb suport de genolls i avantbraç",
+            "position": {
+              "ca": "Decúbit lateral",
+              "es": "Decúbito lateral"
+            },
+            "focus": {
+              "ca": "Estabilitat lateral (quadrat lumbar i gluti mitjà)",
+              "es": "Estabilidad lateral (cuadrado lumbar y glúteo medio)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Pes mort",
+            "position": {
+              "ca": "Dret amb pica",
+              "es": "De pie con pica"
+            },
+            "focus": {
+              "ca": "Aprenentatge de frontissa de maluc (Hip Hinge)",
+              "es": "Aprendizaje de bisagra de cadera (Hip Hinge)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name_ca": "Mig esquat amb pilota de pilates a la paret",
+            "position": {
+              "ca": "Dret amb fitball",
+              "es": "De pie con fitball"
+            },
+            "focus": {
+              "ca": "Força de cames i control lumbopelvià",
+              "es": "Fuerza de piernas y control lumbopélvico"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name_ca": "Postura de l'arbre",
+            "position": {
+              "ca": "Dret (monopodal)",
+              "es": "De pie (monopodal)"
+            },
+            "focus": {
+              "ca": "Equilibri i estabilitat pèlvica unilateral",
+              "es": "Equilibrio y estabilidad pélvica unilateral"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name_ca": "Postura del guerrer 3",
+            "position": {
+              "ca": "Dret (monopodal)",
+              "es": "De pie (monopodal)"
+            },
+            "focus": {
+              "ca": "Frontissa unilateral i control cadena posterior",
+              "es": "Bisagra unilateral y control cadena posterior"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament de psoes en posició de gambada",
+            "position": {
+              "ca": "Agenollat (gambada)",
+              "es": "Arrodillado (zancada)"
+            },
+            "focus": {
+              "ca": "Mobilitat anterior de maluc",
+              "es": "Movilidad anterior de cadera"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 9,
+            "name_ca": "Estirament d'isquiotibials",
+            "position": {
+              "ca": "Supí",
+              "es": "Supino"
+            },
+            "focus": {
+              "ca": "Flexibilitat posterior de cama",
+              "es": "Flexibilidad posterior de pierna"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 10,
+            "name_ca": "Estirament del piramidal amb suport",
+            "position": {
+              "ca": "Dret amb taula",
+              "es": "De pie con mesa"
+            },
+            "focus": {
+              "ca": "Descàrrega glútia funcional",
+              "es": "Descarga glútea funcional"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S5.pdf"
+      },
+      {
+        "level_id": "CS_S7_AVANCAT_2",
+        "session_code": "7.1",
+        "official_title": "Exercicis columna lumbar. Sessió 7. Nivell avançat 2",
+        "level_group": "Nivell Avançat",
+        "local_pdf_filename": "exercicis-columna-lumbar-S6.pdf",
+        "official_page_url": "https://canalsalut.gencat.cat/ca/professionals/desenvolupament-professional/ordenacio/fisioterapeutes-atencio-primaria-comunitaria/exercicis-rehabilitacio-columna-vertebral-zona-lumbar/",
+        "clinical_auto_selection_criteria": {
+          "ca": "Fase final d'alta resiliència, prevenció secundària de recidives i manteniment a llarg termini (objectiu acumulat GPC OMS/APTA ≥ 20 hores d'exercici estructurat).",
+          "es": "Fase final de alta resiliencia, prevención secundaria de recidivas y mantenimiento a largo plazo (objetivo acumulado GPC OMS/APTA ≥ 20 horas de ejercicio estructurado)."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "35 - 45 minuts per sessió",
+            "es": "35 - 45 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "2 - 3 dies/setmana de força + activitat aeròbica regular",
+            "es": "2 - 3 días/semana de fuerza + actividad aeróbica regular"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 - 4 sèries × 8 - 12 repeticions (descans 90 s)",
+            "es": "3 - 4 series × 8 - 12 repeticiones (descanso 90 s)"
+          },
+          "target_rpe": "RPE 7 - 8 / 10 (RIR 2)",
+          "aerobic_complement": {
+            "ca": "Complir recomanacions OMS (150-300 min/setmana d'activitat aeròbica escollida pel pacient).",
+            "es": "Cumplir recomendaciones OMS (150-300 min/semana de actividad aeróbica elegida por el paciente)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmanes 1-4: Progressió contínua en càrrega externa, velocitat controlada i transferència a gestos específics del treball o esport (Principi SAID).",
+            "es": "Semanas 1-4: Progresión continua en carga externa, velocidad controlada y transferencia a gestos específicos del trabajo o deporte (Principio SAID)."
+          },
+          {
+            "ca": "Manteniment indefinit: Mantenir mínim 2 sessions setmanals per prevenir recurrències (redueix el risc de recidiva a la meitat).",
+            "es": "Mantenimiento indefinido: Mantener mínimo 2 sesiones semanales para prevenir recurrencias (reduce riesgo de recidiva a la mitad)."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "4 setmanes de consolidació + manteniment continuat",
+          "es": "4 semanas de consolidación + mantenimiento continuado"
+        },
+        "criteria_to_advance": {
+          "ca": "Alta funcional: autogestió autònoma de càrregues, compliment d'objectius pactats i coneixement de la regla de les 24h davant eventuals brots.",
+          "es": "Alta funcional: autogestión autónoma de cargas, cumplimiento de objetivos pactados y conocimiento de la regla de las 24h ante eventuales brotes."
+        },
+        "step_back_rule": {
+          "ca": "Davant un repunt puntual (flare-up), baixar temporalment a Intermedi 1 o 2 durant 5-7 dies sense abandonar l'activitat.",
+          "es": "Ante un repunte puntual (flare-up), bajar temporalmente a Intermedi 1 o 2 durante 5-7 días sin abandonar la actividad."
+        },
+        "pdf_pages": 3,
+        "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+        "exercises": [
+          {
+            "num": 1,
+            "name_ca": "Mig esquat amb pilota de pilates a la paret",
+            "position": {
+              "ca": "Dret amb fitball",
+              "es": "De pie con fitball"
+            },
+            "focus": {
+              "ca": "Força funcional EEII + core",
+              "es": "Fuerza funcional MMII + core"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name_ca": "Planxa amb suport d'avantbraços",
+            "position": {
+              "ca": "Pron (sobre puntes dels peus)",
+              "es": "Prono (sobre puntas pies)"
+            },
+            "focus": {
+              "ca": "Estabilitat anterior d'alta demanda",
+              "es": "Estabilidad anterior de alta demanda"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name_ca": "Planxa lateral amb suport d'avantbraç",
+            "position": {
+              "ca": "Decúbit lateral (sobre peus)",
+              "es": "Decúbito lateral (sobre pies)"
+            },
+            "focus": {
+              "ca": "Estabilitat lateral completa",
+              "es": "Estabilidad lateral completa"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name_ca": "Pont de glutis amb elevació d'una cama",
+            "position": {
+              "ca": "Supí (monopodal)",
+              "es": "Supino (monopodal)"
+            },
+            "focus": {
+              "ca": "Força unilateral glútia i antirotació",
+              "es": "Fuerza unilateral glútea y antirotación"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name_ca": "Excèntric de quàdriceps",
+            "position": {
+              "ca": "Agenollat",
+              "es": "Arrodillado"
+            },
+            "focus": {
+              "ca": "Control excèntric cadena anterior (Reverse Nordic)",
+              "es": "Control excéntrico cadena anterior (Reverse Nordic)"
+            },
+            "default_selected": true,
+            "clinical_note": {
+              "ca": "Ometre si existeix patologia femoropatel·lar o dolor de genoll.",
+              "es": "Omitir si existe patología femoropatelar o dolor de rodilla."
+            }
+          },
+          {
+            "num": 6,
+            "name_ca": "Pes mort (progressió)",
+            "position": {
+              "ca": "Dret amb barra/manuelles",
+              "es": "De pie con barra/mancuernas"
+            },
+            "focus": {
+              "ca": "Sobrecàrrega progressiva real de cadena posterior",
+              "es": "Sobrecarga progresiva real de cadena posterior"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name_ca": "Rotació toràcica en quadrupèdia",
+            "position": {
+              "ca": "Quadrupèdia",
+              "es": "Cuadrupedia"
+            },
+            "focus": {
+              "ca": "Mobilitat toràcica activa",
+              "es": "Movilidad torácica activa"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 8,
+            "name_ca": "Estirament de la columna toràcica amb corró d'escuma",
+            "position": {
+              "ca": "Supí amb foam roller",
+              "es": "Supino con foam roller"
+            },
+            "focus": {
+              "ca": "Extensió toràcica per descarregar lumbar",
+              "es": "Extensión torácica para descargar lumbar"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 9,
+            "name_ca": "Estirament del piramidal amb corró d'escuma",
+            "position": {
+              "ca": "Assegut amb foam roller",
+              "es": "Sentado con foam roller"
+            },
+            "focus": {
+              "ca": "Autoalliberament gluti",
+              "es": "Autoliberación glútea"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 10,
+            "name_ca": "Automassatge de la zona lumbopelviana amb pilota",
+            "position": {
+              "ca": "Supí amb pilota",
+              "es": "Supino con pelota"
+            },
+            "focus": {
+              "ca": "Dessensibilització miofascial postesforç",
+              "es": "Desensibilización miofascial post-esfuerzo"
+            },
+            "default_selected": true
+          }
+        ],
+        "pdf_raw_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/exercicis-columna-lumbar-S6.pdf"
+      }
+    ],
+    "optional_radicular_addon": {
+      "trigger": {
+        "ca": "Si el pacient presenta dolor radicular / Smart+ sense dèficit motor greu (MRC ≥ 4/5)",
+        "es": "Si el paciente presenta dolor radicular / Smart+ sin déficit motor grave (MRC ≥ 4/5)"
+      },
+      "label": {
+        "ca": "Suplement opcional previ a la fitxa Canal Salut: Neurodinàmia suau",
+        "es": "Suplemento opcional previo a la ficha Canal Salut: Neurodinamia suave"
+      },
+      "items": [
+        {
+          "ca": "Posició d'obertura foraminal (decúbit lateral sobre costat sa amb coixí sota la cintura, 5-10 min en brots).",
+          "es": "Posición de apertura foraminal (decúbito lateral sobre lado sano con almohada bajo la cintura, 5-10 min en brotes)."
+        },
+        {
+          "ca": "Lliscament ciàtic suau (Sciatic Slider en sedestació: 2×10-12 reps fluides sense tensió brusca).",
+          "es": "Deslizamiento ciático suave (Sciatic Slider en sedestación: 2×10-12 reps fluidas sin tensión brusca)."
+        }
+      ]
+    },
+    "safe_dosage_rules_for_patient": [
+      {
+        "ca": "Regla de les 24 hores (Green Channel): una molèstia lleu-moderada (fins a 3-4/10) durant l'exercici és segura i normal sempre que torni al nivell habitual en menys de 24 hores.",
+        "es": "Regla de las 24 horas (Green Channel): una molestia leve-moderada (hasta 3-4/10) durante el ejercicio es segura y normal siempre que vuelva a su nivel habitual en menos de 24 horas."
+      },
+      {
+        "ca": "L'adaptació biològica (mecanotransducció) ocorre durant el DESCANS: en nivells intermedis i avançats, deixeu 48h entre sessions de força.",
+        "es": "La adaptación biológica (mecanotransducción) ocurre durante el DESCANSO: en niveles intermedios y avanzados, deje 48h entre sesiones de fuerza."
+      },
+      {
+        "ca": "Consistència millor que intensitat: les guies clíniques (2025-2026) mostren millors resultats a llarg termini amb 3 a 5 dies/setmana d'activitat combinada que entrenant només 1 dia.",
+        "es": "Consistencia mejor que intensidad: las guías clínicas (2025-2026) muestran mejores resultados a largo plazo con 3 a 5 días/semana de actividad combinada que entrenando solo 1 día."
+      },
+      {
+        "ca": "Si un exercici us provoca dolor intens (>5/10), formigueig nou a la cama o un brot que dura >48h, reduïu el volum o consulteu amb el vostre professional.",
+        "es": "Si un ejercicio le provoca dolor intenso (>5/10), hormigueo nuevo en la pierna o un brote que dura >48h, reduzca el volumen o consulte con su profesional."
+      }
+    ],
+    "official_short_url": "https://canalsalut.gencat.cat/fisioapic-lumbar",
+    "attribution_notice": {
+      "ca": "© 2025 Generalitat de Catalunya. Departament de Salut (CC BY-NC-ND 4.0). Imatges del programa ProET del Col·legi de Fisioterapeutes de Catalunya (CFC). Els PDFs oficials s'adjunten íntegres i sense modificacions.",
+      "es": "© 2025 Generalitat de Catalunya. Departament de Salut (CC BY-NC-ND 4.0). Imatges del programa ProET del Col·legi de Fisioterapeutes de Catalunya (CFC). Los PDFs oficiales se adjuntan íntegros y sin modificaciones."
+    }
+  }
+}

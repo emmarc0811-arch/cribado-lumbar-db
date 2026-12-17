@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "id": "CRIBADO_HOMBRO_RCRSP_APIC_CATSALUT_V1",
+    "region": "shoulder",
+    "title": {
+      "ca": "Full Clínic de Cribratge, Estratificació i Derivació en Dolor d'Espatlla / SDRMR (ICS · APiC / CatSalut)",
+      "es": "Hoja Clínica de Cribado, Estratificación y Derivación en Dolor de Hombro / RCRSP (ICS · APiC / CatSalut)"
+    },
+    "version": "1.2.0",
+    "last_updated": "2026-12-14",
+    "language": {
+      "ca": "ca-ES",
+      "es": "es-ES"
+    },
+    "single_source_of_truth": true,
+    "clinical_alignment": {
+      "ca": "Pla de Rehabilitació de Catalunya 2022 (CatSalut) + JOSPT 2025 + AAOS 2025 + BESS/BOA + Guia Alt Empordà + STAR-Shoulder",
+      "es": "Institut Català de la Salut (ICS), Pla de Rehabilitació de Catalunya 2022 (escala 6-19 pts), Pla Funcional FisioAPiC, Protocolo AP-AE Alt Empordà, GPC JOSPT/APTA 2025 (Desmeules et al.), AAOS 2025 (Rotator Cuff & GJO), BESS/BOA Patient Care Pathways (2015-2025), ACR Appropriateness Criteria, Alberta Primary Care Shoulder Pathway, STAR-Shoulder (McClure & Michener 2015), Guía SEFID."
+    }
+  },
+  "print_header_spec": {
+    "ca": "Tots els fulls imprimibles (Informe SOAP/eCAP, Mapa Corporal d'Espatlla i Full d'Exercicis per Irritabilitat) porten capçalera institucional blau ICS (#0066A1), títol del document i data.",
+    "es": "Todas las hojas imprimibles (Informe SOAP/eCAP, Body Chart de Hombro y Hoja de Ejercicios por Irritabilidad) llevan cabecera institucional en azul ICS (#0066A1), logotipo ICS, título del documento y fecha."
+  },
+  "ui_layout_spec": {
+    "pattern": {
+      "ca": "UNIFIED_MSK_SELECTOR_PLUS_STRATIFIED_3_TIER_WORKFLOW",
+      "es": "UNIFIED_MSK_SELECTOR_PLUS_TWO_VIEW_CLINICAL_WORKFLOW"
+    },
+    "home_selector_spec": {
+      "title": {
+        "ca": "Suite Clínica de Cribratge Musculoesquelètic (ICS · APiC / CatSalut)",
+        "es": "Suite Clínica de Cribado Musculoesquelético (ICS · APiC / CatSalut)"
+      },
+      "subtitle": {
+        "ca": "Seleccioneu la regió anatòmica per iniciar una valoració clínica estructurada, sense emmagatzematge de dades identificatives (RGPD).",
+        "es": "Seleccione la región anatómica para iniciar una valoración clínica estructurada, sin almacenamiento de datos identificativos (RGPD)."
+      },
+      "options": [
+        {
+          "id": "lumbar",
+          "title": "Columna Lumbar",
+          "subtitle": {
+            "ca": "Lumbàlgia, dolor radicular, estenosi, ASAS i FisioAPiC (v9.2.0)",
+            "es": "Lumbalgia, dolor radicular, estenosis, ASAS y FisioAPiC (v9.2.0)"
+          },
+          "badge": "Canal Salut · 6 PDFs",
+          "accent_color": "#0066A1"
+        },
+        {
+          "id": "shoulder",
+          "title": {
+            "ca": "Espatlla · Maneguet dels Rotadors (SDRMR / RCRSP)",
+            "es": "Hombro · Manguito Rotador (RCRSP)"
+          },
+          "subtitle": {
+            "ca": "Cribratge cervical, ROM passiu, clústers Michener/Park, STAR-Shoulder i SOAP/eCAP (v1.2.0)",
+            "es": "Cribado cervical, ROM pasivo, clusters Michener/Park, STAR-Shoulder y SOAP/eCAP (v1.2.0)"
+          },
+          "badge": "JOSPT 2025 · BESS/BOA",
+          "accent_color": "#0066A1"
+        }
+      ]
+    },
+    "view_1_clinical_sheet": {
+      "layout": {
+        "ca": "STRATIFIED_3_TIER_PLUS_LIVE_MEAP",
+        "es": "VERTICAL_DECISION_ACCORDIONS"
+      },
+      "description": {
+        "ca": "Full clínic estratificat en 3 nivells progressius amb panell dret en viu (Semàfor compacte + Constructor SOAP MEAP/eCAP).",
+        "es": "Hoja clínica vertical pulida estilo algoritmo de decisión con identidad visual corporativa azul ICS, idéntica a Columna Lumbar v9.2.0. Los 7 módulos clínicos + Apartado 8 (Inclusión Grupal) aparecen apilados verticalmente y CERRADOS por defecto."
+      },
+      "default_accordion_state": "ALL_COLLAPSED",
+      "header_utilities_only": [
+        {
+          "ca": "Inici / Patologia",
+          "es": "Inicio / Patología"
+        },
+        {
+          "ca": "Guies ? (SVGs animats)",
+          "es": "Guías ? (SVGs animados)"
+        },
+        {
+          "ca": "Educació i Metàfores (modal únic, sense duplicitats)",
+          "es": "Educación y Metáforas (modal único, sin duplicaciones)"
+        },
+        {
+          "ca": "Guies Clíniques i Bibliografia (modal ordenat per any)",
+          "es": "Guías Clínicas y Bibliografía (modal ordenado por año)"
+        },
+        {
+          "ca": "Derivació AP–AE / Imatge Racional",
+          "es": "Derivación AP–AE / Imagen Racional"
+        },
+        {
+          "ca": "Nou Pacient",
+          "es": "Nuevo Paciente"
+        }
+      ],
+      "compact_sidebar_right": {
+        "ca": "Semàfor preliminar de complexitat en viu (8 regles CatSalut / finestra terapèutica EVA≥7), badge d'Irritabilitat Tissular STAR-Shoulder, inclusió grupal 6/6 i constructor SOAP en 3 pestanyes.",
+        "es": "Semáforo preliminar de complejidad en vivo, badge de Irritabilidad Tisular (STAR-Shoulder), semáforo de inclusión grupal FisioAPiC y botón principal en azul ICS 'Abrir Informe Completo SOAP y Vista Previa eCAP →'."
+      }
+    },
+    "view_2_ecap_report_page": {
+      "layout": "DEDICATED_FULL_PAGE_REPORT",
+      "navigation": {
+        "ca": "Constructor MEAP/eCAP integrat + impressió A4 directa i generador PDF STAR-Shoulder.",
+        "es": "Pantalla completa dedicada con cabecera azul ICS y botones superiores: '← Volver a la Hoja Clínica', 'Copiar Texto SOAP para eCAP', 'Imprimir Informe Clínico' e 'Imprimir Hoja para el Paciente (Ejercicios + Semáforo 24-48h)'."
+      },
+      "sections_in_order": [
+        {
+          "section": 1,
+          "id": "COMPLEXITY_VERDICT_AND_SIMPLIFIED_AUDIT",
+          "title": {
+            "ca": "1. Dictamen de Complexitat, Irritabilitat Tissular i Auditoria Simplificada de Barems (8 dimensions)",
+            "es": "1. Dictamen de Complejidad, Irritabilidad Tisular y Auditoría Simplificada de Baremos"
+          },
+          "table_columns": [
+            {
+              "ca": "Dimensió auditada",
+              "es": "Dimensión auditada"
+            },
+            {
+              "ca": "Valor del pacient",
+              "es": "Valor del paciente"
+            },
+            "Dictamen"
+          ],
+          "verdict_badge_states": [
+            {
+              "state": "PASS_LOW",
+              "label": {
+                "ca": "Compleix baixa complexitat",
+                "es": "Cumple baja complejidad"
+              },
+              "color": "#15803D"
+            },
+            {
+              "state": "FAIL_LOW",
+              "label": {
+                "ca": "No compleix baixa complexitat",
+                "es": "No cumple baja complejidad"
+              },
+              "color": "#DC2626"
+            },
+            {
+              "state": "INSUFFICIENT_DATA",
+              "label": {
+                "ca": "Dades insuficients per valorar",
+                "es": "Datos insuficientes para valorar"
+              },
+              "color": "#64748B"
+            }
+          ],
+          "collapsible_threshold_guide": {
+            "button_label": {
+              "ca": "Veure guia completa de llindars oficials CatSalut 2022 / JOSPT 2025",
+              "es": "Ver baremos y umbrales de complejidad (Pla de Rehabilitació 6-19 pts / FisioAPiC / Algoritmo Hombro)"
+            },
+            "default_open": false,
+            "content_ref": "catsalut_2022_engine.cutoff_audit_definitions"
+          }
+        },
+        {
+          "section": 2,
+          "id": "REGISTERED_DATA_AND_DECODED_CIF",
+          "title": {
+            "ca": "2. Resum de Dades Clíniques Registrades (Clústers, ROM, PROMs) i Perfil Funcional CIF Explicat",
+            "es": "2. Resumen de Datos Registrados (Clusters, ROM, PROMs) y Perfil Funcional CIF Explicado"
+          },
+          "content_spec": {
+            "ca": "Mostra únicament els mòduls i escales emplenats. Cada codi CIF es presenta decodificat amb número, nivell (% restricció) i explicació pràctica de en què afecta.",
+            "es": "Muestra únicamente los módulos y escalas cumplimentados. Cada código CIF se presenta decodificado con número, nivel (% restricción) y explicación práctica de en qué afecta."
+          }
+        },
+        {
+          "section": 3,
+          "id": "REFERRAL_AND_IMAGING_REQUIREMENTS",
+          "title": {
+            "ca": "3. Requisits, Choosing Wisely d'Imatge i Proves Prèvies per al Destí Assignat",
+            "es": "3. Requisitos de Derivación y Estrategia de Imagen (Choosing Wisely / ACR)"
+          },
+          "content_spec": {
+            "ca": "Check-list operatiu segons servei resultant (AP/FisioAPiC sense imatge <12 setm, Finestra Terapèutica Infiltració CS a AP, SR amb Rx si rigidesa, COT després de 12 setm amb Rx+Eco, Urgències, Via Ràpida o Multidisciplinar).",
+            "es": "Check-list operativo según servicio resultante (AP/FisioAPiC sin imagen <12 sem, Ventana Terapéutica Infiltración CS en AP, SR con Rx si rigidez, COT tras 12 sem con Rx+Eco, Urgencias, Vía Rápida o Multidisciplinar)."
+          }
+        },
+        {
+          "section": 4,
+          "id": "ACTION_PLAN_EXERCISES_AND_SAFETY",
+          "title": {
+            "ca": "4. Pla d'Acció (Consells Mèdics Compartits i de Tendó, Prescripció STAR-Shoulder, Història Natural i Xarxa de Seguretat)",
+            "es": "4. Plan de Acción (Consejos Médicos Compartidos y de Tendón, Prescripción STAR-Shoulder, Historia Natural y Red de Seguridad)"
+          },
+          "content_spec": {
+            "ca": "Inclou recomanacions automàtiques compartides i específiques de tendó + desplegable interactiu de Prescripció STAR-Shoulder + Regla Semàfor 24-48h + Història Natural + Xarxa de Seguretat.",
+            "es": "Incluye recomendaciones automáticas compartidas y específicas de tendón + desplegable interactivo de Prescripción STAR-Shoulder + Regla Semáforo 24-48h + Historia Natural + Red de Seguridad."
+          }
+        },
+        {
+          "section": 5,
+          "id": "ECAP_SOAP_PLAIN_TEXT_EXPORT",
+          "title": {
+            "ca": "5. Text Estructurat en format SOAP llest per copiar a eCAP / MEAP",
+            "es": "5. Texto Estructurado Formato SOAP Listo para Copiar a eCAP"
+          },
+          "content_spec": {
+            "ca": "Bloc de text pla SOAP net que inclou costat afectat, dominància, cribratge cervical, RE passiva, clústers, PROMs, dictamen de complexitat/finestra terapèutica, CIF decodificat, pauta d'exercicis i justificació de no-imatge.",
+            "es": "Bloque de texto plano SOAP limpio que incluye lado afecto, dominancia, cribado cervical, RE pasiva, clusters, PROMs, dictamen de complejidad/ventana terapéutica, CIF decodificado, pauta de ejercicios y justificación de no-imagen."
+          }
+        }
+      ]
+    }
+  },
+  "body_chart_tool": {
+    "id": "PRINTABLE_SHOULDER_BODY_CHART",
+    "location_in_app": {
+      "ca": "Desplegable compacte integrat dins de MOD_01_CONTEXTO_ALICIA, just sota el camp 'L - Localització'",
+      "es": "Desplegable compacto integrado dentro de MOD_01_CONTEXTO_ALICIA, justo debajo del campo 'L - Localización'"
+    },
+    "trigger_label": {
+      "ca": "Mapa Corporal d'Espatlla i Extremitat Superior (Body Chart imprimible)",
+      "es": "Mapa Corporal de Hombro y Extremidad Superior (Body Chart imprimible)"
+    },
+    "default_open": false,
+    "purpose": {
+      "ca": "Diferenciar dolor anterolateral deltoïdal (SDRMR/subacromial), dolor puntual en articulació AC, dolor profund articular/capsular, dolor escapular dorsal o irradiació distal al colze (sospita cervical/radicular).",
+      "es": "Diferenciar dolor anterolateral deltoideo (RCRSP/subacromial), dolor puntual en articulación AC, dolor profundo articular/capsular, dolor escapular dorsal o irradiación distal al codo (sospecha cervical/radicular)."
+    },
+    "visual_views": [
+      {
+        "ca": "Vista Anterior: columna cervical, clavícula, articulació esternoclavicular, articulació acromioclavicular, cara anterior de l'espatlla/bíceps i extremitat superior fins a la mà",
+        "es": "Vista Anterior: columna cervical, clavícula, articulación esternoclavicular, articulación acromioclavicular, cara anterior del hombro/bíceps y extremidad superior hasta mano"
+      },
+      {
+        "ca": "Vista Posterior: columna cervical-toràcica, escàpules, regió subacromial/infraespinós i cara posterior del braç i avantbraç",
+        "es": "Vista Posterior: columna cervical-torácica, escápulas, región subacromial/infraespinoso y cara posterior del brazo y antebrazo"
+      }
+    ],
+    "interactive_and_print_features": [
+      {
+        "ca": "Mode interactiu lleuger en pantalla: llenç SVG/Canvas amb pinzell de colors per símptoma i botó 'Netejar dibuix'",
+        "es": "Modo interactivo ligero en pantalla: lienzo SVG/Canvas con pincel de colores por síntoma y botón 'Limpiar dibujo'"
+      },
+      {
+        "ca": "Botó 'Imprimir Body Chart en blanc (A4)' per lliurar en mà al pacient a consulta",
+        "es": "Botón 'Imprimir Body Chart en blanco (A4)' para entregar en mano al paciente en consulta"
+      },
+      {
+        "ca": "Botó 'Imprimir Body Chart amb marques actuals (A4)' si s'ha dibuixat en pantalla",
+        "es": "Botón 'Imprimir Body Chart con marcas actuales (A4)' si se ha dibujado en pantalla"
+      }
+    ],
+    "pain_symbol_legend": [
+      {
+        "symbol": {
+          "ca": "/// (Vermell)",
+          "es": "/// (Rojo)"
+        },
+        "meaning": {
+          "ca": "Dolor sord, profund o mecànic (subacromial / articular)",
+          "es": "Dolor sordo, profundo o mecánico (subacromial / articular)"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "⚡ / ZZZ (Taronja)",
+          "es": "⚡ / ZZZ (Naranja)"
+        },
+        "meaning": {
+          "ca": "Dolor elèctric, punxant o urent (possible origen cervical / neuropàtic)",
+          "es": "Dolor eléctrico, punzante o quemante (posible origen cervical / neuropático)"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "••• (Blau)",
+          "es": "••• (Azul)"
+        },
+        "meaning": {
+          "ca": "Formigueig, parestèsies o adormiment (distal al colze -> cribar coll)",
+          "es": "Hormigueo, parestesias o acorchamiento (distal al codo -> cribar cuello)"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "XXX (Lila)",
+          "es": "XXX (Morado)"
+        },
+        "meaning": {
+          "ca": "Sensació de debilitat, fatiga o inestabilitat / aprehensió",
+          "es": "Sensación de debilidad, fatiga o inestabilidad / aprehensión"
+        }
+      }
+    ],
+    "patient_instructions_print": {
+      "ca": "Dibuixeu sobre les figures exactament on noteu el dolor, si baixa per sota del colze i marqueu amb la llegenda quina sensació percebeu. Indiqueu el vostre dolor actual del 0 (sense dolor) al 10.",
+      "es": "Dibuje sobre las figuras exactamente dónde nota el dolor, si baja por debajo del codo y marque con la leyenda qué sensación percibe. Indique su dolor actual del 0 (sin dolor) al 10."
+    }
+  }
+}

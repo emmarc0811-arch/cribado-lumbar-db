@@ -1,0 +1,1090 @@
+{
+  "metadata": {
+    "id": "LUMBAR_GUIDES_VISUALS_V2",
+    "version": "9.2.0",
+    "last_updated": "2026-12-15",
+    "region": "lumbar",
+    "languages": [
+      "ca",
+      "es"
+    ]
+  },
+  "clinical_guides": [
+    {
+      "id": "red_flags",
+      "title": {
+        "ca": "Banderes Roges (Finucane 2020) — Porta de Seguretat",
+        "es": "Banderas Rojas (Finucane 2020) — Puerta de Seguridad"
+      },
+      "category": {
+        "ca": "Nivell 1 · Seguretat Urgent",
+        "es": "Nivel 1 · Seguridad Urgente"
+      },
+      "howTo": {
+        "ca": "Preguntar explícitament: (1) Alteració recent d'esfínters o anestèsia en cadira de muntar (perineu/genitals), (2) Antecedent de càncer o pèrdua de pes inexplicable, (3) Febre >38°C o immunosupressió/UDVP, (4) Traumatisme greu o trauma menor en osteoporosis/edat >65h o >75m, (5) Massa pulsàtil abdominal / dolor visceral o còlic renal.",
+        "es": "Cribado activo dirigido por anamnesis en 5 bloques: Cauda Equina (esfínteres ≤14d, anestesia en silla de montar, déficit motor bilateral), Neoplasia, Infección (fiebre/UDVP/inmunosupresión), Fractura (trauma mayor o osteoporosis + edad avanzada) y Vascular/Visceral (AAA en varón >60a fumador o PPR/cólico)."
+      },
+      "positiveVsFalse": {
+        "ca": "Veritable positiu: retenció urinària aguda o hipoestèsia perineal real (tocar/comprovar sensibilitat). Fals positiu freqüent: dolor nocturn mecànic al girar-se al llit (Modic 1) sense síndrome constitucional ni dolor constant progressiu.",
+        "es": "Una bandera roja aislada moderada (ej. dolor nocturno mecánico al girarse) NO es igual a alarma quirúrgica; se requiere contexto clínico o ≥2 ítems HIGH / ≥1 CRITICAL."
+      },
+      "cutoffs": {
+        "ca": "Regla de bloqueig v9: ≥1 ítem CRITICAL (cauda equina, trauma major, sospita AAA) O ≥2 ítems HIGH en un mateix grup activa derivació urgent (<24–72h). Un ítem HIGH aïllat posa alerta en vigilància.",
+        "es": "≥1 ítem CRITICAL (ej. Cauda Equina, AAA, fractura aguda de alta energía) o ≥2 ítems HIGH en el mismo bloque bloquean FisioAPiC y activan derivación urgente (<24–72h)."
+      },
+      "clinicalImpact": {
+        "ca": "URGÈNCIES HOSPITALÀRIES (<24–72h) + RM lumbar urgent o Rx en fractura. Contraindica FisioAPiC i exercici domiciliari.",
+        "es": "Urgencias Hospitalarias (<24–72h) + RM lumbar urgente. Contraindica cualquier pauta de ejercicio grupal."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Porta de seguretat Finucane: 5 blocs d'alerta urgent (<24–72h)",
+          "es": "Puerta de seguridad: Cauda Equina, Neoplasia, Infección, Fractura y AAA/Visceral"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Esquema Banderes Roges Finucane\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#FEF2F2\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#991B1B\">Porta de Seguretat · 5 Blocs Crítics</text>\n      <circle cx=\"52\" cy=\"102\" r=\"30\" fill=\"#DC2626\" class=\"anim-pulse-glow\"/>\n      <text x=\"52\" y=\"98\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#FFF\">URGENT</text>\n      <text x=\"52\" y=\"112\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#FEE2E2\">&lt;24–72h</text>\n      <g font-size=\"9.5\" font-weight=\"700\">\n        <rect x=\"98\" y=\"34\" width=\"246\" height=\"25\" rx=\"6\" fill=\"#FFF\" stroke=\"#FCA5A5\"/>\n        <text x=\"108\" y=\"50\" fill=\"#991B1B\">1. Cauda Equina: esfínters, anestèsia cadira muntar</text>\n        <rect x=\"98\" y=\"64\" width=\"246\" height=\"25\" rx=\"6\" fill=\"#FFF\" stroke=\"#FCA5A5\"/>\n        <text x=\"108\" y=\"80\" fill=\"#991B1B\">2. Neoplàsia: càncer previ, pèrdua pes, dolor nocturn</text>\n        <rect x=\"98\" y=\"94\" width=\"246\" height=\"25\" rx=\"6\" fill=\"#FFF\" stroke=\"#FCA5A5\"/>\n        <text x=\"108\" y=\"110\" fill=\"#991B1B\">3. Infecció: febre, immunosupressió, intervenció recent</text>\n        <rect x=\"98\" y=\"124\" width=\"246\" height=\"25\" rx=\"6\" fill=\"#FFF\" stroke=\"#FCA5A5\"/>\n        <text x=\"108\" y=\"140\" fill=\"#991B1B\">4. Fractura: trauma, osteoporosi, corticoides, &gt;70a</text>\n        <rect x=\"98\" y=\"154\" width=\"246\" height=\"25\" rx=\"6\" fill=\"#FFF\" stroke=\"#FCA5A5\"/>\n        <text x=\"108\" y=\"170\" fill=\"#991B1B\">5. Vascular/Visceral: massa pulsàtil AAA, shock</text>\n      </g>\n    </svg>"
+      }
+    },
+    {
+      "id": "neuro_roots",
+      "title": {
+        "ca": "Exploració Neurològica L2–S1 (Miotomes, Dermatoms i ROT)",
+        "es": "Exploración Neurológica L2–S1 (Miotomas, Dermatomas y ROT)"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia",
+        "es": "Nivel 1 y 2 · Neurología"
+      },
+      "howTo": {
+        "ca": "Cribratge neurològic dirigit: (L2) Flexió de maluc assegut; (L3) Extensió de genoll contra resistència; (L4) Caminar de talons + reflex rotulià; (L5) Extensió del primer dit del peu (hàl·lux) contra resistència + abducció de maluc; (S1) Caminar de puntetes (5–10 elevacions de taló) + reflex aquil·lià. Sensibilitat al tacte lleuger comparant costat sa i afectat.",
+        "es": "Valorar de forma bilateral comparando lado sano y afecto: fuerza isométrica MRC (L2 psoas, L3 cuádriceps, L4 tibial anterior/talones, L5 EHL 1er dedo, S1 tríceps sural/puntillas), tacto dermatómico y reflejos rotuliano (L3-L4) y aquíleo (S1)."
+      },
+      "positiveVsFalse": {
+        "ca": "Escala MRC: 5/5 normal; 4/5 venç gravetat i resistència parcial (asimetria clara respecte costat sa); ≤3/5 no venç resistència o no venç gravetat (peu pendent, caiguda). Evitar confondre inhibició àlgica momentània amb dèficit motor real.",
+        "es": "La inhibición por dolor hace que el paciente ceda de forma intermitente ('give-way'). Una paresia neurógena verdadera (MRC 4/5 o ≤3/5) es indolora al aplicar la resistencia o constante desde el segundo 0."
+      },
+      "cutoffs": {
+        "ca": "MRC ≤3/5 (o progressió ràpida) = URGÈNCIA / COT preferent. MRC 4/5 = complexitat mitjana-alta (SR, o COT si >6 setm refractari amb RM). MRC 5/5 + ROT simètrics = apte per baixa complexitat.",
+        "es": "MRC ≤3/5 (o progresión rápida) = URGENCIA / COT preferente. MRC 4/5 = complejidad media-alta (SR, o COT si >6 sem refractario con RM). MRC 5/5 + ROT simétricos = apto para baja complejidad."
+      },
+      "clinicalImpact": {
+        "ca": "Separa radicalment Urgències (MRC ≤3/5), Servei de Rehabilitació / COT (MRC 4/5) i FisioAPiC / AP (MRC 5/5).",
+        "es": "Separa radicalmente Urgencias (MRC ≤3/5), Servei de Rehabilitació / COT (MRC 4/5) y FisioAPiC / AP (MRC 5/5)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Mapa ràpid de miotomes i dermatoms L2–S1 (força MRC, talons i puntetes)",
+          "es": "Mapa rápido de miotomas y dermatomas L2–S1 (fuerza MRC, talones y puntillas)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Mapa miotomes i dermatoms L2 a S1\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Cribratge Miotomes &amp; ROT (L2–S1)</text>\n      <!-- Leg silhouette -->\n      <path d=\"M 54 34 L 84 34 L 90 96 L 84 156 L 98 168 L 62 168 L 62 154 L 54 96 Z\" fill=\"#E0F2FE\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <!-- Highlight zones -->\n      <rect x=\"56\" y=\"42\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#3B82F6\" opacity=\"0.35\" class=\"anim-pulse-glow\"/>\n      <text x=\"63\" y=\"58\" font-size=\"9\" font-weight=\"800\" fill=\"#1D4ED8\">L3</text>\n      <rect x=\"56\" y=\"70\" width=\"28\" height=\"32\" rx=\"4\" fill=\"#10B981\" opacity=\"0.35\" class=\"anim-pulse-glow\"/>\n      <text x=\"63\" y=\"90\" font-size=\"9\" font-weight=\"800\" fill=\"#047857\">L4</text>\n      <rect x=\"58\" y=\"106\" width=\"24\" height=\"36\" rx=\"4\" fill=\"#F59E0B\" opacity=\"0.4\" class=\"anim-pulse-glow\"/>\n      <text x=\"63\" y=\"128\" font-size=\"9\" font-weight=\"800\" fill=\"#B45309\">L5</text>\n      <rect x=\"64\" y=\"148\" width=\"26\" height=\"18\" rx=\"4\" fill=\"#EF4444\" opacity=\"0.4\" class=\"anim-pulse-glow\"/>\n      <text x=\"70\" y=\"161\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">S1</text>\n\n      <!-- Right legend table -->\n      <g font-size=\"9.5\" font-weight=\"700\">\n        <rect x=\"118\" y=\"30\" width=\"228\" height=\"26\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n        <text x=\"126\" y=\"46\" fill=\"#1D4ED8\">L4 · Talons (tibial ant.) · ROT rotulià</text>\n\n        <rect x=\"118\" y=\"62\" width=\"228\" height=\"26\" rx=\"6\" fill=\"#FFFBEB\" stroke=\"#FDE68A\"/>\n        <text x=\"126\" y=\"78\" fill=\"#B45309\">L5 · Extensió dit gros (EHL) · Dors peu</text>\n\n        <rect x=\"118\" y=\"94\" width=\"228\" height=\"26\" rx=\"6\" fill=\"#FEF2F2\" stroke=\"#FECACA\"/>\n        <text x=\"126\" y=\"110\" fill=\"#B91C1C\">S1 · Puntetes (gastrocnemi) · ROT aquil·lià</text>\n\n        <rect x=\"118\" y=\"128\" width=\"228\" height=\"46\" rx=\"6\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"1.5\"/>\n        <text x=\"126\" y=\"145\" fill=\"#991B1B\" font-weight=\"800\">⚠ LLINDAR URGENT (COT / Urgències):</text>\n        <text x=\"126\" y=\"161\" fill=\"#7F1D1D\">MRC ≤ 3/5 (no venç gravetat) = DERIVAR</text>\n      </g>\n    </svg>"
+      }
+    },
+    {
+      "id": "lasegue_slr",
+      "title": {
+        "ca": "Test de Lasègue (SLR) i Lasègue Creuat",
+        "es": "Test de Lasègue (SLR) y Lasègue Cruzado"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Tensió Neural",
+        "es": "Nivel 1 y 2 · Tensión Neural"
+      },
+      "howTo": {
+        "ca": "Pacient en decúbit supí, cama completament estesa. Elevar passivament l'extremitat pel taló fins a reproduir els símptomes o màxim 70°. Si apareix dolor entre 30° i 60°, baixar 5° i fer dorsiflexió de turmell (Bragard) o flexió cervical per confirmar origen neural.",
+        "es": "Paciente en decúbito supino, pierna completamente extendida. Elevar pasivamente la extremidad por el talón hasta reproducir los síntomas o máximo 70°. Si aparece dolor entre 30° y 60°, bajar 5° y realizar dorsiflexión de tobillo (Bragard) o flexión cervical para confirmar origen neural."
+      },
+      "positiveVsFalse": {
+        "ca": "Positiu veritable: reprodueix dolor radicular elèctric/irradiat per sota del genoll entre 30° i 60° (i empitjora amb dorsiflexió). Fals positiu molt comú: tensió o tirantor posterior de cuixa/genoll per escurçament d'isquiotibials sense irradiació distal ni canvi amb dorsiflexió.",
+        "es": "Positivo verdadero: reproduce dolor radicular eléctrico/irradiado por debajo de la rodilla entre 30° y 60° (y empeora con dorsiflexión). Falso positivo muy común: tensión o tirantez posterior de muslo/rodilla por acortamiento de isquiotibiales sin irradiación distal ni cambio con dorsiflexión."
+      },
+      "cutoffs": {
+        "ca": "SLR positiu <60°: Sensibilitat 85–91%, Especificitat ~26–52%. Lasègue Creuat (elevar la cama sana reprodueix dolor a la cama afectada): Especificitat 88–90% per hèrnia discal.",
+        "es": "SLR positivo <60°: Sensibilidad 85–91%, Especificidad ~26–52%. Lasègue Cruzado (elevar la pierna sana reproduce dolor en la pierna afectada): Especificidad 88–90% para hernia discal."
+      },
+      "clinicalImpact": {
+        "ca": "Exclou grup FisioAPiC. Si <6 setmanes: maneig conservador a AP (no derivar precoçment a SR ni RM rutinària). Si >6 setmanes: Servei de Rehabilitació (o COT si refractari amb RM).",
+        "es": "Excluye grupo FisioAPiC. Si <6 semanas: manejo conservador en AP (no derivar precozmente a SR ni RM rutinaria). Si >6 semanas: Servei de Rehabilitació (o COT si refractario con RM)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Elevació passiva cama estirada (30°–70°) + dorsiflexió de Bragard",
+          "es": "Elevación pasiva pierna estirada (30°–70°) + dorsiflexión de Bragard"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació Test de Lasègue SLR 30 a 70 graus\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <!-- Exam table -->\n      <rect x=\"28\" y=\"142\" width=\"304\" height=\"12\" rx=\"4\" fill=\"#CBDCEB\"/>\n      <rect x=\"44\" y=\"154\" width=\"10\" height=\"24\" fill=\"#94A3B8\"/>\n      <rect x=\"306\" y=\"154\" width=\"10\" height=\"24\" fill=\"#94A3B8\"/>\n      <!-- Angle arc 30-70 deg -->\n      <path d=\"M 185 130 L 295 130 A 110 110 0 0 0 223 27 Z\" fill=\"#FEF3C7\" opacity=\"0.55\"/>\n      <path d=\"M 278 100 A 95 95 0 0 0 218 41\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n      <text x=\"275\" y=\"72\" font-size=\"10.5\" font-weight=\"800\" fill=\"#B45309\">30°–70°</text>\n      <text x=\"272\" y=\"85\" font-size=\"9\" font-weight=\"700\" fill=\"#DC2626\">Positiu radicular</text>\n      <!-- Patient head & torso supine -->\n      <circle cx=\"62\" cy=\"126\" r=\"13\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n      <rect x=\"78\" y=\"120\" width=\"108\" height=\"20\" rx=\"9\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n      <!-- Resting leg -->\n      <line x1=\"184\" y1=\"133\" x2=\"310\" y2=\"133\" stroke=\"#94A3B8\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <!-- Animated raised leg + sciatic nerve -->\n      <g class=\"anim-slr-leg\" style=\"transform-origin:184px 130px;\">\n        <line x1=\"184\" y1=\"130\" x2=\"312\" y2=\"130\" stroke=\"#0066A1\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n        <line x1=\"184\" y1=\"130\" x2=\"306\" y2=\"130\" stroke=\"#EF4444\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\" class=\"anim-nerve-flow\"/>\n        <!-- Foot -->\n        <line x1=\"312\" y1=\"130\" x2=\"318\" y2=\"112\" stroke=\"#003B5C\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n        <!-- Clinician hand -->\n        <circle cx=\"296\" cy=\"139\" r=\"6\" fill=\"#0F766E\"/>\n      </g>\n      <text x=\"16\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Test de Lasègue (SLR)</text>\n      <text x=\"16\" y=\"36\" font-size=\"9.5\" fill=\"#475569\">Dolor elèctric sota el genoll = tensió radicular L4–S1</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "slump_fnst",
+      "title": {
+        "ca": "Slump Test i Test del Nervi Femoral (FNST / L2–L4)",
+        "es": "Slump Test y Test del Nervio Femoral (FNST / L2–L4)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Neurodinàmia",
+        "es": "Nivel 2 · Neurodinamia"
+      },
+      "howTo": {
+        "ca": "Slump: pacient assegut a la vora de la llitera amb mans darrere l'esquena, flexió toracolumbar ('espatlles caigudes'), flexió cervical, extensió de genoll i dorsiflexió de turmell; si apareix el dolor de la cama, alliberar la flexió cervical. FNST: pacient en decúbit pron, flexionar passivament el genoll fins a 90° o més (positiu si dolor a cara anterior de cuixa L2–L4).",
+        "es": "Slump: paciente sentado en el borde de la camilla con manos detrás de la espalda, flexión toracolumbar ('hombros caídos'), flexión cervical, extensión de rodilla y dorsiflexión de tobillo; si aparece el dolor de la pierna, liberar la flexión cervical. FNST: paciente en decúbito prono, flexionar pasivamente la rodilla hasta 90° o más (positivo si dolor en cara anterior de muslo L2–L4)."
+      },
+      "positiveVsFalse": {
+        "ca": "Positiu veritable: si en estendre el coll (alliberar flexió cervical) el dolor de la cama disminueix clarament, confirma sensibilitat neurodinàmica. Fals positiu: dolor lumbar local inespecífic sense canvi estructural amb la diferenciació cervical.",
+        "es": "Positivo verdadero: si al extender el cuello (liberar flexión cervical) el dolor de la pierna disminuye claramente, confirma sensibilidad neurodinámica. Falso positivo: dolor lumbar local inespecífico sin cambio estructural con la diferenciación cervical."
+      },
+      "cutoffs": {
+        "ca": "Slump Test té més sensibilitat (~84%) que Lasègue en radiculopaties subtils. FNST positiu orienta a arrels altes L2–L4 (sovint oblidades amb el Lasègue).",
+        "es": "Slump Test tiene mayor sensibilidad (~84%) que Lasègue en radiculopatías sutiles. FNST positivo orienta a raíces altas L2–L4 (a menudo olvidadas con el Lasègue)."
+      },
+      "clinicalImpact": {
+        "ca": "Aporta criteri de tensió neural positiva i guia la prescripció de neurodinàmia suau (sliders, mai tensioners bruscos en fase irritable).",
+        "es": "Aporta criterio de tensión neural positiva y guía la prescripción de neurodinamia suave (sliders, nunca tensioners bruscos en fase irritable)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Slump assegut (flexió cervical + extensió genoll) i FNST en pron (L2–L4)",
+          "es": "Slump sentado (flexión cervical + extensión rodilla) y FNST en prono (L2–L4)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació Slump Test i FNST\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <!-- Left: Slump -->\n      <text x=\"16\" y=\"20\" font-size=\"10.5\" font-weight=\"800\" fill=\"#003B5C\">Slump Test (L4–S1)</text>\n      <rect x=\"28\" y=\"122\" width=\"90\" height=\"10\" rx=\"3\" fill=\"#CBDCEB\"/>\n      <rect x=\"38\" y=\"132\" width=\"8\" height=\"44\" fill=\"#94A3B8\"/>\n      <rect x=\"102\" y=\"132\" width=\"8\" height=\"44\" fill=\"#94A3B8\"/>\n      <!-- Slumped torso -->\n      <path d=\"M 60 120 Q 52 84 74 62\" fill=\"none\" stroke=\"#003B5C\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <g class=\"anim-slump-head\" style=\"transform-origin:74px 62px;\">\n        <circle cx=\"84\" cy=\"52\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n        <path d=\"M 98 44 L 104 54\" stroke=\"#DC2626\" stroke-width=\"2\" marker-end=\"url(#arr)\"/>\n      </g>\n      <!-- Thigh -->\n      <line x1=\"62\" y1=\"118\" x2=\"114\" y2=\"118\" stroke=\"#0066A1\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <!-- Animated lower leg extending -->\n      <g class=\"anim-slump-knee\" style=\"transform-origin:114px 118px;\">\n        <line x1=\"114\" y1=\"118\" x2=\"114\" y2=\"168\" stroke=\"#0066A1\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n        <line x1=\"114\" y1=\"118\" x2=\"114\" y2=\"164\" stroke=\"#EF4444\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\" class=\"anim-nerve-flow\"/>\n      </g>\n      <text x=\"16\" y=\"182\" font-size=\"8.5\" fill=\"#0F766E\" font-weight=\"700\">Alleuja en estendre coll = positiu</text>\n\n      <!-- Divider -->\n      <line x1=\"180\" y1=\"14\" x2=\"180\" y2=\"178\" stroke=\"#D5E3EE\" stroke-dasharray=\"4 3\"/>\n\n      <!-- Right: FNST Prone -->\n      <text x=\"192\" y=\"20\" font-size=\"10.5\" font-weight=\"800\" fill=\"#003B5C\">FNST Femoral (L2–L4)</text>\n      <rect x=\"192\" y=\"128\" width=\"152\" height=\"10\" rx=\"3\" fill=\"#CBDCEB\"/>\n      <circle cx=\"212\" cy=\"116\" r=\"10\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <rect x=\"224\" y=\"110\" width=\"60\" height=\"16\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"282\" y1=\"118\" x2=\"328\" y2=\"118\" stroke=\"#0066A1\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n      <g class=\"anim-fnst-knee\" style=\"transform-origin:328px 118px;\">\n        <line x1=\"328\" y1=\"118\" x2=\"328\" y2=\"72\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n        <line x1=\"286\" y1=\"122\" x2=\"326\" y2=\"122\" stroke=\"#EF4444\" stroke-width=\"2.5\" class=\"anim-pulse-glow\"/>\n      </g>\n      <text x=\"192\" y=\"156\" font-size=\"8.5\" fill=\"#B45309\" font-weight=\"700\">Dolor cara anterior cuixa</text>\n      <text x=\"192\" y=\"169\" font-size=\"8.5\" fill=\"#475569\">Flexió de genoll en decúbit pron</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "hancock",
+      "title": {
+        "ca": "Regla Clínica de Hancock (Radiculopatia)",
+        "es": "Regla Clínica de Hancock (Radiculopatía)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Neurologia",
+        "es": "Nivel 2 · Neurología"
+      },
+      "howTo": {
+        "ca": "Combinar 4 dades obtingudes a l'exploració habitual: (1) Dolor radicular unilateral dominant a la cama, (2) Dèficit sensitiu dermatomal, (3) Reflex osteotendinós disminuït/abolit, (4) Debilitat miotòmica objectiva.",
+        "es": "Combinar 4 datos obtenidos en la exploración habitual: (1) Dolor radicular unilateral dominante en la pierna, (2) Déficit sensitivo dermatomal, (3) Reflejo osteotendinoso disminuido/abolido, (4) Debilidad miotómica objetiva."
+      },
+      "positiveVsFalse": {
+        "ca": "No és una maniobra extra sinó la suma coherent de la clínica radicular. Evita sobrediagnosticar radiculopatia per un dolor gluti aïllat.",
+        "es": "No es una maniobra extra sino la suma coherente de la clínica radicular. Evita sobrediagnosticar radiculopatía por un dolor glúteo aislado."
+      },
+      "cutoffs": {
+        "ca": "≥3 de 4 signes positius: Especificitat 83–94% per confirmar radiculopatia lumbosacra.",
+        "es": "≥3 de 4 signos positivos: Especificidad 83–94% para confirmar radiculopatía lumbosacra."
+      },
+      "clinicalImpact": {
+        "ca": "Orienta diagnòstic CIM-10 cap a M54.16 / M51.16 i deriva a Servei de Rehabilitació (>6 setm) o COT si refractari.",
+        "es": "Orienta diagnóstico CIM-10 hacia M54.16 / M51.16 y deriva a Servei de Rehabilitació (>6 sem) o COT si refractario."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Regla de Hancock (≥3/4): alta especificitat per a hèrnia discal radicular",
+          "es": "Regla de Hancock (≥3/4): alta especificidad para hernia discal radicular"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Regla de Hancock 4 criteris\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Regla Clínica de Hancock (≥3/4 = Radiculopatia)</text>\n      <g font-size=\"9.5\" font-weight=\"700\">\n        <rect x=\"18\" y=\"38\" width=\"158\" height=\"48\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/>\n        <text x=\"28\" y=\"58\" fill=\"#1D4ED8\">1. Dolor radicular</text>\n        <text x=\"28\" y=\"73\" font-size=\"8.5\" fill=\"#334155\">Unilateral dominant en cama</text>\n\n        <rect x=\"184\" y=\"38\" width=\"158\" height=\"48\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/>\n        <text x=\"194\" y=\"58\" fill=\"#1D4ED8\">2. Lasègue (SLR) +</text>\n        <text x=\"194\" y=\"73\" font-size=\"8.5\" fill=\"#334155\">Tensió neural 30°–70°</text>\n\n        <rect x=\"18\" y=\"96\" width=\"158\" height=\"48\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/>\n        <text x=\"28\" y=\"116\" fill=\"#1D4ED8\">3. Dèficit motor</text>\n        <text x=\"28\" y=\"131\" font-size=\"8.5\" fill=\"#334155\">Miotoma alterat (MRC ≤4/5)</text>\n\n        <rect x=\"184\" y=\"96\" width=\"158\" height=\"48\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/>\n        <text x=\"194\" y=\"116\" fill=\"#1D4ED8\">4. Sensibilitat / ROT</text>\n        <text x=\"194\" y=\"131\" font-size=\"8.5\" fill=\"#334155\">Hipoestèsia o ROT abolit</text>\n      </g>\n      <rect x=\"18\" y=\"152\" width=\"324\" height=\"26\" rx=\"7\" fill=\"#FEF3C7\" stroke=\"#F59E0B\" class=\"anim-pulse-glow\"/>\n      <text x=\"180\" y=\"169\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#92400E\">≥3/4 positius: Especificitat 99% per a radiculopatia compressiva</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "smart2012",
+      "title": {
+        "ca": "Clúster de Smart et al. (2012) — Dolor Neuropàtic Perifèric",
+        "es": "Clúster de Smart et al. (2012) — Dolor Neuropático Periférico"
+      },
+      "category": {
+        "ca": "Nivell 2 · Fenotip del Dolor",
+        "es": "Nivel 2 · Fenotipo del Dolor"
+      },
+      "howTo": {
+        "ca": "Comprovar 3 ítems: (1) Dolor referit en distribució dermatomal neuroanatòmicament plausible, (2) Antecedent de lesió o compromís mecànic/inflamatori del sistema nerviós perifèric, (3) Reproducció del dolor amb proves de tensió neural (SLR, Slump o FNST) o palpació del tronc nerviós.",
+        "es": "Comprobar 3 ítems: (1) Dolor referido en distribución dermatomal neuroanatómicamente plausible, (2) Antecedente de lesión o compromiso mecánico/inflamatorio del sistema nervioso periférico, (3) Reproducción del dolor con pruebas de tensión neural (SLR, Slump o FNST) o palpación del tronco nervioso."
+      },
+      "positiveVsFalse": {
+        "ca": "Requereix coherència anatòmica dels 3 criteris; un dolor difús no dermatomal amb neurodinàmia negativa apunta més a dolor somàtic referit o nociplàstic.",
+        "es": "Requiere coherencia anatómica de los 3 criterios; un dolor difuso no dermatomal con neurodinamia negativa apunta más a dolor somático referido o nociplástico."
+      },
+      "cutoffs": {
+        "ca": "3/3 criteris positius: Sensibilitat 86.3%, Especificitat 96.0%, +LR 21.5.",
+        "es": "3/3 criterios positivos: Sensibilidad 86.3%, Especificidad 96.0%, +LR 21.5."
+      },
+      "clinicalImpact": {
+        "ca": "Classifica el fenotip BACPAP com a Neuropàtic Perifèric, descarta grup FisioAPiC estàndard i activa el suplement neurodinàmic suau.",
+        "es": "Clasifica el fenotipo BACPAP como Neuropático Periférico, descarta grupo FisioAPiC estándar y activa el suplemento neurodinámico suave."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Clúster de Smart (3/3): identifica dolor neuropàtic perifèric (LR+ 10,8)",
+          "es": "Clúster de Smart (3/3): identifica dolor neuropático periférico (+LR 21.5)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Clúster de Smart 2012\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Clúster de Smart (2012) · Dolor Neuropàtic</text>\n      <circle cx=\"94\" cy=\"100\" r=\"46\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\" opacity=\"0.7\"/>\n      <circle cx=\"152\" cy=\"100\" r=\"46\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\" opacity=\"0.7\"/>\n      <circle cx=\"123\" cy=\"128\" r=\"40\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\" opacity=\"0.7\"/>\n      <circle cx=\"123\" cy=\"106\" r=\"14\" fill=\"#DC2626\" class=\"anim-pulse-glow\"/>\n      <text x=\"123\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#FFF\">3/3</text>\n      <g font-size=\"9.2\" font-weight=\"700\" fill=\"#1E293B\">\n        <text x=\"210\" y=\"64\">1. Trajecte dermatomal</text>\n        <text x=\"210\" y=\"92\">2. Test neurodinàmic +</text>\n        <text x=\"210\" y=\"120\">3. Història d'irritació neural</text>\n      </g>\n      <text x=\"210\" y=\"152\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">Sens. 86% · Esp. 92%</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "cook_stenosis",
+      "title": {
+        "ca": "Regla de Cook (5 ítems) — Estenosi de Canal Lumbar",
+        "es": "Regla de Cook (5 ítems) — Estenosis de Canal Lumbar"
+      },
+      "category": {
+        "ca": "Nivell 2 · Estenosi",
+        "es": "Nivel 2 · Estenosis"
+      },
+      "howTo": {
+        "ca": "Valorar 5 variables clíniques: (1) Símptomes bilaterals en cames, (2) Dolor en cames > dolor lumbar, (3) Dolor o claudicació en caminar o estar dret, (4) Alleujament en asseure's o inclinar-se endavant ('signe del carret de la compra'), (5) Edat > 48 anys.",
+        "es": "Valorar 5 variables clínicas: (1) Síntomas bilaterales en piernas, (2) Dolor en piernas > dolor lumbar, (3) Dolor o claudicación al caminar o estar de pie, (4) Alivio al sentarse o inclinarse hacia delante ('signo del carrito de la compra'), (5) Edad > 48 años."
+      },
+      "positiveVsFalse": {
+        "ca": "Diferenciar sempre de la claudicació vascular arterial: en la vascular, el pacient millora simplement aturant-se dret sense necessitat d'asseure's ni flexionar el tronc, i presenta polsos pedis disminuïts.",
+        "es": "Diferenciar siempre de la claudicación vascular arterial: en la vascular, el paciente mejora simplemente deteniéndose de pie sin necesidad de sentarse ni flexionar el tronco, y presenta pulsos pedios disminuidos."
+      },
+      "cutoffs": {
+        "ca": "≥4 de 5 criteris positius suggereixen fortament estenosi espinal lumbar (M48.06).",
+        "es": "≥4 de 5 criterios positivos sugieren fuertemente estenosis espinal lumbar (M48.06)."
+      },
+      "clinicalImpact": {
+        "ca": "Supera baixa complexitat (Servei de Rehabilitació, o COT/Raquis si claudicació invalidant refractària amb RMN). Verificar polsos distals al Mòdul 6D.",
+        "es": "Supera baja complejidad (Servei de Rehabilitació, o COT/Raquis si claudicación invalidante refractaria con RMN). Verificar pulsos distales en el Módulo 2D."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Regla de Cook (≥4/5): claudicació neurògena que millora en flexió (carretó)",
+          "es": "Regla de Cook (≥4/5): claudicación neurógena que mejora en flexión (carrito)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Regla de Cook Estenosi de Canal Lumbar\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Estenosi de Canal · Signe del Carretó (Cook ≥4/5)</text>\n      <!-- Flexed posture (relief) -->\n      <g class=\"anim-kemp-torso\" style=\"transform-origin:78px 116px;\">\n        <path d=\"M 78 116 Q 82 76 112 68\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n        <circle cx=\"122\" cy=\"60\" r=\"10\" fill=\"#E2E8F0\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n        <line x1=\"106\" y1=\"74\" x2=\"132\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n      </g>\n      <line x1=\"78\" y1=\"116\" x2=\"68\" y2=\"166\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <line x1=\"78\" y1=\"116\" x2=\"94\" y2=\"166\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <!-- Shopping cart handle -->\n      <line x1=\"134\" y1=\"92\" x2=\"146\" y2=\"162\" stroke=\"#64748B\" stroke-width=\"3\"/>\n      <circle cx=\"146\" cy=\"164\" r=\"5\" fill=\"#64748B\"/>\n      <text x=\"20\" y=\"182\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0F766E\">Flexió obre el canal → alleuja dolor</text>\n\n      <rect x=\"172\" y=\"38\" width=\"174\" height=\"134\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n      <text x=\"180\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1D4ED8\">5 Criteris de Cook:</text>\n      <text x=\"180\" y=\"74\" font-size=\"8.8\" fill=\"#1E293B\">1. Símptomes bilaterals</text>\n      <text x=\"180\" y=\"90\" font-size=\"8.8\" fill=\"#1E293B\">2. Dolor cames &gt; esquena</text>\n      <text x=\"180\" y=\"106\" font-size=\"8.8\" fill=\"#1E293B\">3. Empitjora en caminar/dret</text>\n      <text x=\"180\" y=\"122\" font-size=\"8.8\" fill=\"#1E293B\">4. Millora en asseure's</text>\n      <text x=\"180\" y=\"138\" font-size=\"8.8\" fill=\"#1E293B\">5. Edat &gt; 48 anys</text>\n      <text x=\"180\" y=\"160\" font-size=\"9\" font-weight=\"800\" fill=\"#B45309\">≥4/5 = Alta probabilitat</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "asas_inflam",
+      "title": {
+        "ca": "Criteris ASAS — Dolor Lumbar Inflamatori Sistèmic",
+        "es": "Criterios ASAS — Dolor Lumbar Inflamatorio Sistémico"
+      },
+      "category": {
+        "ca": "Nivell 2 · Reumatologia",
+        "es": "Nivel 2 · Reumatología"
+      },
+      "howTo": {
+        "ca": "Aplicar només si evolució > 6 setmanes – 3 mesos: (1) Edat d'inici < 40–45 anys, (2) Inici insidiós, (3) Millora amb l'exercici, (4) NO millora amb el repòs, (5) Dolor nocturn (2a meitat de la nit) que millora en llevar-se.",
+        "es": "Aplicar solo si evolución > 6 semanas – 3 meses: (1) Edad de inicio < 40–45 años, (2) Inicio insidioso, (3) Mejoría con el ejercicio, (4) NO mejoría con el reposo, (5) Dolor nocturno (2ª mitad de la noche) que mejora al levantarse."
+      },
+      "positiveVsFalse": {
+        "ca": "No confondre amb inflamació bioquímica local (Modic 1 o fissura anular HIZ): en Modic 1 fa mal en girar-se al llit i empitjora amb càrrega mecànica sense rigidesa matinal >45 min ni resposta espectacular a AINEs ni edat jove.",
+        "es": "No confundir con inflamación bioquímica local (Modic 1 o fisura anular HIZ): en Modic 1 duele al girarse en la cama y empeora con carga mecánica sin rigidez matinal >45 min ni respuesta espectacular a AINEs ni edad joven."
+      },
+      "cutoffs": {
+        "ca": "≥4 de 5 criteris positius (en >6 setm): Sensibilitat ~77%, Especificitat ~91% per espondiloartritis axial (M45.9).",
+        "es": "≥4 de 5 criterios positivos (en >6 sem): Sensibilidad ~77%, Especificidad ~91% para espondiloartritis axial (M45.9)."
+      },
+      "clinicalImpact": {
+        "ca": "Derivació preferent a REUMATOLOGIA amb analítica (Hemograma, VSG, PCR, HLA-B27) i Rx AP pelvis/sacroilíaques.",
+        "es": "Derivación preferente a REUMATOLOGÍA con analítica (Hemograma, VSG, PCR, HLA-B27) y Rx AP pelvis/sacroilíacas."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Criteris ASAS (≥4/5 en >6 setm): dolor lumbar inflamatori axial (<40a)",
+          "es": "Criterios ASAS (≥4/5 en >6 sem): dolor lumbar inflamatorio axial (<40a)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Criteris ASAS Dolor Lumbar Inflamatori\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#FFFBEB\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#92400E\">Criteris ASAS · Ritme Inflamatori (≥4/5)</text>\n      <!-- 24h pain curve peaking at night/morning -->\n      <rect x=\"18\" y=\"36\" width=\"160\" height=\"114\" rx=\"8\" fill=\"#FFF\" stroke=\"#FDE68A\"/>\n      <line x1=\"30\" y1=\"130\" x2=\"168\" y2=\"130\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n      <path d=\"M 32 62 Q 66 48 92 108 T 164 118\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3\" class=\"anim-nerve-flow\" stroke-dasharray=\"6 3\"/>\n      <text x=\"30\" y=\"144\" font-size=\"8\" fill=\"#991B1B\" font-weight=\"700\">Nit / Matí &gt;45m</text>\n      <text x=\"114\" y=\"144\" font-size=\"8\" fill=\"#0F766E\" font-weight=\"700\">Millora actiu</text>\n\n      <g font-size=\"9\" fill=\"#78350F\" font-weight=\"700\">\n        <text x=\"190\" y=\"50\">• Inici &lt; 40 anys</text>\n        <text x=\"190\" y=\"68\">• Inici insidiós</text>\n        <text x=\"190\" y=\"86\">• Millora amb exercici</text>\n        <text x=\"190\" y=\"104\">• NO millora amb repòs</text>\n        <text x=\"190\" y=\"122\">• Dolor nocturn (2a meitat)</text>\n      </g>\n      <rect x=\"188\" y=\"136\" width=\"158\" height=\"36\" rx=\"7\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n      <text x=\"196\" y=\"152\" font-size=\"9\" font-weight=\"800\" fill=\"#991B1B\">≥4/5 (&gt;6s) → Reumatologia</text>\n      <text x=\"196\" y=\"165\" font-size=\"8.2\" fill=\"#7F1D1D\">VSG/PCR + HLA-B27 + Rx/RMN</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "eva_pain",
+      "title": {
+        "ca": "Escala Visual Analògica (EVA 0–10)",
+        "es": "Escala Visual Analógica (EVA 0–10)"
+      },
+      "category": {
+        "ca": "Nivell 1 · Intensitat",
+        "es": "Nivel 1 · Intensidad"
+      },
+      "howTo": {
+        "ca": "Demanar al pacient: 'De 0 (cap dolor) a 10 (el pitjor dolor imaginable), quanta intensitat té habitualment o avui?'. Utilitzar els botons directes 0–10.",
+        "es": "Preguntar al paciente: 'De 0 (ningún dolor) a 10 (el peor dolor imaginable), ¿cuánta intensidad tiene habitualmente o hoy?'. Utilizar los botones directos 0–10."
+      },
+      "positiveVsFalse": {
+        "ca": "En fase aguda (<6 setmanes), una EVA 7–8 sense banderes roges ni dèficit motor NO indica derivació immediata a SR ni RMN (protecció GPC).",
+        "es": "En fase aguda (<6 semanas), una EVA 7–8 sin banderas rojas ni déficit motor NO indica derivación inmediata a SR ni RMN (protección GPC). En >6 sem, EVA 7 aislado permite ventana analgésica 2 sem en AP antes de SR."
+      },
+      "cutoffs": {
+        "ca": "Tall CatSalut 2022 / Alt Empordà: EVA ≤ 6/10 = Baixa Complexitat (FisioAPiC). EVA > 6/10 persistent (>6 setm) = SR. EVA > 6/10 refractari >3–6m malgrat pautes CatSalut i RHB = Clínica del Dolor.",
+        "es": "Corte CatSalut 2022 / v9.2.0: EVA ≤ 6/10 = Baja Complejidad (FisioAPiC). EVA 7 aislado >6 sem con buena función = Baja Complejidad Condicionada (ajustar analgesia 2 sem en AP). EVA ≥ 8/10 o EVA ≥ 7 refractario = SR / Clínica del Dolor."
+      },
+      "clinicalImpact": {
+        "ca": "Defineix el llindar d'intensitat entre FisioAPiC, SR i Clínica del Dolor, i selecciona el nivell inicial d'exercicis Canal Salut.",
+        "es": "Define el umbral de intensidad entre FisioAPiC, ajuste analgésico 2 sem en AP, SR y Clínica del Dolor, y selecciona el nivel inicial de ejercicios Canal Salut."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Llindar EVA CatSalut: ≤6/10 baixa complexitat (APiC) · ≥7/10 criteri SR",
+          "es": "Umbral EVA CatSalut: ≤6/10 baja complejidad · EVA 7 aislado ajuste AP 2s · ≥8/10 SR"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Escala EVA 0 a 10 i llindar CatSalut\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Escala Visual Analògica (EVA 0–10)</text>\n      <defs>\n        <linearGradient id=\"evaGrad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n          <stop offset=\"0%\" stop-color=\"#10B981\"/>\n          <stop offset=\"60%\" stop-color=\"#F59E0B\"/>\n          <stop offset=\"100%\" stop-color=\"#DC2626\"/>\n        </linearGradient>\n      </defs>\n      <rect x=\"24\" y=\"62\" width=\"312\" height=\"24\" rx=\"12\" fill=\"url(#evaGrad)\"/>\n      <!-- Cutoff line at 6.5 -->\n      <line x1=\"226\" y1=\"48\" x2=\"226\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2.5\" stroke-dasharray=\"4 2\"/>\n      <circle cx=\"226\" cy=\"74\" r=\"7\" fill=\"#FFF\" stroke=\"#0F172A\" stroke-width=\"2.5\" class=\"anim-pulse-glow\"/>\n      <text x=\"24\" y=\"106\" font-size=\"10\" font-weight=\"800\" fill=\"#047857\">0 · Sense dolor</text>\n      <text x=\"196\" y=\"42\" font-size=\"9.5\" font-weight=\"800\" fill=\"#0F172A\">Tall: ≤6 vs ≥7</text>\n      <text x=\"274\" y=\"106\" font-size=\"10\" font-weight=\"800\" fill=\"#B91C1C\">10 · Màxim</text>\n\n      <rect x=\"24\" y=\"122\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"34\" y=\"142\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">EVA 0–6 · Baixa Complexitat</text>\n      <text x=\"34\" y=\"158\" font-size=\"8.5\" fill=\"#065F46\">Compatible amb AP / FisioAPiC</text>\n\n      <rect x=\"186\" y=\"122\" width=\"150\" height=\"48\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n      <text x=\"196\" y=\"142\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">EVA 7–10 (&gt;6 setm)</text>\n      <text x=\"196\" y=\"158\" font-size=\"8.5\" fill=\"#991B1B\">Trenca llindar → Valorar SR</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "suelo_barthel",
+      "title": {
+        "ca": "Prova del Sòl i Índex de Barthel (≥80)",
+        "es": "Prueba del Suelo e Índice de Barthel (≥80)"
+      },
+      "category": {
+        "ca": "Nivell 1 · Idoneïtat APiC",
+        "es": "Nivel 1 · Idoneidad APiC"
+      },
+      "howTo": {
+        "ca": "Prova del sòl: demanar al pacient (o confirmar clínicament) si és capaç d'estirar-se a una màrfega a terra i aixecar-se sol amb seguretat. Barthel: autonomia bàsica en AVD (vestir-se, higiene, deambulació, escales).",
+        "es": "Prueba del suelo: preguntar al paciente (o confirmar clínicamente) si es capaz de tumbarse en una colchoneta en el suelo y levantarse solo con seguridad. Barthel: autonomía básica en AVD (vestirse, higiene, deambulación, escaleras)."
+      },
+      "positiveVsFalse": {
+        "ca": "No cal fer estirar un pacient amb vertigen greu o artrosi severa de genoll si ja sabem que no pot anar a terra; registrar directament 'No (incapaç d'anar al sòl)'.",
+        "es": "No hace falta tumbar a un paciente con vértigo grave o artrosis severa de rodilla si ya sabemos que no puede ir al suelo; registrar directamente 'No (excluido de grupo lumbar)'."
+      },
+      "cutoffs": {
+        "ca": "Tall Alt Empordà & CatSalut: Sòl = Sí i Barthel ≥ 80 són requisits obligatoris per a grup FisioAPiC (9E). Incapaç d'anar al sòl o Barthel < 80 = exclusió de grup APiC (valorar SR o agenda individual 9R segons discapacitat).",
+        "es": "Corte Alt Empordà & CatSalut v9.2.0: Suelo = Sí y Barthel ≥ 80 son obligatorios para Grupo Lumbar FisioAPiC (9E). Si No va al suelo y edad ≥65 años sin red flags ni fractura reciente (<1 mes) ni Lasègue+ ni EVA >6 = valorar Grupo Prefragilidad/Fragilidad FisioAPiC; resto (<65a o discapacidad) = SR."
+      },
+      "clinicalImpact": {
+        "ca": "Evita derivacions fallides a grups de terra FisioAPiC (rebuigs pre-visita).",
+        "es": "Evita derivaciones fallidas a grupos de suelo FisioAPiC y canaliza a mayores frágiles hacia el Grupo de Prefragilidad/Fragilidad."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Autonomia al sòl (estora) + Barthel ≥80 = criteri clau per a FisioAPiC grupal",
+          "es": "Autonomía en el suelo (colchoneta) + Barthel ≥80 = criterio clave para FisioAPiC grupal"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Prova d'autonomia al sòl i Barthel\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Prova d'Autonomia al Sòl (Estora APiC)</text>\n      <!-- Mat -->\n      <rect x=\"26\" y=\"146\" width=\"150\" height=\"10\" rx=\"5\" fill=\"#0F766E\" opacity=\"0.28\"/>\n      <!-- Animated stand -> kneel/mat sequence -->\n      <g class=\"anim-floor-transfer\" style=\"transform-origin:95px 146px;\">\n        <circle cx=\"95\" cy=\"58\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n        <line x1=\"95\" y1=\"69\" x2=\"95\" y2=\"108\" stroke=\"#003B5C\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 82,128 82,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 112,128 112,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n      </g>\n      <rect x=\"196\" y=\"38\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"204\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">✓ APTE FisioAPiC (9E):</text>\n      <text x=\"204\" y=\"72\" font-size=\"8.8\" fill=\"#065F46\">Baixa i puja del sòl sol</text>\n      <text x=\"204\" y=\"86\" font-size=\"8.8\" fill=\"#065F46\">+ Barthel ≥ 80</text>\n\n      <rect x=\"196\" y=\"108\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n      <text x=\"204\" y=\"126\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">⚠ Derivar a SR (OC):</text>\n      <text x=\"204\" y=\"142\" font-size=\"8.8\" fill=\"#991B1B\">Incapaç d'anar al sòl o</text>\n      <text x=\"204\" y=\"156\" font-size=\"8.8\" fill=\"#991B1B\">Barthel &lt; 80</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "hip_exam",
+      "title": {
+        "ca": "Diagnòstic Diferencial de Maluc (FABER, FADIR, Log Roll, Trendelenburg)",
+        "es": "Diagnóstico Diferencial de Cadera (FABER, FADIR, Log Roll, Trendelenburg)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Diferencial",
+        "es": "Nivel 2 · Diferencial"
+      },
+      "howTo": {
+        "ca": "FABER (Patrick): supí, turmell sobre genoll contrari ('4') i baixar genoll suavament. Preguntar ON fa mal: engonal/anterior = Maluc; natja posterior = Sacroilíaca. FADIR: flexió 90° + adducció + rotació interna (pinçament femoroacetabular). Log Roll: rodar la cama estesa en rotació interna/externa passiva (molt sensible per patologia intraarticular de maluc). Trendelenburg: suport monopodal 30s (cau la pelvis contralateral = debilitat gluti mitjà).",
+        "es": "FABER (Patrick): supino, tobillo sobre rodilla contraria ('4') y bajar rodilla suavemente. Preguntar DÓNDE duele: ingle/anterior = Cadera; nalga posterior = Sacroilíaca. FADIR: flexión 90° + aducción + rotación interna (pinzamiento femoroacetabular). Log Roll: rodar la pierna extendida en rotación interna/externa pasiva (muy sensible para patología intraarticular de cadera). Trendelenburg: apoyo monopodal 30s (cae pelvis contralateral = debilidad glúteo medio)."
+      },
+      "positiveVsFalse": {
+        "ca": "El dolor lumbar per irradiació somàtica pot reproduir-se lleugerament al final del moviment; cal que el FABER o Log Roll reprodueixi clarament el dolor inguinal o trocantèric del pacient.",
+        "es": "El dolor lumbar por irradiación somática puede reproducirse ligeramente al final del movimiento; es preciso que FABER o Log Roll reproduzca claramente el dolor inguinal o trocantérico del paciente."
+      },
+      "cutoffs": {
+        "ca": "Log Roll + limitació de rotació interna de maluc + FABER anterior orienten fortament a coxartrosi / patologia coxofemoral més que a columna lumbar.",
+        "es": "Log Roll + limitación de rotación interna de cadera + FABER anterior orientan fuertemente a coxartrosis / patología coxofemoral más que a columna lumbar."
+      },
+      "clinicalImpact": {
+        "ca": "Evita tractar com a lumbàlgia una coxopatia o trocanteritis; orienta exercici específic o derivació de maluc.",
+        "es": "Evita tratar como lumbalgia una coxopatía o trocanteritis; orienta ejercicio específico o derivación de cadera."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Diferencial de maluc: FABER (4), FADIR (xoc), Log Roll i Trendelenburg",
+          "es": "Diferencial de cadera: FABER (4), FADIR (choque), Log Roll y Trendelenburg"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació FABER FADIR i Trendelenburg\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <!-- Left: FABER Figure-4 -->\n      <text x=\"14\" y=\"20\" font-size=\"10.5\" font-weight=\"800\" fill=\"#003B5C\">FABER (Figura en 4)</text>\n      <rect x=\"20\" y=\"138\" width=\"145\" height=\"9\" rx=\"3\" fill=\"#CBDCEB\"/>\n      <circle cx=\"40\" cy=\"126\" r=\"10\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <rect x=\"52\" y=\"121\" width=\"46\" height=\"15\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"98\" y1=\"129\" x2=\"154\" y2=\"129\" stroke=\"#94A3B8\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n      <!-- Bent knee in figure 4 -->\n      <g class=\"anim-faber-knee\" style=\"transform-origin:98px 128px;\">\n        <polyline points=\"98,128 124,96 142,126\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n        <circle cx=\"124\" cy=\"96\" r=\"5\" fill=\"#0F766E\"/>\n      </g>\n      <text x=\"14\" y=\"163\" font-size=\"8.5\" fill=\"#B45309\" font-weight=\"700\">Dolor engonal = Maluc</text>\n      <text x=\"14\" y=\"176\" font-size=\"8.5\" fill=\"#0066A1\" font-weight=\"700\">Dolor posterior = Sacroilíaca</text>\n\n      <line x1=\"180\" y1=\"14\" x2=\"180\" y2=\"178\" stroke=\"#D5E3EE\" stroke-dasharray=\"4 3\"/>\n\n      <!-- Right: Trendelenburg -->\n      <text x=\"192\" y=\"20\" font-size=\"10.5\" font-weight=\"800\" fill=\"#003B5C\">Trendelenburg (Gluti mig)</text>\n      <circle cx=\"268\" cy=\"48\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"268\" y1=\"59\" x2=\"268\" y2=\"100\" stroke=\"#003B5C\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n      <!-- Animated pelvic drop -->\n      <g class=\"anim-pelvis-drop\" style=\"transform-origin:256px 100px;\">\n        <line x1=\"246\" y1=\"100\" x2=\"292\" y2=\"100\" stroke=\"#DC2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n        <line x1=\"286\" y1=\"102\" x2=\"294\" y2=\"134\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n      </g>\n      <!-- Standing leg -->\n      <line x1=\"254\" y1=\"102\" x2=\"254\" y2=\"162\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <text x=\"192\" y=\"176\" font-size=\"8.5\" fill=\"#B91C1C\" font-weight=\"700\">Caiguda pelvis contralateral = Positiu</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "sij_laslett",
+      "title": {
+        "ca": "Clúster de Laslett (5 Tests) i Punt de Fortin — Sacroilíaca (ASI)",
+        "es": "Clúster de Laslett (5 Tests) y Punto de Fortin — Sacroilíaca (ASI)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Diferencial",
+        "es": "Nivel 2 · Diferencial"
+      },
+      "howTo": {
+        "ca": "Primer preguntar pel Punt de Fortin (el pacient assenyala amb un dit just sota l'EIPS). Després fer els 5 tests de provocació ASI: (1) Distracció anterior (supí, pressió cap enfora i avall sobre EIAS), (2) Thigh Thrust (supí, maluc/genoll a 90°, empenta axial pel fèmur), (3) Compressió lateral (decúbit lateral, pressió cap avall sobre cresta ilíaca), (4) Sacral Thrust (pron, pressió vertical sobre sacre), (5) Gaenslen (vora de llitera, una cama flexionada i l'altra penjant en extensió).",
+        "es": "Primero preguntar por el Punto de Fortin (el paciente señala con un dedo justo bajo la EIPS). Después hacer los 5 tests de provocación ASI: (1) Distracción anterior (supino, presión hacia fuera y abajo sobre EIAS), (2) Thigh Thrust (supino, cadera/rodilla a 90°, empuje axial por el fémur), (3) Compresión lateral (decúbito lateral, presión hacia abajo sobre cresta ilíaca), (4) Sacral Thrust (prono, presión vertical sobre sacro), (5) Gaenslen (borde camilla, una pierna flexionada y otra colgando en extensión)."
+      },
+      "positiveVsFalse": {
+        "ca": "IMPORTANT: aplicar primer centralització discal (moviments repetits) per descartar disc. El dolor només compta si reprodueix el dolor gluti profund habitual del pacient.",
+        "es": "IMPORTANTE: aplicar primero centralización discal (movimientos repetidos) para descartar disco. El dolor solo cuenta si reproduce el dolor glúteo profundo habitual del paciente."
+      },
+      "cutoffs": {
+        "ca": "≥3 de 5 tests positius (o ≥2 de 4 sense Gaenslen): Sensibilitat 88–91%, Especificitat 78%. Si <2 positius, descarta origen sacroilíac (VPN molt alt).",
+        "es": "≥3 de 5 tests positivos (o ≥2 de 4 sin Gaenslen): Sensibilidad 88–91%, Especificidad 78%. Si <2 positivos, descarta origen sacroilíaco (VPN muy alto)."
+      },
+      "clinicalImpact": {
+        "ca": "Si positiu sense alertes: CIM-10 M53.3 (Disfunció ASI), apte per cartera bàsica FisioAPiC amb estabilització pèlvica.",
+        "es": "Si positivo sin alertas: CIM-10 M53.3 (Disfunción ASI), apto para cartera básica FisioAPiC con estabilización pélvica."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Punt de Fortin (EIPS) + Clúster de Laslett (≥3/5 tests positius = ASI)",
+          "es": "Punto de Fortin (EIPS) + Clúster de Laslett (≥3/5 tests positivos = ASI)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació Clúster de Laslett Sacroilíaca\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Clúster de Laslett (5 Tests) &amp; Fortin</text>\n      <!-- Pelvis posterior schematic -->\n      <path d=\"M 48 64 Q 32 95 54 128 Q 76 144 96 122 L 106 72 Q 80 48 48 64 Z\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n      <path d=\"M 164 64 Q 180 95 158 128 Q 136 144 116 122 L 106 72 Q 132 48 164 64 Z\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n      <polygon points=\"94,70 118,70 106,126\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <!-- Pulsing SIJ Fortin point -->\n      <circle cx=\"92\" cy=\"90\" r=\"7\" fill=\"#EF4444\" class=\"anim-pulse-glow\"/>\n      <!-- Animated compression arrows -->\n      <g class=\"anim-compress-left\">\n        <line x1=\"16\" y1=\"92\" x2=\"38\" y2=\"92\" stroke=\"#0F766E\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n        <polygon points=\"44,92 34,86 34,98\" fill=\"#0F766E\"/>\n      </g>\n      <g class=\"anim-compress-right\">\n        <line x1=\"196\" y1=\"92\" x2=\"174\" y2=\"92\" stroke=\"#0F766E\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n        <polygon points=\"168,92 178,86 178,98\" fill=\"#0F766E\"/>\n      </g>\n      <!-- 5 tests list -->\n      <g font-size=\"9.5\" fill=\"#1E293B\" font-weight=\"600\">\n        <text x=\"212\" y=\"48\">1. Distracció (ASIS)</text>\n        <text x=\"212\" y=\"66\">2. Thigh Thrust (més sens.)</text>\n        <text x=\"212\" y=\"84\">3. Compressió lateral</text>\n        <text x=\"212\" y=\"102\">4. Sacral Thrust</text>\n        <text x=\"212\" y=\"120\">5. Gaenslen</text>\n      </g>\n      <rect x=\"208\" y=\"134\" width=\"138\" height=\"40\" rx=\"7\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"216\" y=\"151\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">Tall: ≥3/5 positius</text>\n      <text x=\"216\" y=\"165\" font-size=\"8.5\" fill=\"#065F46\">Sens. 91% · Esp. 78%</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "facet_myofascial",
+      "title": {
+        "ca": "Diferencial Facetari (Kemp), Espondilolistesi (Escaló) i Pseudociàtica",
+        "es": "Diferencial Facetario (Kemp), Espondilolistesis (Escalón) y Pseudociática"
+      },
+      "category": {
+        "ca": "Nivell 2 · Diferencial",
+        "es": "Nivel 2 · Diferencial"
+      },
+      "howTo": {
+        "ca": "Kemp / Quadrant: de peu, extensió + inclinació lateral i rotació cap al costat dolorós. Signe de l'Escaló: palpació dels processos espinosos L4–L5 buscant un esglaó anterior palpable. FAIR / Pace (piriforme): decúbit lateral o assegut, flexió + adducció + rotació interna contra resistència. Punts gallet: palpació de banda tensa en gluti mitjà/menor o quadrat lumbar reproduint dolor referit a cama sense passar de turmell.",
+        "es": "Kemp / Cuadrante: de pie, extensión + inclinación lateral y rotación hacia el lado doloroso. Signo del Escalón: palpación de apófisis espinosas L4–L5 buscando un escalón anterior palpable. FAIR / Pace (piriforme): decúbito lateral o sentado, flexión + aducción + rotación interna contra resistencia. Puntos gatillo: palpación de banda tensa en glúteo medio/menor o cuadrado lumbar reproduciendo dolor referido sin pasar de tobillo."
+      },
+      "positiveVsFalse": {
+        "ca": "Un Kemp que provoca dolor irradiat sota el genoll amb formigueig suggereix compromís foraminal radicular, no només sobrecàrrega facetaria.",
+        "es": "Un Kemp que provoca dolor irradiado bajo la rodilla con hormigueo sugiere compromiso foraminal radicular, no solo sobrecarga facetaria."
+      },
+      "cutoffs": {
+        "ca": "Pseudociàtica miofascial / piriforme: Lasègue negatiu, reflexos i força L2–S1 normals, dolor reproduïble a la palpació glútia profunda.",
+        "es": "Pseudociática miofascial / piriforme: Lasègue negativo, reflejos y fuerza L2–S1 normales, dolor reproducible a la palpación glútea profunda."
+      },
+      "clinicalImpact": {
+        "ca": "Evita etiquetes falses de 'ciàtica' i tractament excessiu; manté el cas a EAP / FisioAPiC amb estiraments i força glútia.",
+        "es": "Evita etiquetas falsas de 'ciática' y sobretratamiento; mantiene el caso en EAP / FisioAPiC con estiramientos y fuerza glútea."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Test de Kemp (extensió + rotació ipsilateral) i palpació d'escaló lumbar",
+          "es": "Test de Kemp (extensión + rotación ipsilateral) y palpación de escalón lumbar"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació Test de Kemp facetari\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Test de Kemp (Facetes) &amp; Escaló</text>\n      <!-- Standing patient performing Kemp extension-rotation -->\n      <line x1=\"88\" y1=\"112\" x2=\"80\" y2=\"168\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <line x1=\"100\" y1=\"112\" x2=\"108\" y2=\"168\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <g class=\"anim-kemp-torso\" style=\"transform-origin:94px 112px;\">\n        <line x1=\"94\" y1=\"112\" x2=\"94\" y2=\"56\" stroke=\"#003B5C\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n        <circle cx=\"94\" cy=\"40\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n        <circle cx=\"94\" cy=\"100\" r=\"6\" fill=\"#F59E0B\" class=\"anim-pulse-glow\"/>\n      </g>\n      <path d=\"M 118 48 A 34 34 0 0 1 138 78\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"2.5\" stroke-dasharray=\"3 2\"/>\n      <text x=\"142\" y=\"62\" font-size=\"9\" font-weight=\"800\" fill=\"#B45309\">Extensió + Rotació</text>\n\n      <!-- Right callout cards -->\n      <rect x=\"176\" y=\"76\" width=\"170\" height=\"44\" rx=\"7\" fill=\"#FFFBEB\" stroke=\"#FDE68A\"/>\n      <text x=\"184\" y=\"93\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B45309\">Kemp positiu:</text>\n      <text x=\"184\" y=\"108\" font-size=\"8.8\" fill=\"#78350F\">Dolor local ipsilateral (facetari)</text>\n\n      <rect x=\"176\" y=\"128\" width=\"170\" height=\"44\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n      <text x=\"184\" y=\"145\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1D4ED8\">Signe de l'Escaló + FAIR:</text>\n      <text x=\"184\" y=\"160\" font-size=\"8.8\" fill=\"#1E3A8A\">Espondilolistesi / Piriforme</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "vascular_visceral",
+      "title": {
+        "ca": "Descart Vascular Perifèric i Visceral Extraraquidi",
+        "es": "Descarte Vascular Periférico y Visceral Extrarraquídeo"
+      },
+      "category": {
+        "ca": "Nivell 2 · Seguretat Diferencial",
+        "es": "Nivel 2 · Seguridad Diferencial"
+      },
+      "howTo": {
+        "ca": "Palpar polsos pedis i tibials posteriors bilaterals si hi ha claudicació de la marxa (>50a, fumador, DM, HTA). Fer punyopercussió renal (PPR) bilateral si dolor unilateral en flanc/lumbar alt desvinculat de càrrega. Inspeccionar la pell si dolor urent unilateral inexplicable (vesícules Herpes Zòster).",
+        "es": "Palpar pulsos pedios y tibiales posteriores bilaterales si hay claudicación de la marcha (>50a, fumador, DM, HTA). Realizar puñopercusión renal (PPR) bilateral si dolor unilateral en flanco/lumbar alto desvinculado de carga. Inspeccionar la piel si dolor urente unilateral inexplicable (vesículas Herpes Zóster)."
+      },
+      "positiveVsFalse": {
+        "ca": "Pols pedi difícil de palpar pot ser variant anatòmica si el tibial posterior és fort i simètric; confirmar amb índex turmell-braç (ITB) si dubte.",
+        "es": "Pulso pedio difícil de palpar puede ser variante anatómica si el tibial posterior es fuerte y simétrico; confirmar con índice tobillo-brazo (ITB) si duda."
+      },
+      "cutoffs": {
+        "ca": "Polsos disminuïts/absents → Cirurgia Vascular (ITB + Eco-Doppler). PPR positiva → Urologia / tira d'orina / eco renal (N20.0). Vesícules → tractament antiviral AP.",
+        "es": "Pulsos disminuidos/ausentes → Cirugía Vascular (ITB + Eco-Doppler). PPR positiva → Urología / tira de orina / eco renal (N20.0). Vesículas → tratamiento antiviral AP."
+      },
+      "clinicalImpact": {
+        "ca": "Evita enviar a rehabilitació lumbar una arteriopatia perifèrica, un còlic nefrític o un herpes zòster.",
+        "es": "Evita enviar a rehabilitación lumbar una arteriopatía periférica, un cólico nefrítico o un herpes zóster."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Descart extraraquidi: polsos pedis/tibials, PPR renal i erupció d'herpes zòster",
+          "es": "Descarte extrarraquídeo: pulsos pedios/tibiales, PPR renal y erupción de herpes zóster"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Descart Vascular i Visceral\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Descart Vascular &amp; Visceral Extraraquidi</text>\n      <g font-size=\"9.5\" font-weight=\"700\">\n        <rect x=\"16\" y=\"38\" width=\"104\" height=\"132\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n        <circle cx=\"68\" cy=\"70\" r=\"16\" fill=\"#EF4444\" class=\"anim-pulse-glow\"/>\n        <text x=\"68\" y=\"74\" text-anchor=\"middle\" fill=\"#FFF\" font-size=\"11\">♥</text>\n        <text x=\"68\" y=\"106\" text-anchor=\"middle\" fill=\"#991B1B\">Polsos distals</text>\n        <text x=\"68\" y=\"122\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#7F1D1D\">Claudicació vascular</text>\n        <text x=\"68\" y=\"136\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#7F1D1D\">→ Cir. Vascular</text>\n\n        <rect x=\"128\" y=\"38\" width=\"104\" height=\"132\" rx=\"8\" fill=\"#FFFBEB\" stroke=\"#FDE68A\"/>\n        <circle cx=\"180\" cy=\"70\" r=\"16\" fill=\"#F59E0B\" class=\"anim-pulse-glow\"/>\n        <text x=\"180\" y=\"74\" text-anchor=\"middle\" fill=\"#FFF\" font-size=\"10\">PPR</text>\n        <text x=\"180\" y=\"106\" text-anchor=\"middle\" fill=\"#92400E\">Punyopercussió</text>\n        <text x=\"180\" y=\"122\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#78350F\">Còlic nefrític /</text>\n        <text x=\"180\" y=\"136\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#78350F\">pielonefritis</text>\n\n        <rect x=\"240\" y=\"38\" width=\"104\" height=\"132\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n        <circle cx=\"292\" cy=\"70\" r=\"16\" fill=\"#2563EB\" class=\"anim-pulse-glow\"/>\n        <text x=\"292\" y=\"74\" text-anchor=\"middle\" fill=\"#FFF\" font-size=\"10\">HZ</text>\n        <text x=\"292\" y=\"106\" text-anchor=\"middle\" fill=\"#1D4ED8\">Pell / Zòster</text>\n        <text x=\"292\" y=\"122\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#1E3A8A\">Vesícules en banda</text>\n        <text x=\"292\" y=\"136\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#1E3A8A\">dermatomal</text>\n      </g>\n    </svg>"
+      }
+    },
+    {
+      "id": "bacpap",
+      "title": {
+        "ca": "Fenotip Dominant del Dolor (Consens BACPAP 2024)",
+        "es": "Fenotipo Dominante del Dolor (Consenso BACPAP 2024)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Razonament Clínic",
+        "es": "Nivel 2 · Razonamiento Clínico"
+      },
+      "howTo": {
+        "ca": "Classificar el mecanisme predominant: (1) Nociceptiu somàtic (mecànic previsible, proporcional a càrregues), (2) Neuropàtic perifèric (dermatomal, Smart 3/3, dèficit o neurodinàmia+), (3) Nociplàstic (sensibilització central, difús, al·lodínia, fatiga/son/estrès elevats), (4) Mixt.",
+        "es": "Clasificar el mecanismo predominante: (1) Nociceptivo somático (mecánico previsible, proporcional a cargas), (2) Neuropático periférico (dermatomal, Smart 3/3, déficit o neurodinamia+), (3) Nociplástico (sensibilización central, difuso, alodinia, fatiga/sueño/estrés elevados), (4) Mixto."
+      },
+      "positiveVsFalse": {
+        "ca": "El fenotip no exclou els altres, defineix la proporció dominant per ajustar la càrrega d'exercici.",
+        "es": "El fenotipo no excluye los otros, define la proporción dominante para ajustar la carga de ejercicio."
+      },
+      "cutoffs": {
+        "ca": "Guia directament l'algoritme de progressió d'exercicis: basat en rendiment (nociceptiu) vs contingent al temps (nociplàstic) vs sliders (neuropàtic).",
+        "es": "Guía directamente el algoritmo de progresión de ejercicios: basado en rendimiento (nociceptivo) vs contingente al tiempo (nociplástico) vs sliders (neuropático)."
+      },
+      "clinicalImpact": {
+        "ca": "Optimitza l'elecció del nivell i progressió Canal Salut i evita brots per sobredosificació en pacients sensibilitzats.",
+        "es": "Optimiza la elección del nivel y progresión Canal Salut y evita brotes por sobredosificación en pacientes sensibilizados."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Fenotip dominant del dolor (BACPAP 2024): nociceptiu, neuropàtic o nociplàstic",
+          "es": "Fenotipo dominante del dolor (BACPAP 2024): nociceptivo, neuropático o nociplástico"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Fenotip BACPAP 2024\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Fenotip Dominant del Dolor (BACPAP 2024)</text>\n      <rect x=\"18\" y=\"42\" width=\"102\" height=\"126\" rx=\"9\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"69\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#047857\">Nociceptiu</text>\n      <text x=\"69\" y=\"84\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#065F46\">Mecànic local</text>\n      <text x=\"69\" y=\"100\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#065F46\">Resposta a càrrega</text>\n      <text x=\"69\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#047857\">Exercici actiu</text>\n\n      <rect x=\"129\" y=\"42\" width=\"102\" height=\"126\" rx=\"9\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n      <text x=\"180\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1D4ED8\">Neuropàtic</text>\n      <text x=\"180\" y=\"84\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#1E3A8A\">Irradiat / elèctric</text>\n      <text x=\"180\" y=\"100\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#1E3A8A\">Smart ≥3/3</text>\n      <text x=\"180\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#1D4ED8\">Sliders / SR</text>\n\n      <rect x=\"240\" y=\"42\" width=\"102\" height=\"126\" rx=\"9\" fill=\"#FEF3C7\" stroke=\"#F59E0B\"/>\n      <text x=\"291\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#B45309\">Nociplàstic</text>\n      <text x=\"291\" y=\"84\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#78350F\">Difús / persistent</text>\n      <text x=\"291\" y=\"100\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#78350F\">Sensibilització</text>\n      <text x=\"291\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#B45309\">Biopsicosocial</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "start_back",
+      "title": {
+        "ca": "STarT Back Screening Tool (9 ítems)",
+        "es": "STarT Back Screening Tool (9 ítems)"
+      },
+      "category": {
+        "ca": "Nivell 3 · Estratificació Psicosocial",
+        "es": "Nivel 3 · Estratificación Psicosocial"
+      },
+      "howTo": {
+        "ca": "Es pot administrar directament amb el Mode Pacient (pantalla gran). Ítems 1–4 mesuren càrrega física; ítems 5–9 mesuren subescala psicosocial (por, preocupació, catastrofisme, anhedònia, molèstia global). A l'ítem 9, només 'Molt' o 'Moltíssim' sumen 1 punt.",
+        "es": "Se puede administrar directamente con el Modo Paciente (pantalla grande). Ítems 1–4 miden carga física; ítems 5–9 miden subescala psicosocial (miedo, preocupación, catastrofismo, anhedonia, molestia global). En el ítem 9, solo 'Mucho' o 'Muchísimo' suman 1 punto."
+      },
+      "positiveVsFalse": {
+        "ca": "Recordar que en fase hiperaguda (<2 setm) la subescala pot estar transitòriament elevada per la crisi inicial; interpretar juntament amb cronologia.",
+        "es": "Recordar que en fase hiperaguda (<2 sem) la subescala puede estar transitoriamente elevada por la crisis inicial; interpretar junto con cronología."
+      },
+      "cutoffs": {
+        "ca": "Risc Baix: Total ≤ 3 pts. Risc Mitjà: Total ≥ 4 i Psicosocial ≤ 3. Risc Alt: Psicosocial (ítems 5–9) ≥ 4 pts.",
+        "es": "Riesgo Bajo: Total ≤ 3 pts. Riesgo Medio: Total ≥ 4 y Psicosocial ≤ 3. Riesgo Alto: Psicosocial (ítems 5–9) ≥ 4 pts."
+      },
+      "clinicalImpact": {
+        "ca": "Risc Alt orienta a abordatge cognitiu-funcional / RBEC / multidisciplinar i activa el protocol d'exposició gradual contingent al temps.",
+        "es": "Riesgo Alto orienta a abordaje cognitivo-funcional / RBEC / multidisciplinar y activa el protocolo de exposición gradual contingente al tiempo."
+      },
+      "visual": {
+        "caption": {
+          "ca": "STarT Back (9 ítems): estratificació de risc baix, mitjà o alt (psicosocial)",
+          "es": "STarT Back (9 ítems): estratificación de riesgo bajo, medio o alto (psicosocial)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Estratificació STarT Back\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">STarT Back Screening Tool (9 ítems)</text>\n      <rect x=\"20\" y=\"44\" width=\"320\" height=\"36\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"32\" y=\"66\" font-size=\"10\" font-weight=\"800\" fill=\"#047857\">Risc BAIX (Total ≤3) → Educació + Autocura AP / APiC</text>\n      <rect x=\"20\" y=\"90\" width=\"320\" height=\"36\" rx=\"8\" fill=\"#FFFBEB\" stroke=\"#F59E0B\"/>\n      <text x=\"32\" y=\"112\" font-size=\"10\" font-weight=\"800\" fill=\"#B45309\">Risc MITJÀ (Total ≥4, Subescala ≤3) → FisioAPiC / SR</text>\n      <rect x=\"20\" y=\"136\" width=\"320\" height=\"36\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#DC2626\" class=\"anim-pulse-glow\"/>\n      <text x=\"32\" y=\"158\" font-size=\"10\" font-weight=\"800\" fill=\"#B91C1C\">Risc ALT (Subescala Q5–Q9 ≥4) → Abordatge Multidisciplinar</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "roland_morris",
+      "title": {
+        "ca": "Qüestionari de Discapacitat Roland-Morris (RMDQ 0–24)",
+        "es": "Cuestionario de Discapacidad Roland-Morris (RMDQ 0–24)"
+      },
+      "category": {
+        "ca": "Nivell 3 · PROMs CatSalut",
+        "es": "Nivel 3 · PROMs CatSalut"
+      },
+      "howTo": {
+        "ca": "El pacient marca només les frases que descriuen com es troba AVUI a causa de l'esquena (Mode Pacient recomanat). Cada ítem marcat suma 1 punt i vincula automàticament amb els codis CIF corresponents.",
+        "es": "El paciente marca únicamente las frases que describen cómo se encuentra HOY a causa de la espalda (Modo Paciente recomendado). Cada ítem marcado suma 1 punto y vincula automáticamente con los códigos CIF correspondientes."
+      },
+      "positiveVsFalse": {
+        "ca": "Si el pacient marca 0 ítems perquè es troba molt bé avui, prémer el botó 'Confirmar 0/24 explícitament' perquè consti com a administrat a l'auditoria eCAP.",
+        "es": "Si el paciente marca 0 ítems porque se encuentra muy bien hoy, pulsar el botón 'Confirmar 0/24 explícitamente' para que conste como administrado en la auditoría eCAP."
+      },
+      "cutoffs": {
+        "ca": "Tall obligatori CatSalut 2022 / Alt Empordà: ≤13/24 (Lleu 0–8 / Mod-Baix 9–13) = Baixa Complexitat (FisioAPiC). ≥14/24 (Mod-Alt 14–18 / Greu 19–24) = Trenca baixa complexitat → Servei de Rehabilitació (SR). MCID: canvi ≥ 4–5 punts.",
+        "es": "Corte obligatorio CatSalut 2022 / Alt Empordà: ≤13/24 (Leve 0–8 / Mod-Bajo 9–13) = Baja Complejidad (FisioAPiC). ≥14/24 (Mod-Alto 14–18 / Grave 19–24) = Rompe baja complejidad → Servei de Rehabilitació (SR). MCID: cambio ≥ 4–5 puntos."
+      },
+      "clinicalImpact": {
+        "ca": "Requisit obligatori per derivar a FisioAPiC i al volant de Servei de Rehabilitació.",
+        "es": "Requisito obligatorio para derivar a FisioAPiC y en el volante de Servei de Rehabilitació."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Roland-Morris (0–24): tall CatSalut ≤13 apte APiC vs ≥14 criteri SR",
+          "es": "Roland-Morris (0–24): corte CatSalut ≤13 apto APiC vs ≥14 criterio SR"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Llindar Roland-Morris 0 a 24\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Discapacitat Roland-Morris (RMDQ 0–24)</text>\n      <rect x=\"22\" y=\"64\" width=\"176\" height=\"30\" rx=\"8\" fill=\"#10B981\" opacity=\"0.85\"/>\n      <text x=\"110\" y=\"83\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#FFF\">0 – 13 · Baixa complexitat</text>\n      <rect x=\"204\" y=\"64\" width=\"134\" height=\"30\" rx=\"8\" fill=\"#DC2626\" opacity=\"0.88\" class=\"anim-pulse-glow\"/>\n      <text x=\"271\" y=\"83\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#FFF\">14 – 24 · Criteri SR</text>\n      <text x=\"22\" y=\"124\" font-size=\"9.5\" fill=\"#334155\">• Cada frase marcada suma 1 punt (AVD afectades avui).</text>\n      <text x=\"22\" y=\"142\" font-size=\"9.5\" fill=\"#334155\">• Canvi clínicament rellevant (MCID): millora ≥3–5 punts.</text>\n      <text x=\"22\" y=\"160\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0066A1\">• Es pot emplenar directament amb el Mode Pacient.</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "euroqol",
+      "title": {
+        "ca": "EuroQoL-5D-5L i Termòmetre EQ-VAS (0–100)",
+        "es": "EuroQoL-5D-5L y Termómetro EQ-VAS (0–100)"
+      },
+      "category": {
+        "ca": "Nivell 3 · Qualitat de Vida",
+        "es": "Nivel 3 · Calidad de Vida"
+      },
+      "howTo": {
+        "ca": "Valorar 5 dimensions (Mobilitat, Cura personal, Activitats quotidianes, Dolor/Malestar, Ansietat/Depressió) de l'1 (cap problema) al 5 (incapacitat/extrem), més el termòmetre global EQ-VAS de 0 (pitjor salut) a 100 (millor salut).",
+        "es": "Valorar 5 dimensiones (Movilidad, Cuidado personal, Actividades cotidianas, Dolor/Malestar, Ansiedad/Depresión) de 1 (ningún problema) a 5 (incapacidad/extremo), más el termómetro global EQ-VAS de 0 (peor salud) a 100 (mejor salud)."
+      },
+      "positiveVsFalse": {
+        "ca": "Avaluar si el nivell ≥3 prové d'una altra patologia crònica no lumbar; consignar-ho a la nota clínica.",
+        "es": "Evaluar si el nivel ≥3 proviene de otra patología crónica no lumbar; consignarlo en la nota clínica."
+      },
+      "cutoffs": {
+        "ca": "Tall CatSalut 2022 / Alt Empordà: Nivells 1–2 i EQ-VAS ≥ 60 = Baixa Complexitat (FisioAPiC). Qualsevol dimensió ≥ 3 o EQ-VAS < 60 = Mitjana-Alta Complexitat (SR).",
+        "es": "Corte CatSalut 2022 / Alt Empordà: Niveles 1–2 y EQ-VAS ≥ 60 = Baja Complejidad (FisioAPiC). Cualquier dimensión ≥ 3 o EQ-VAS < 60 = Media-Alta Complejidad (SR)."
+      },
+      "clinicalImpact": {
+        "ca": "Registre obligatori per eCAP FisioAPiC i volant SR.",
+        "es": "Registro obligatorio para eCAP FisioAPiC y volante SR."
+      },
+      "visual": {
+        "caption": {
+          "ca": "EuroQoL-5D-5L + Termòmetre EQ-VAS: nivells 1–2 i VAS ≥60 = apte APiC",
+          "es": "EuroQoL-5D-5L + Termómetro EQ-VAS: niveles 1–2 y VAS ≥60 = apto APiC"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"EuroQoL-5D i EQ-VAS\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">EuroQoL-5D-5L &amp; Termòmetre EQ-VAS</text>\n      <!-- Thermometer -->\n      <rect x=\"44\" y=\"42\" width=\"20\" height=\"122\" rx=\"10\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <rect x=\"46\" y=\"92\" width=\"16\" height=\"70\" rx=\"8\" fill=\"#10B981\" class=\"anim-pulse-glow\"/>\n      <line x1=\"36\" y1=\"92\" x2=\"72\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n      <text x=\"76\" y=\"96\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">Tall ≥ 60</text>\n      <text x=\"24\" y=\"50\" font-size=\"8.5\" fill=\"#475569\">100</text>\n      <text x=\"32\" y=\"166\" font-size=\"8.5\" fill=\"#475569\">0</text>\n\n      <rect x=\"142\" y=\"44\" width=\"202\" height=\"120\" rx=\"8\" fill=\"#FFF\" stroke=\"#CBDCEB\"/>\n      <text x=\"152\" y=\"64\" font-size=\"9.5\" font-weight=\"800\" fill=\"#003B5C\">5 Dimensions (Nivells 1 a 5):</text>\n      <text x=\"152\" y=\"82\" font-size=\"9\" fill=\"#334155\">Mobilitat · Autocura · AVD</text>\n      <text x=\"152\" y=\"98\" font-size=\"9\" fill=\"#334155\">Dolor/Malestar · Ansietat/Depressió</text>\n      <text x=\"152\" y=\"124\" font-size=\"9\" font-weight=\"800\" fill=\"#047857\">✓ Nivells 1–2 i VAS ≥60 → APiC</text>\n      <text x=\"152\" y=\"142\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">⚠ Nivells ≥3 o VAS &lt;60 → SR</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "psychosocial_flags",
+      "title": {
+        "ca": "Banderes Grogues, Taronges, Blaves/Negres i Signes de Waddell",
+        "es": "Banderas Amarillas, Naranjas, Azules/Negras y Signos de Waddell"
+      },
+      "category": {
+        "ca": "Nivell 1 i 3 · Biopsicosocial",
+        "es": "Nivel 1 y 3 · Biopsicosocial"
+      },
+      "howTo": {
+        "ca": "Grogues: kinesiofòbia (≥7/10), catastrofisme o Waddell ≥3/5 (sobre-reacció, dolor axial a càrrega cranial, simulació rotació en bloc, distracció en Lasègue assegut, dèficit no anatòmic). Taronges: depressió major, psicopatologia greu o MMSE <19. Blaves/Negres: percepció laboral adversa (≥7/10), litigi o conflicte actiu amb mútua.",
+        "es": "Amarillas: kinesiofobia (≥7/10), catastrofismo o Waddell ≥3/5 (sobrerreacción, dolor axial a carga craneal, simulación rotación en bloque, distracción en Lasègue sentado, déficit no anatómico). Naranjas: depresión mayor, psicopatología grave o MMSE <19. Azules/Negras: percepción laboral adversa (≥7/10), litigio o conflicto activo con mutua."
+      },
+      "positiveVsFalse": {
+        "ca": "Els signes de Waddell NO volen dir 'simulació', indiquen elevada distrés / càrrega psicosocial que requereix pausar enfocament purament biomecànic.",
+        "es": "Los signos de Waddell NO significan 'simulación', indican elevado distrés / carga psicosocial que requiere pausar enfoque puramente biomecánico."
+      },
+      "cutoffs": {
+        "ca": "MMSE <19, depressió major o Waddell ≥3/5 exclouen grup FisioAPiC i orienten a Circuit Multidisciplinar (RBEC / Salut Mental / Treball Social + SR).",
+        "es": "MMSE <19, depresión mayor o Waddell ≥3/5 excluyen grupo FisioAPiC y orientan a Circuito Multidisciplinar (RBEC / Salud Mental / Trabajo Social + SR)."
+      },
+      "clinicalImpact": {
+        "ca": "Evita cronificació iatraògena i deriva precoçment a suport psicosocial / laboral.",
+        "es": "Evita cronificación yatrógena y deriva precozmente a apoyo psicosocial / laboral."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Banderes Grogues, Taronges, Blaves/Negres i signes de Waddell (≥3/5)",
+          "es": "Banderas Amarillas, Naranjas, Azules/Negras y signos de Waddell (≥3/5)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Banderes Psicosocials i Waddell\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Sistema de Banderes Biopsicosocials</text>\n      <rect x=\"16\" y=\"38\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#FEF9C3\" stroke=\"#EAB308\"/>\n      <text x=\"24\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#854D0E\">🟨 Grogues (Creences)</text>\n      <text x=\"24\" y=\"72\" font-size=\"8.5\" fill=\"#713F12\">Kinesiofòbia ≥7, catastrofisme</text>\n      <text x=\"24\" y=\"86\" font-size=\"8.5\" fill=\"#713F12\">→ Educació + exposició gradual</text>\n\n      <rect x=\"184\" y=\"38\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#FFEDD5\" stroke=\"#F97316\"/>\n      <text x=\"192\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#9A3412\">🟧 Taronges (Salut Mental)</text>\n      <text x=\"192\" y=\"72\" font-size=\"8.5\" fill=\"#7C2D12\">Depressió / ansietat severa</text>\n      <text x=\"192\" y=\"86\" font-size=\"8.5\" fill=\"#7C2D12\">→ Suport CSMA / Psicologia</text>\n\n      <rect x=\"16\" y=\"108\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/>\n      <text x=\"24\" y=\"126\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1E40AF\">🟦 Blaves / Negres (IT)</text>\n      <text x=\"24\" y=\"142\" font-size=\"8.5\" fill=\"#1E3A8A\">Conflicte laboral, litigi, IT</text>\n      <text x=\"24\" y=\"156\" font-size=\"8.5\" fill=\"#1E3A8A\">→ ICAM / Pla retorn laboral</text>\n\n      <rect x=\"184\" y=\"108\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#F3E8FF\" stroke=\"#9333EA\"/>\n      <text x=\"192\" y=\"126\" font-size=\"9.5\" font-weight=\"800\" fill=\"#6B21A8\">🟣 Waddell (≥3/5)</text>\n      <text x=\"192\" y=\"142\" font-size=\"8.5\" fill=\"#581C87\">Distracció, sobrereacció</text>\n      <text x=\"192\" y=\"156\" font-size=\"8.5\" fill=\"#581C87\">→ Abordatge multidisciplinar</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "cif_coding",
+      "title": {
+        "ca": "Matriu Funcional CIF (Qualificadors b, s, d, e)",
+        "es": "Matriz Funcional CIF (Calificadores b, s, d, e)"
+      },
+      "category": {
+        "ca": "Nivell 3 · Codificació Funcional",
+        "es": "Nivel 3 · Codificación Funcional"
+      },
+      "howTo": {
+        "ca": "En dominis b (Funcions), s (Estructures) i d (Activitats): .0 sense problema (0–4%), .1 lleuger (5–24%), .2 moderat (25–49%), .3 greu (50–95%), .4 complet (96–100%). En e (Entorn): negatiu = barrera (-1 a -4), positiu = facilitador (+1 a +4). Prémer 'Auto-omplir CIF' per calcular-ho des de RMDQ/EVA/Exploració.",
+        "es": "En dominios b (Funciones), s (Estructuras) y d (Actividades): .0 sin problema (0–4%), .1 ligero (5–24%), .2 moderado (25–49%), .3 grave (50–95%), .4 completo (96–100%). En e (Entorno): negativo = barrera (-1 a -4), positivo = facilitador (+1 a +4). Pulsar 'Auto-rellenar CIF' para calcularlo desde RMDQ/EVA/Exploración."
+      },
+      "positiveVsFalse": {
+        "ca": "Només cal ajustar manualment els codis rellevants; el botó automàtic ja tradueix els ítems de Roland-Morris en qualificadors CIF.",
+        "es": "Solo es necesario ajustar manualmente los códigos relevantes; el botón automático traduce los ítems de Roland-Morris en calificadores CIF proporcionales."
+      },
+      "cutoffs": {
+        "ca": "Qualsevol activitat d .3 (greu) o .4 (complet) trenca baixa complexitat → Servei de Rehabilitació. ≥2 barreres ambientals greus (-3/-4) activen circuit multidisciplinar.",
+        "es": "Cualquier actividad d .3 (grave) o .4 (completo) rompe baja complejidad → Servei de Rehabilitació (b134 sueño o b152 emociones NO derivan a SR por sí solos). ≥2 barreras ambientales graves (-3/-4) activan circuito multidisciplinar."
+      },
+      "clinicalImpact": {
+        "ca": "Compleix l'estàndard del volant de Servei de Rehabilitació (desglossament CIF obligatori).",
+        "es": "Cumple el estándar del volante de Servei de Rehabilitació (desglose CIF obligatorio)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Matriu Funcional CIF (b, s, d, e): qualificador d ≥3 trenca baixa complexitat",
+          "es": "Matriz Funcional CIF (b, s, d, e): calificador d ≥3 rompe baja complejidad"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Codificació CIF b s d e\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Matriu Funcional CIF (OMS / CatSalut)</text>\n      <g font-size=\"9.5\" font-weight=\"700\">\n        <rect x=\"18\" y=\"38\" width=\"76\" height=\"128\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n        <text x=\"56\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" fill=\"#1D4ED8\">b</text>\n        <text x=\"56\" y=\"88\" text-anchor=\"middle\" fill=\"#1E3A8A\">Funcions</text>\n        <text x=\"56\" y=\"106\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#475569\">Dolor, força</text>\n        <text x=\"56\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#1D4ED8\">0 a 4</text>\n\n        <rect x=\"101\" y=\"38\" width=\"76\" height=\"128\" rx=\"8\" fill=\"#F0FDF4\" stroke=\"#10B981\"/>\n        <text x=\"139\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" fill=\"#047857\">s</text>\n        <text x=\"139\" y=\"88\" text-anchor=\"middle\" fill=\"#065F46\">Estructures</text>\n        <text x=\"139\" y=\"106\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#475569\">Disc, arrel</text>\n        <text x=\"139\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#047857\">0 a 4</text>\n\n        <rect x=\"184\" y=\"38\" width=\"76\" height=\"128\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#DC2626\" class=\"anim-pulse-glow\"/>\n        <text x=\"222\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" fill=\"#B91C1C\">d</text>\n        <text x=\"222\" y=\"88\" text-anchor=\"middle\" fill=\"#991B1B\">Activitats</text>\n        <text x=\"222\" y=\"106\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#7F1D1D\">Marxa, AVD</text>\n        <text x=\"222\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#B91C1C\">≥3 → SR</text>\n\n        <rect x=\"267\" y=\"38\" width=\"76\" height=\"128\" rx=\"8\" fill=\"#FFFBEB\" stroke=\"#F59E0B\"/>\n        <text x=\"305\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" fill=\"#B45309\">e</text>\n        <text x=\"305\" y=\"88\" text-anchor=\"middle\" fill=\"#92400E\">Entorn</text>\n        <text x=\"305\" y=\"106\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#78350F\">Barrera/Ajut</text>\n        <text x=\"305\" y=\"148\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#B45309\">-4 a +4</text>\n      </g>\n    </svg>"
+      }
+    },
+    {
+      "id": "alicia_24h",
+      "title": {
+        "ca": "Guia de Comportament 24h (Agravants / Aliviants)",
+        "es": "Guía de Comportamiento 24h (Agravantes / Aliviantes)"
+      },
+      "category": {
+        "ca": "Nivell 2 · Patrons Clínics",
+        "es": "Nivel 2 · Patrones Clínicos"
+      },
+      "howTo": {
+        "ca": "Interpretar la 'A' d'ALÍCIA: (1) Pitjor assegut/matins + millora caminant suau → patró discogènic / HIZ; (2) Dolor sord profund molt irritable al girar-se al llit → Modic 1 local; (3) Pitjor en extensió/baixant pendents + millora assegut → facetari; (4) Càrregues asimètriques/escales/cotxe → sacroilíaca; (5) Claudicació caminant + signe del carret → estenosi; (6) Repòs/2a meitat nit + rigidesa >45 min → inflamatori sistèmic ASAS.",
+        "es": "Interpretar la 'A' de ALÍCIA: (1) Peor sentado/mañanas + mejora caminando suave → patrón discogénico / HIZ; (2) Dolor sordo profundo muy irritable al girarse en cama → Modic 1 local; (3) Peor en extensión/bajando pendientes + mejora sentado → facetario; (4) Cargas asimétricas/escaleras/coche → sacroilíaca; (5) Claudicación caminando + signo del carrito → estenosis; (6) Reposo/2ª mitad noche + rigidez >45 min → inflamatorio sistémico ASAS."
+      },
+      "positiveVsFalse": {
+        "ca": "HIZ i Modic 1 són inflamació bioquímica local, NO malalties reumàtiques sistèmiques (no demanar HLA-B27 ni derivar a Reumatologia per Modic 1).",
+        "es": "HIZ y Modic 1 son inflamación bioquímica local, NO enfermedades reumáticas sistémicas (no pedir HLA-B27 ni derivar a Reumatología por Modic 1)."
+      },
+      "cutoffs": {
+        "ca": "Orienta directament quines proves obrir al Nivell 2 i ajusta el ritme de càrrega a la prescripció d'exercicis.",
+        "es": "Orienta directamente qué pruebas abrir en el Nivel 2 y ajusta el ritmo de carga en la prescripción de ejercicios."
+      },
+      "clinicalImpact": {
+        "ca": "Evita proves innecessàries i orienta amb precisió l'exploració dirigida.",
+        "es": "Evita pruebas innecesarias y orienta con precisión la exploración dirigida."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Comportament 24h: patró mecànic (pitjor tarda) vs inflamatori (pitjor matí)",
+          "es": "Comportamiento 24h: patrón mecánico (peor tarde) vs inflamatorio (peor mañana)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Comportament 24 hores\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"22\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Corba de Comportament del Dolor 24h</text>\n      <rect x=\"20\" y=\"36\" width=\"320\" height=\"114\" rx=\"8\" fill=\"#FFF\" stroke=\"#CBDCEB\"/>\n      <line x1=\"36\" y1=\"130\" x2=\"324\" y2=\"130\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n      <!-- Mechanical curve (rises with load) -->\n      <path d=\"M 40 116 Q 140 110 240 68 T 320 96\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"3\" stroke-dasharray=\"6 3\" class=\"anim-nerve-flow\"/>\n      <!-- Inflammatory curve (high morning) -->\n      <path d=\"M 40 54 Q 120 64 190 112 T 320 118\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"2.5\"/>\n      <text x=\"40\" y=\"144\" font-size=\"8.5\" fill=\"#475569\">08:00 Matí</text>\n      <text x=\"155\" y=\"144\" font-size=\"8.5\" fill=\"#475569\">15:00 Tarda</text>\n      <text x=\"275\" y=\"144\" font-size=\"8.5\" fill=\"#475569\">23:00 Nit</text>\n      <text x=\"22\" y=\"172\" font-size=\"9\" font-weight=\"800\" fill=\"#0066A1\">━━ Mecànic (càrrega / tarda)</text>\n      <text x=\"194\" y=\"172\" font-size=\"9\" font-weight=\"800\" fill=\"#DC2626\">━━ Inflamatori (matí &gt;45m)</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "irradiation_types",
+      "title": {
+        "ca": "Tipus d'Irradiació del Dolor (Axial, Somàtic, Radicular i Bilateral)",
+        "es": "Tipos de Irradiación del Dolor (Axial, Somático, Radicular y Bilateral)"
+      },
+      "category": {
+        "ca": "Nivell 1 · Anamnesi i Triatge",
+        "es": "Nivel 1 · Anamnesis y Triaje"
+      },
+      "howTo": {
+        "ca": "Pregunta al pacient fins on baixa exactament el dolor: només esquena (axial), natja/cuixa sense passar del genoll (referit somàtic), per sota del genoll fins al peu en una cama (radicular unilateral) o a totes dues cames (bilateral).",
+        "es": "Pregunta al paciente hasta dónde baja exactamente el dolor: solo espalda (axial), nalga/muslo sin pasar de la rodilla (referido somático), por debajo de la rodilla hasta el pie en una pierna (radicular unilateral) o en ambas piernas (bilateral)."
+      },
+      "positiveVsFalse": {
+        "ca": "El dolor referit somàtic (facetes, disc, sacroilíaca) és profund, difús i NO baixa del genoll; el dolor radicular veritable segueix un trajecte estret, elèctric/urent per sota del genoll i sol acompanyar-se de formigueig o dèficit neurològic.",
+        "es": "El dolor referido somático (facetas, disco, sacroilíaca) es profundo, difuso y NO baja de la rodilla; el dolor radicular verdadero sigue un trayecto estrecho, eléctrico/urente por debajo de la rodilla y suele acompañarse de hormigueo o déficit neurológico."
+      },
+      "cutoffs": {
+        "ca": "Axial o somàtic sense banderes roges = compatible amb baixa complexitat (AP / FisioAPiC). Radicular unilateral >6 setm = valorar Servei de Rehabilitació (OC AD00001). Bilateral = descartar estenosi de canal (Cook) o Cauda Equina.",
+        "es": "Axial o somático sin banderas rojas = compatible con baja complejidad (AP / FisioAPiC). Radicular unilateral >6 sem = valorar Servei de Rehabilitació (OC AD00001). Bilateral = descartar estenosis de canal (Cook) o Cauda Equina."
+      },
+      "clinicalImpact": {
+        "ca": "Defineix si cal aprofundir en neurologia (Lasègue, L2–S1, Hancock, Smart) i ajuda a diferenciar lumbàlgia mecànica (M54.5) de ciàtica/radiculopatia (M54.4 / M51.16) o estenosi (M48.06).",
+        "es": "Define si hace falta profundizar en neurología (Lasègue, L2–S1, Hancock, Smart) y ayuda a diferenciar lumbalgia mecánica (M54.5) de ciática/radiculopatía (M54.4 / M51.16) o estenosis (M48.06)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Comparativa animada dels 4 patrons d'irradiació: axial, somàtic, radicular i bilateral",
+          "es": "Comparativa animada de los 4 patrones de irradiación: axial, somático, radicular y bilateral"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Animació dels 4 tipus d'irradiació del dolor lumbar\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">4 Patrons d'Irradiació del Dolor Lumbar</text>\n\n      <!-- 1. Axial pur -->\n      <g transform=\"translate(12,30)\">\n        <rect x=\"0\" y=\"0\" width=\"80\" height=\"148\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#A7F3D0\"/>\n        <path d=\"M 26 24 L 54 24 L 58 64 L 52 118 L 43 118 L 40 72 L 37 118 L 28 118 L 22 64 Z\" fill=\"#FFF\" stroke=\"#003B5C\" stroke-width=\"1.6\"/>\n        <rect x=\"26\" y=\"42\" width=\"28\" height=\"14\" rx=\"6\" fill=\"#10B981\" class=\"anim-pulse-glow\"/>\n        <text x=\"40\" y=\"133\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#047857\">Axial pur</text>\n        <text x=\"40\" y=\"143\" text-anchor=\"middle\" font-size=\"7.2\" fill=\"#065F46\">Només lumbar</text>\n      </g>\n\n      <!-- 2. Referit somàtic -->\n      <g transform=\"translate(97,30)\">\n        <rect x=\"0\" y=\"0\" width=\"80\" height=\"148\" rx=\"8\" fill=\"#FFFBEB\" stroke=\"#FDE68A\"/>\n        <path d=\"M 26 24 L 54 24 L 58 64 L 52 118 L 43 118 L 40 72 L 37 118 L 28 118 L 22 64 Z\" fill=\"#FFF\" stroke=\"#003B5C\" stroke-width=\"1.6\"/>\n        <ellipse cx=\"47\" cy=\"68\" rx=\"10\" ry=\"18\" fill=\"#F59E0B\" opacity=\"0.7\" class=\"anim-pulse-glow\"/>\n        <line x1=\"20\" y1=\"88\" x2=\"60\" y2=\"88\" stroke=\"#B45309\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n        <text x=\"40\" y=\"133\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#B45309\">Somàtic</text>\n        <text x=\"40\" y=\"143\" text-anchor=\"middle\" font-size=\"7.2\" fill=\"#78350F\">No passa genoll</text>\n      </g>\n\n      <!-- 3. Radicular unilateral -->\n      <g transform=\"translate(182,30)\">\n        <rect x=\"0\" y=\"0\" width=\"80\" height=\"148\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FECACA\"/>\n        <path d=\"M 26 24 L 54 24 L 58 64 L 52 118 L 43 118 L 40 72 L 37 118 L 28 118 L 22 64 Z\" fill=\"#FFF\" stroke=\"#003B5C\" stroke-width=\"1.6\"/>\n        <path d=\"M 42 46 Q 52 68 48 117\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\" class=\"anim-nerve-flow\"/>\n        <circle cx=\"48\" cy=\"117\" r=\"4\" fill=\"#DC2626\" class=\"anim-pulse-glow\"/>\n        <text x=\"40\" y=\"133\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#B91C1C\">Radicular</text>\n        <text x=\"40\" y=\"143\" text-anchor=\"middle\" font-size=\"7.2\" fill=\"#991B1B\">Sota genoll/peu</text>\n      </g>\n\n      <!-- 4. Bilateral -->\n      <g transform=\"translate(267,30)\">\n        <rect x=\"0\" y=\"0\" width=\"80\" height=\"148\" rx=\"8\" fill=\"#F5F3FF\" stroke=\"#DDD6FE\"/>\n        <path d=\"M 26 24 L 54 24 L 58 64 L 52 118 L 43 118 L 40 72 L 37 118 L 28 118 L 22 64 Z\" fill=\"#FFF\" stroke=\"#003B5C\" stroke-width=\"1.6\"/>\n        <path d=\"M 38 46 Q 28 68 32 117\" fill=\"none\" stroke=\"#7C3AED\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\" class=\"anim-nerve-flow\"/>\n        <path d=\"M 42 46 Q 52 68 48 117\" fill=\"none\" stroke=\"#7C3AED\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\" class=\"anim-nerve-flow\"/>\n        <text x=\"40\" y=\"133\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"800\" fill=\"#6D28D9\">Bilateral</text>\n        <text x=\"40\" y=\"143\" text-anchor=\"middle\" font-size=\"7.2\" fill=\"#5B21B6\">Estenosi / Cauda</text>\n      </g>\n    </svg>"
+      }
+    },
+    {
+      "id": "root_l2",
+      "title": {
+        "ca": "Arrel L2 — Miotom (Psoes) i Dermatom (Cuixa anterior proximal)",
+        "es": "Raíz L2 — Miotoma (Psoas) y Dermatoma (Muslo anterior proximal)"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia L2–S1",
+        "es": "Nivel 1 y 2 · Neurología L2–S1"
+      },
+      "howTo": {
+        "ca": "Pacient en sedestació a la vora de la llitera. Miotom: demana que elevi el genoll cap amunt contra resistència (flexió de maluc / psoes). Dermatom: compara tacte suau a la cara anterior proximal de la cuixa. ROT: no aplica.",
+        "es": "Paciente en sedestación al borde de la camilla. Miotoma: pide que eleve la rodilla hacia arriba contra resistencia (flexión de cadera / psoas). Dermatoma: compara tacto suave en la cara anterior proximal del muslo. ROT: no aplica."
+      },
+      "positiveVsFalse": {
+        "ca": "Debilitat veritable (asimetria clara en flexió de maluc) vs limitació per dolor articular de maluc (descartar coxàlgia amb Log Roll / FABER).",
+        "es": "Debilidad verdadera (asimetría clara en flexión de cadera) vs limitación por dolor articular de cadera (descartar coxalgia con Log Roll / FABER)."
+      },
+      "cutoffs": {
+        "ca": "MRC 4/5 = dèficit lleu (>6s valorar SR). MRC ≤3/5 (no venç gravetat) = derivació hospitalària urgent (<24–72h).",
+        "es": "MRC 4/5 = déficit leve (>6s valorar SR). MRC ≤3/5 (no vence gravedad) = derivación hospitalaria urgente (<24–72h)."
+      },
+      "clinicalImpact": {
+        "ca": "Orienta radiculopatia lumbar alta (L2) i obliga a complementar amb test femoral (FNST en pron).",
+        "es": "Orienta radiculopatía lumbar alta (L2) y obliga a complementar con test femoral (FNST en prono)."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Posició recomanada: Sedestació · Elevació de genoll contra resistència (Psoes L2)",
+          "es": "Posición recomendada: Sedestación · Elevación de rodilla contra resistencia (Psoas L2)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Exploració arrel L2 en sedestació\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Arrel L2 · Sedestació (Flexió maluc / Psoes)</text>\n      <rect x=\"36\" y=\"122\" width=\"90\" height=\"10\" rx=\"3\" fill=\"#CBDCEB\"/>\n      <circle cx=\"72\" cy=\"52\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"72\" y1=\"63\" x2=\"72\" y2=\"118\" stroke=\"#003B5C\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <g class=\"anim-faber-knee\" style=\"transform-origin:72px 118px;\">\n        <line x1=\"72\" y1=\"118\" x2=\"128\" y2=\"112\" stroke=\"#0066A1\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n        <line x1=\"128\" y1=\"112\" x2=\"128\" y2=\"162\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n        <circle cx=\"116\" cy=\"96\" r=\"6\" fill=\"#0F766E\"/>\n      </g>\n      <rect x=\"176\" y=\"42\" width=\"168\" height=\"122\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n      <text x=\"184\" y=\"62\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1D4ED8\">Posició: Sedestació</text>\n      <text x=\"184\" y=\"82\" font-size=\"9\" fill=\"#1E293B\">• Miotom: Psoes (pujar genoll)</text>\n      <text x=\"184\" y=\"100\" font-size=\"9\" fill=\"#1E293B\">• Dermatom: Cuixa ant. alta</text>\n      <text x=\"184\" y=\"118\" font-size=\"9\" fill=\"#475569\">• ROT: No aplica</text>\n      <text x=\"184\" y=\"144\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">MRC ≤3/5 → Urgent</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "root_l3",
+      "title": {
+        "ca": "Arrel L3 — Miotom (Quàdriceps), Dermatom (Genoll medial) i ROT Rotulià",
+        "es": "Raíz L3 — Miotoma (Cuádriceps), Dermatoma (Rodilla medial) y ROT Rotuliano"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia L2–S1",
+        "es": "Nivel 1 y 2 · Neurología L2–S1"
+      },
+      "howTo": {
+        "ca": "Pacient en sedestació amb cames penjant. Miotom: demana estendre el genoll contra resistència (quàdriceps). Dermatom: cara anterior-medial de cuixa i genoll. ROT: percussió del tendó rotulià comparant amb el costat sa.",
+        "es": "Paciente en sedestación con piernas colgando. Miotoma: pide extender la rodilla contra resistencia (cuádriceps). Dermatoma: cara anterior-medial de muslo y rodilla. ROT: percusión del tendón rotuliano comparando con el lado sano."
+      },
+      "positiveVsFalse": {
+        "ca": "Comparar sempre bilateralment; un ROT lleument hiporeactiu simètric pot ser normal, però una abolició unilateral amb debilitat de quàdriceps és significativa.",
+        "es": "Comparar siempre bilateralmente; un ROT levemente hiporreactivo simétrico puede ser normal, pero una abolición unilateral con debilidad de cuádriceps es significativa."
+      },
+      "cutoffs": {
+        "ca": "MRC 4/5 = dèficit lleu. MRC ≤3/5 = derivació urgent (<24–72h).",
+        "es": "MRC 4/5 = déficit leve. MRC ≤3/5 = derivación urgente (<24–72h)."
+      },
+      "clinicalImpact": {
+        "ca": "Clau per detectar radiculopatia L3 (hèrnia foraminal alta) i diferenciar-la de gonalgia.",
+        "es": "Clave para detectar radiculopatía L3 (hernia foraminal alta) y diferenciarla de gonalgia."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Posició recomanada: Sedestació · Extensió de genoll (Quàdriceps L3) + ROT rotulià",
+          "es": "Posición recomendada: Sedestación · Extensión de rodilla (Cuádriceps L3) + ROT rotuliano"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Exploració arrel L3 en sedestació\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Arrel L3 · Sedestació (Quàdriceps &amp; ROT Rotulià)</text>\n      <rect x=\"36\" y=\"122\" width=\"90\" height=\"10\" rx=\"3\" fill=\"#CBDCEB\"/>\n      <circle cx=\"72\" cy=\"52\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"72\" y1=\"63\" x2=\"72\" y2=\"118\" stroke=\"#003B5C\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <line x1=\"72\" y1=\"118\" x2=\"124\" y2=\"118\" stroke=\"#0066A1\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <g class=\"anim-slump-knee\" style=\"transform-origin:124px 118px;\">\n        <line x1=\"124\" y1=\"118\" x2=\"124\" y2=\"166\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      </g>\n      <circle cx=\"128\" cy=\"122\" r=\"5\" fill=\"#F59E0B\" class=\"anim-pulse-glow\"/>\n      <rect x=\"176\" y=\"42\" width=\"168\" height=\"122\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#BFDBFE\"/>\n      <text x=\"184\" y=\"62\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1D4ED8\">Posició: Sedestació</text>\n      <text x=\"184\" y=\"82\" font-size=\"9\" fill=\"#1E293B\">• Miotom: Extensió genoll</text>\n      <text x=\"184\" y=\"100\" font-size=\"9\" fill=\"#1E293B\">• Dermatom: Genoll medial</text>\n      <text x=\"184\" y=\"118\" font-size=\"9\" fill=\"#1E293B\">• ROT: Tendó rotulià</text>\n      <text x=\"184\" y=\"144\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">MRC ≤3/5 → Urgent</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "root_l4",
+      "title": {
+        "ca": "Arrel L4 — Miotom (Talons / Tibial ant.), Dermatom (Cama medial) i ROT Rotulià",
+        "es": "Raíz L4 — Miotoma (Talones / Tibial ant.), Dermatoma (Pierna medial) y ROT Rotuliano"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia L2–S1",
+        "es": "Nivel 1 y 2 · Neurología L2–S1"
+      },
+      "howTo": {
+        "ca": "En bipedestació: demana caminar sobre els talons 4–5 passes (tibial anterior). En sedestació: dorsiflexió de turmell contra resistència, sensibilitat a cara medial de cama/mal·lèol intern i ROT rotulià.",
+        "es": "En bipedestación: pide caminar sobre los talones 4–5 pasos (tibial anterior). En sedestación: dorsiflexión de tobillo contra resistencia, sensibilidad en cara medial de pierna/maléolo interno y ROT rotuliano."
+      },
+      "positiveVsFalse": {
+        "ca": "Incapacitat per sostenir la punta del peu enlairada en caminar de talons indica debilitat real de L4 (no confondre amb inestabilitat d'equilibri).",
+        "es": "Incapacidad para sostener la punta del pie elevada al caminar de talones indica debilidad real de L4 (no confundir con inestabilidad de equilibrio)."
+      },
+      "cutoffs": {
+        "ca": "MRC 4/5 (>6s) → SR. MRC ≤3/5 (peu caigut / no venç gravetat) → Urgències / COT (<24–72h).",
+        "es": "MRC 4/5 (>6s) → SR. MRC ≤3/5 (pie caído / no vence gravedad) → Urgencias / COT (<24–72h)."
+      },
+      "clinicalImpact": {
+        "ca": "Una de les arrels més freqüentment afectades juntament amb L5 i S1.",
+        "es": "Una de las raíces más frecuentemente afectadas junto con L5 y S1."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Posició recomanada: Bipedestació (marxa de talons) i Sedestació (ROT rotulià)",
+          "es": "Posición recomendada: Bipedestación (marcha de talones) y Sedestación (ROT rotuliano)"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Exploració arrel L4 en bipedestació talons\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Arrel L4 · Bipedestació (Marxa de Talons)</text>\n      <line x1=\"24\" y1=\"166\" x2=\"154\" y2=\"166\" stroke=\"#CBDCEB\" stroke-width=\"4\"/>\n      <circle cx=\"88\" cy=\"48\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"88\" y1=\"59\" x2=\"88\" y2=\"108\" stroke=\"#003B5C\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <line x1=\"88\" y1=\"108\" x2=\"76\" y2=\"162\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <line x1=\"88\" y1=\"108\" x2=\"104\" y2=\"162\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <!-- Raised forefoot on heels -->\n      <line x1=\"76\" y1=\"162\" x2=\"92\" y2=\"152\" stroke=\"#10B981\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"anim-pulse-glow\"/>\n      <line x1=\"104\" y1=\"162\" x2=\"122\" y2=\"152\" stroke=\"#10B981\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"anim-pulse-glow\"/>\n      <rect x=\"176\" y=\"42\" width=\"168\" height=\"122\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#A7F3D0\"/>\n      <text x=\"184\" y=\"62\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">Posició: Bipedestació</text>\n      <text x=\"184\" y=\"82\" font-size=\"9\" fill=\"#065F46\">• Miotom: Caminar de talons</text>\n      <text x=\"184\" y=\"100\" font-size=\"9\" fill=\"#065F46\">• Dermatom: Cama medial</text>\n      <text x=\"184\" y=\"118\" font-size=\"9\" fill=\"#065F46\">• ROT: Rotulià (sedestació)</text>\n      <text x=\"184\" y=\"144\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">Peu caigut ≤3/5 → Urgent</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "root_l5",
+      "title": {
+        "ca": "Arrel L5 — Miotom (Extensor dit gros / EHL) i Dermatom (Dors del peu)",
+        "es": "Raíz L5 — Miotoma (Extensor 1er dedo / EHL) y Dermatoma (Dorso del pie)"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia L2–S1",
+        "es": "Nivel 1 y 2 · Neurología L2–S1"
+      },
+      "howTo": {
+        "ca": "En bipedestació: prova de talons + marxa. En sedestació o supí: demana pujar el dit gros del peu cap amunt contra resistència (EHL). Dermatom: cara lateral de la cama i dors del peu fins al 1r dit. ROT: habitualment sense reflex específic.",
+        "es": "En bipedestación: prueba de talones + marcha. En sedestación o supino: pide subir el primer dedo del pie hacia arriba contra resistencia (EHL). Dermatoma: cara lateral de la pierna y dorso del pie hasta el 1er dedo. ROT: habitualmente sin reflejo específico."
+      },
+      "positiveVsFalse": {
+        "ca": "Assegura't de resistir només la falange distal del dit gros i comparar amb el costat contrari per detectar debilitats subtils (4/5).",
+        "es": "Asegúrate de resistir solo la falange distal del 1er dedo y comparar con el lado contrario para detectar debilidades sutiles (4/5)."
+      },
+      "cutoffs": {
+        "ca": "MRC ≤3/5 (peu caigut agut) = URGÈNCIA (<24–72h). MRC 4/5 o hipoestèsia persistent >6s = Servei de Rehabilitació / COT.",
+        "es": "MRC ≤3/5 (pie caído agudo) = URGENCIA (<24–72h). MRC 4/5 o hipoestesia persistente >6s = Servei de Rehabilitació / COT."
+      },
+      "clinicalImpact": {
+        "ca": "L5 és l'arrel més freqüent en hèrnia discal L4–L5; documentar MRC L5 és obligatori al volant.",
+        "es": "L5 es la raíz más frecuente en hernia discal L4–L5; documentar MRC L5 es obligatorio en el volante."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Posició recomanada: Sedestació / Supí (extensió dit gros EHL) + marxa de talons",
+          "es": "Posición recomendada: Sedestación / Supino (extensión 1er dedo EHL) + marcha de talones"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Exploració arrel L5 extensor dit gros\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Arrel L5 · Sedestació / Supí (Extensió Dit Gros)</text>\n      <!-- Foot profile -->\n      <path d=\"M 38 112 L 88 112 L 132 138 L 132 152 L 38 152 Z\" fill=\"#DBEAFE\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <g class=\"anim-faber-knee\" style=\"transform-origin:122px 140px;\">\n        <line x1=\"122\" y1=\"140\" x2=\"148\" y2=\"122\" stroke=\"#D97706\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      </g>\n      <circle cx=\"142\" cy=\"112\" r=\"6\" fill=\"#0F766E\"/>\n      <rect x=\"176\" y=\"42\" width=\"168\" height=\"122\" rx=\"8\" fill=\"#FFFBEB\" stroke=\"#FDE68A\"/>\n      <text x=\"184\" y=\"62\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B45309\">Posició: Sedestació / Supí</text>\n      <text x=\"184\" y=\"82\" font-size=\"9\" fill=\"#78350F\">• Miotom: Dit gros amunt (EHL)</text>\n      <text x=\"184\" y=\"100\" font-size=\"9\" fill=\"#78350F\">• Dermatom: Dors del peu</text>\n      <text x=\"184\" y=\"118\" font-size=\"9\" fill=\"#78350F\">• ROT: Sense reflex específic</text>\n      <text x=\"184\" y=\"144\" font-size=\"9\" font-weight=\"800\" fill=\"#B91C1C\">MRC ≤3/5 → Urgent / COT</text>\n    </svg>"
+      }
+    },
+    {
+      "id": "root_s1",
+      "title": {
+        "ca": "Arrel S1 — Miotom (Puntetes / Tríceps sural), Dermatom (Planta) i ROT Aquil·lià",
+        "es": "Raíz S1 — Miotoma (Puntillas / Tríceps sural), Dermatoma (Planta) y ROT Aquíleo"
+      },
+      "category": {
+        "ca": "Nivell 1 i 2 · Neurologia L2–S1",
+        "es": "Nivel 1 y 2 · Neurología L2–S1"
+      },
+      "howTo": {
+        "ca": "En bipedestació: demana caminar de puntetes o fer 5 elevacions de taló a una cama (gastrocnemi/soli). En sedestació/pron: sensibilitat a vora lateral i planta del peu, i ROT aquil·lià (percussió del tendó d'Aquil·les amb turmell a 90°).",
+        "es": "En bipedestación: pide caminar de puntillas o hacer 5 elevaciones de talón a una pierna (gastrocnemio/sóleo). En sedestación/prono: sensibilidad en borde lateral y planta del pie, y ROT aquíleo (percusión del tendón de Aquiles con tobillo a 90°)."
+      },
+      "positiveVsFalse": {
+        "ca": "En majors de 65 anys el ROT aquil·lià pot estar reduït simètricament; busca sempre asimetria unilateral.",
+        "es": "En mayores de 65 años el ROT aquíleo puede estar reducido simétricamente; busca siempre asimetría unilateral."
+      },
+      "cutoffs": {
+        "ca": "MRC ≤3/5 = URGÈNCIA (<24–72h). ROT abolit unilateral + Lasègue positiu = alta especificitat per a hèrnia L5–S1 (Hancock).",
+        "es": "MRC ≤3/5 = URGENCIA (<24–72h). ROT abolido unilateral + Lasègue positivo = alta especificidad para hernia L5–S1 (Hancock)."
+      },
+      "clinicalImpact": {
+        "ca": "Defineix radiculopatia S1 (L5–S1) i guia derivació a SR o COT segons dèficit i evolució.",
+        "es": "Define radiculopatía S1 (L5–S1) y guía derivación a SR o COT según déficit y evolución."
+      },
+      "visual": {
+        "caption": {
+          "ca": "Posició recomanada: Bipedestació (marxa de puntetes) + ROT aquil·lià",
+          "es": "Posición recomendada: Bipedestación (marcha de puntillas) + ROT aquíleo"
+        },
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Exploració arrel S1 en bipedestació puntetes\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Arrel S1 · Bipedestació (Puntetes &amp; ROT Aquil·lià)</text>\n      <line x1=\"24\" y1=\"166\" x2=\"154\" y2=\"166\" stroke=\"#CBDCEB\" stroke-width=\"4\"/>\n      <circle cx=\"88\" cy=\"42\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2\"/>\n      <line x1=\"88\" y1=\"53\" x2=\"88\" y2=\"102\" stroke=\"#003B5C\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n      <line x1=\"88\" y1=\"102\" x2=\"78\" y2=\"152\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <line x1=\"88\" y1=\"102\" x2=\"102\" y2=\"152\" stroke=\"#0066A1\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n      <!-- Raised heels on tiptoes -->\n      <line x1=\"78\" y1=\"152\" x2=\"88\" y2=\"164\" stroke=\"#EF4444\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"anim-pulse-glow\"/>\n      <line x1=\"102\" y1=\"152\" x2=\"112\" y2=\"164\" stroke=\"#EF4444\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"anim-pulse-glow\"/>\n      <rect x=\"176\" y=\"42\" width=\"168\" height=\"122\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FECACA\"/>\n      <text x=\"184\" y=\"62\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">Posició: Bipedestació</text>\n      <text x=\"184\" y=\"82\" font-size=\"9\" fill=\"#991B1B\">• Miotom: Caminar de puntetes</text>\n      <text x=\"184\" y=\"100\" font-size=\"9\" fill=\"#991B1B\">• Dermatom: Planta / lateral peu</text>\n      <text x=\"184\" y=\"118\" font-size=\"9\" fill=\"#991B1B\">• ROT: Aquil·lià (sed./pron)</text>\n      <text x=\"184\" y=\"144\" font-size=\"9\" font-weight=\"800\" fill=\"#991B1B\">MRC ≤3/5 → Urgent / COT</text>\n    </svg>"
+      }
+    }
+  ],
+  "alt_emporda_extra": {
+    "title": {
+      "ca": "Pla de Coordinació AP–AE Aparell Locomotor (Alt Empordà · RS Girona)",
+      "es": "Plan de Coordinación AP–AE Aparato Locomotor (Alt Empordà · RS Girona)"
+    },
+    "rules": {
+      "ca": [
+        "Inexistència de finestreta única: cada especialitat hospitalària (SR, COT, Reumatologia, Unitat del Dolor) rep, valida i gestiona les derivacions des de l'AP.",
+        "Derivació interna hospitalària vs retorn a AP: si un pacient ja visitat a AE necessita un altre servei hospitalari (p. ex. COT → SR o Reuma), es fa derivació interna directa sense retornar a l'AP per a nou volant.",
+        "Rebuig pre-visita: si un volant incompleix criteris o li falten proves, AE el retorna amb justificació escrita. Discrepàncies: Cap Clínic EAP → Referent Hospitalari.",
+        "PAOs: les sol·licituds de Prestacions d'Atenció Ortoprotètica que excedeixen la competència d'AP es deriven per a valoració pel Servei de Rehabilitació (SR).",
+        "Deslinde d'agendes: l'agenda individual de FisioAPiC (9C, màx. 2–3 visites) té finalitat exclusiva de valoració, autocura o triatge; mai substitueix tractament individualitzat de SR."
+      ],
+      "es": [
+        "Inexistencia de ventanilla única: cada especialidad hospitalaria (SR, COT, Reumatología, Unidad del Dolor) recibe, valida y gestiona las derivaciones desde AP.",
+        "Derivación interna hospitalaria vs retorno a AP: si un paciente ya visitado en AE necesita otro servicio hospitalario (p. ej. COT → SR o Reuma), se hace derivación interna directa sin retornar a AP por un nuevo volante.",
+        "Rechazo pre-visita: si un volante incumple criterios o le faltan pruebas, AE lo devuelve con justificación escrita. Discrepancias: Cap Clínic EAP → Referente Hospitalario.",
+        "PAOs: las solicitudes de Prestaciones de Atención Ortoprotésica que exceden la competencia de AP se derivan para valoración por Servei de Rehabilitació (SR).",
+        "Deslinde de agendas: la agenda individual de FisioAPiC (9C, máx. 2–3 visitas) tiene finalidad exclusiva de valoración, autocuidado o triaje; nunca sustituye tratamiento individualizado de SR."
+      ]
+    },
+    "ecapCodes": [
+      {
+        "dest": {
+          "ca": "FisioAPiC",
+          "es": "FisioAPiC"
+        },
+        "code": "9E · FISIO · FIS01",
+        "criteria": {
+          "ca": "Raquiàlgia mecànica M54/M54.5 >6 setm o ≥3 ep/any; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al sòl, Barthel ≥80, accepta grup.",
+          "es": "Raquialgia mecánica M54/M54.5 >6 sem o ≥3 ep/año; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al suelo, Barthel ≥80, acepta grupo."
+        }
+      },
+      {
+        "dest": {
+          "ca": "Servei de Rehabilitació (SR)",
+          "es": "Servei de Rehabilitació (SR)"
+        },
+        "code": "OC AD00001",
+        "criteria": {
+          "ca": "Trenca llindar verd APiC; fracàs a grup APiC; radiculàlgia >6 setm; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaç d'anar al sòl / Barthel <80; CIF .3 greu; PAOs fora AP.",
+          "es": "Rompe umbral verde APiC; fracaso en grupo APiC; radiculalgia >6 sem; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaz ir al suelo (<65a) / Barthel <80; CIF .3 grave; PAOs fuera AP."
+        }
+      },
+      {
+        "dest": {
+          "ca": "COT / Raquis",
+          "es": "COT / Raquis"
+        },
+        "code": "OC AD00001 / ICSP",
+        "criteria": {
+          "ca": "Preferent: fractures, tumors, ciàtica >6 setm refractària o dèficit motor amb RMN. Ordinària: raquis crònic >6 mesos post-SR + Unitat del Dolor si accepta cirurgia.",
+          "es": "Preferente: fracturas, tumores, ciática >6 sem refractaria o déficit motor con RMN. Ordinaria: raquis crónico >6 meses post-SR + Unidad del Dolor si acepta cirugía."
+        }
+      },
+      {
+        "dest": {
+          "ca": "Reumatologia / U. Dolor",
+          "es": "Reumatología / U. Dolor"
+        },
+        "code": "Interconsulta AE",
+        "criteria": {
+          "ca": "Reuma: ritme inflamatori (>45m rigidesa, ASAS ≥4/5, VSG/PCR+, HLA-B27+). U. Dolor: EVA >6/10 refractari >3–6m a pautes CatSalut i RHB.",
+          "es": "Reuma: ritmo inflamatorio (>45m rigidez, ASAS ≥4/5, VSG/PCR+, HLA-B27+). U. Dolor: EVA >6/10 refractario >3–6m a pautas CatSalut y RHB."
+        }
+      }
+    ],
+    "degenerativePathway": {
+      "ca": [
+        "El grau radiològic III–IV no determina per si sol el nivell assistencial:",
+        "• Dèficit motor MRC < 4/5 o signes d'alarma: derivació directa a COT / Urgències.",
+        "• Estable + Roland-Morris ≤ 13 (WOMAC ≤ 35): tractament conservador a EAP + FisioAPiC.",
+        "• Discapacitat moderada-greu (Roland-Morris ≥ 14 / WOMAC ≥ 36) o fracàs previ: derivació a Servei de Rehabilitació (SR).",
+        "• Post-SR sense millora + accepta cirurgia: en raquis degeneratiu crònic, pas obligat per Unitat del Dolor abans de Cirurgia de Raquis."
+      ],
+      "es": [
+        "El grado radiológico III–IV no determina por sí solo el nivel asistencial:",
+        "• Déficit motor MRC < 4/5 o signos de alarma: derivación directa a COT / Urgencias.",
+        "• Estable + Roland-Morris ≤ 13 (WOMAC ≤ 35): tratamiento conservador en EAP + FisioAPiC.",
+        "• Discapacidad moderada-grave (Roland-Morris ≥ 14 / WOMAC ≥ 36) o fracaso previo: derivación a Servei de Rehabilitació (SR).",
+        "• Post-SR sin mejoría + acepta cirugía: en raquis degenerativo crónico, paso obligado por Unidad del Dolor antes de Cirugía de Raquis."
+      ]
+    },
+    "volantSevenFields": {
+      "ca": [
+        "1) Edat i sexe",
+        "2) Ofici i situació d'Incapacitat Temporal (IT)",
+        "3) Antecedents rellevants",
+        "4) Codi CIM-10 i temps d'evolució",
+        "5) Clínica, exploració física/neurològica, PROMs/CIF i red flags (-)",
+        "6) Proves complementàries amb informe (si escauen)",
+        "7) Tractaments previs realitzats i resposta"
+      ],
+      "es": [
+        "1) Edad y sexo",
+        "2) Oficio y situación de Incapacidad Temporal (IT)",
+        "3) Antecedentes relevantes",
+        "4) Código CIM-10 y tiempo de evolución",
+        "5) Clínica, exploración física/neurológica, PROMs/CIF y red flags (-)",
+        "6) Pruebas complementarias con informe (si proceden)",
+        "7) Tratamientos previos realizados y respuesta"
+      ]
+    },
+    "ceroAltasMudas": {
+      "ca": "Tot alta o ICSP hospitalària ha de registrar obligatòriament: (1) Resposta al motiu i diagnòstic definitiu, (2) Tractaments realitzats i resposta, (3) Pla de seguiment a AP, (4) Indicació quirúrgica, (5) Recomanació sobre IT. Entrada a FisioAPiC post-alta: SÍ si quadre mecànic establert + autònom (va al sòl, Barthel ≥80) + accepta grup + ≥12 mesos sense fer el mateix grup.",
+      "es": "Toda alta o ICSP hospitalaria debe registrar obligatoriamente: (1) Respuesta al motivo y diagnóstico definitivo, (2) Tratamientos realizados y respuesta, (3) Plan de seguimiento en AP, (4) Indicación quirúrgica, (5) Recomendación sobre IT. Entrada en FisioAPiC post-alta: SÍ si cuadro mecánico establecido + autónomo (va al suelo, Barthel ≥80) + acepta grupo + ≥12 meses sin hacer el mismo grupo."
+    },
+    "cierreDeCirculo": {
+      "etapa1": {
+        "ca": "ETAPA 1: Comissió Multidisciplinar AP–AH (Tancament diagnòstic + STOP noves proves sense alertes).",
+        "es": "ETAPA 1: Comisión Multidisciplinar AP–AH (Cierre diagnóstico + STOP nuevas pruebas sin alertas)."
+      },
+      "vias": {
+        "ca": [
+          "VIA A: Intervenció específica a COT o Unitat del Dolor (només si indicació tècnica).",
+          "VIA B: Seguiment longitudinal a AP (MAP + Infermeria + FisioAPiC amb neurociència del dolor i grup de manteniment cada ≥12 mesos).",
+          "VIA C: Predomini psicosocial → RBEC / Psicologia AP + Treball Social + Ruta Fibromiàlgia + Prescripció Social i Actius Comunitaris."
+        ],
+        "es": [
+          "VÍA A: Intervención específica en COT o Unidad del Dolor (solo si indicación técnica).",
+          "VÍA B: Seguimiento longitudinal en AP (MAP + Enfermería + FisioAPiC con neurociencia del dolor y grupo de mantenimiento cada ≥12 meses).",
+          "VÍA C: Predominio psicosocial → RBEC / Psicología AP + Trabajo Social + Ruta Fibromialgia + Prescripción Social y Activos Comunitarios."
+        ]
+      }
+    },
+    "antiNoceboPairs": [
+      {
+        "avoid": {
+          "ca": "\"Té la columna destrossada / disc aixafat / desgast sever.\"",
+          "es": "\"Tiene la columna destrozada / disco aplastado / desgaste severo.\""
+        },
+        "use": {
+          "ca": "\"Són canvis habituals amb l'edat; la seva esquena és forta i adaptable.\"",
+          "es": "\"Son cambios habituales con la edad; su espalda es fuerte y adaptable.\""
+        }
+      },
+      {
+        "avoid": {
+          "ca": "\"Faci repòs absolut i no agafi pes o es trencarà.\"",
+          "es": "\"Haga reposo absoluto y no coja peso o se romperá.\""
+        },
+        "use": {
+          "ca": "\"El moviment progressiu i l'exercici són el tractament més eficaç per recuperar-se.\"",
+          "es": "\"El movimiento progresivo y el ejercicio son el tratamiento más eficaz para recuperarse.\""
+        }
+      },
+      {
+        "avoid": {
+          "ca": "Contradir pautes o criteris d'altres companys davant el pacient.",
+          "es": "Contradecir pautas o criterios de otros compañeros ante el paciente."
+        },
+        "use": {
+          "ca": "Lleialtat clínica: discrepàncies resoltes exclusivament per canal intern (ICSP AD00044 / 9E INTC).",
+          "es": "Lealtad clínica: discrepancias resueltas exclusivamente por canal interno (ICSP AD00044 / 9E INTC)."
+        }
+      }
+    ]
+  }
+}

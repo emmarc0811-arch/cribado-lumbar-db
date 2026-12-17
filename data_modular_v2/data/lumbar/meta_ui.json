@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "id": "CRIBADO_LUMBAR_APIC_CATSALUT_V9",
+    "title": {
+      "ca": "Full Clínic de Cribratge, Estratificació i Derivació en Dolor Lumbar (ICS · APiC / CatSalut)",
+      "es": "Hoja Clínica de Cribado, Estratificación y Derivación en Dolor Lumbar (ICS · APiC / CatSalut)"
+    },
+    "version": "9.2.0",
+    "last_updated": "2026-12-14",
+    "language": {
+      "ca": "ca-ES",
+      "es": "es-ES"
+    },
+    "single_source_of_truth": true,
+    "clinical_alignment": {
+      "ca": "Pla de Rehabilitació de Catalunya 2022 (CatSalut) + Algoritme APiC Alt Empordà + Protocol Grup Fragilitat FisioAPiC",
+      "es": "Institut Català de la Salut (ICS), Canal Salut (Exercicis FisioAPiC Columna Lumbar Sessions 2-7), Pla de Rehabilitació de Catalunya 2022 (escala 6-19 pts), Pla Funcional FisioAPiC, KNGF 2024, WFNS 2024, BACPAP 2024, OMS 2023, VA/DoD 2022, APTA 2021, NASS 2020, NICE NG59."
+    }
+  },
+  "print_header_spec": {
+    "ca": "Tots els fulls imprimibles (Informe eCAP/PDF, Mapa Corporal Body Chart i Full d'Exercicis per al Pacient) han de portar capçalera institucional en blau ICS (#0066A1) amb el logotip de l'ICS, títol del document i data.",
+    "es": "Todas las hojas imprimibles (Informe eCAP/PDF, Mapa Corporal Body Chart y Hoja de Ejercicios para el Paciente) deben llevar cabecera institucional en azul ICS (#0066A1) con el logotipo del ICS, título del documento y fecha."
+  },
+  "ui_layout_spec": {
+    "pattern": "TWO_VIEW_CLINICAL_WORKFLOW",
+    "view_1_clinical_sheet": {
+      "layout": "VERTICAL_DECISION_ACCORDIONS",
+      "description": {
+        "ca": "Full clínic vertical polit estil algorisme de decisió amb identitat visual corporativa blau ICS. Sense barra superior de pestanyes clíniques. Els 7 mòduls clínics apareixen apilats verticalment, TOTS TANCATS per defecte, connectats per una línia de flux numerada de l'1 al 7 en blau ICS. El professional obre únicament els apartats que decideixi explorar.",
+        "es": "Hoja clínica vertical pulida estilo algoritmo de decisión con identidad visual corporativa azul ICS. Sin barra superior de pestañas clínicas. Los 7 módulos clínicos aparecen apilados verticalmente, TODOS CERRADOS por defecto, conectados por una línea de flujo numerada del 1 al 7 en azul ICS. El médico abre únicamente los apartados que decida explorar."
+      },
+      "default_accordion_state": "ALL_COLLAPSED",
+      "header_utilities_only": [
+        {
+          "ca": "Educació i Metàfores (modal únic, sense duplicacions)",
+          "es": "Educación y Metáforas (modal único, sin duplicaciones)"
+        },
+        {
+          "ca": "Guies Clíniques i Bibliografia (modal ordenat per any)",
+          "es": "Guías Clínicas y Bibliografía (modal ordenado por año)"
+        },
+        {
+          "ca": "Derivació i Retorn AP-AH",
+          "es": "Criterios Derivación / Retorno AP-AH"
+        },
+        {
+          "ca": "Nou Pacient",
+          "es": "Nuevo Paciente"
+        }
+      ],
+      "compact_sidebar_right": {
+        "ca": "Resum en viu lleuger amb semàfor preliminar de complexitat, alertes de seguretat immediates i botó principal destacat en blau ICS 'Obrir Informe Complet i Vista Prèvia eCAP →' que navega a la Vista 2.",
+        "es": "Resumen en vivo ligero con semáforo preliminar de complejidad, alertas de seguridad inmediatas y botón principal destacado en azul ICS 'Abrir Informe Completo y Vista Previa eCAP →' que navega a la Vista 2."
+      }
+    },
+    "view_2_ecap_report_page": {
+      "layout": "DEDICATED_FULL_PAGE_REPORT",
+      "navigation": {
+        "ca": "En prémer 'Obrir Informe Complet i Vista Prèvia eCAP', l'app canvia a una pantalla completa dedicada amb capçalera blau ICS i botons superiors: '← Tornar al Full Clínic', 'Copiar Text per a eCAP', 'Imprimir Informe Clínic' i 'Imprimir Full per al Pacient (Exercicis + Body Chart)'.",
+        "es": "Al pulsar 'Abrir Informe Completo y Vista Previa eCAP', la app cambia a una pantalla completa dedicada con cabecera azul ICS y botones superiores: '← Volver a la Hoja Clínica', 'Copiar Texto para eCAP', 'Imprimir Informe Clínico' e 'Imprimir Hoja para el Paciente (Ejercicios + Body Chart)'."
+      },
+      "sections_in_order": [
+        {
+          "section": 1,
+          "id": "COMPLEXITY_VERDICT_AND_SIMPLIFIED_AUDIT",
+          "title": {
+            "ca": "1. Dictamen de Complexitat i Auditoria Simplificada de Barems",
+            "es": "1. Dictamen de Complejidad y Auditoría Simplificada de Baremos"
+          },
+          "table_columns": [
+            {
+              "ca": "Dimensió auditada",
+              "es": "Dimensión auditada"
+            },
+            {
+              "ca": "Valor del pacient",
+              "es": "Valor del paciente"
+            },
+            "Dictamen"
+          ],
+          "verdict_badge_states": [
+            {
+              "state": "PASS_LOW",
+              "label": {
+                "ca": "Compleix baixa complexitat",
+                "es": "Cumple baja complejidad"
+              },
+              "color": "#15803D"
+            },
+            {
+              "state": "FAIL_LOW",
+              "label": {
+                "ca": "No compleix baixa complexitat",
+                "es": "No cumple baja complejidad"
+              },
+              "color": "#DC2626"
+            },
+            {
+              "state": "INSUFFICIENT_DATA",
+              "label": {
+                "ca": "Dades insuficients per valorar",
+                "es": "Datos insuficientes para valorar"
+              },
+              "color": "#64748B"
+            }
+          ],
+          "collapsible_threshold_guide": {
+            "button_label": {
+              "ca": "Veure barems i llindars de complexitat (Pla de Rehabilitació 6-19 pts / FisioAPiC)",
+              "es": "Ver baremos y umbrales de complejidad (Pla de Rehabilitació 6-19 pts / FisioAPiC)"
+            },
+            "default_open": false,
+            "content_ref": "catsalut_2022_engine.cutoff_audit_definitions"
+          }
+        },
+        {
+          "section": 2,
+          "id": "REGISTERED_DATA_AND_DECODED_CIF",
+          "title": {
+            "ca": "2. Resum de Dades Registrades i Perfil Funcional CIF Explicat",
+            "es": "2. Resumen de Datos Registrados y Perfil Funcional CIF Explicado"
+          },
+          "content_spec": {
+            "ca": "Mostra únicament els mòduls i escales emplenats. Cada codi CIF es presenta descodificat amb número, nivell (% restricció) i explicació pràctica de com afecta.",
+            "es": "Muestra únicamente los módulos y escalas cumplimentados. Cada código CIF se presenta decodificado con número, nivel (% restricción) y explicación práctica de en qué afecta."
+          }
+        },
+        {
+          "section": 3,
+          "id": "REFERRAL_REQUIREMENTS",
+          "title": {
+            "ca": "3. Requisits i Proves Obligatòries per al Destí Recomanat",
+            "es": "3. Requisitos y Pruebas Obligatorias para el Destino Recomendado"
+          },
+          "content_spec": {
+            "ca": "Check-list operatiu segons servei resultant (AP, FisioAPiC 9E/FIS01 sense imatge, SR amb volant de 4 variables + CIF, COT/TeleCOT amb RMN + Rx càrrega, Reumatologia amb analítica/HLA-B27/Rx sacroilíaques, Clínica del Dolor o Urgències).",
+            "es": "Check-list operativo según servicio resultante (AP, FisioAPiC 9E/FIS01 sin imagen, SR con volante de 4 variables + CIF, COT/TeleCOT con RMN + Rx carga, Reumatología con analítica/HLA-B27/Rx sacroilíacas, Clínica del Dolor o Urgencias)."
+          }
+        },
+        {
+          "section": 4,
+          "id": "ACTION_PLAN_EXERCISES_AND_SAFETY",
+          "title": {
+            "ca": "4. Pla d'Acció (Factors Modificables, Prescripció d'Exercici Terapèutic, Història Natural i Xarxa de seguretat)",
+            "es": "4. Plan de Acción (Factores Modificables, Prescripción de Ejercicio Terapéutico, Historia Natural y Red de Seguridad)"
+          },
+          "content_spec": {
+            "ca": "Inclou recomanacions automàtiques de factors marcats + desplegable interactiu de Prescripció d'Exercicis adaptat al perfil del pacient (amb autosuggeriment segons fase i fenotip) + guió d'Història Natural + Xarxa de seguretat.",
+            "es": "Incluye recomendaciones automáticas de factores marcados + desplegable interactivo de Prescripción de Ejercicios adaptado al perfil del paciente (con auto-sugerencia según fase y fenotipo) + guion de Historia Natural + Red de Seguridad."
+          }
+        },
+        {
+          "section": 5,
+          "id": "ECAP_PLAIN_TEXT_EXPORT",
+          "title": {
+            "ca": "5. Text Estructurat Llest per Copiar a eCAP",
+            "es": "5. Texto Estructurado Listo para Copiar a eCAP"
+          },
+          "content_spec": {
+            "ca": "Bloc de text pla net que inclou dictamen de complexitat, dimensions avaluades, CIF descodificat, pauta d'exercicis prescrita i justificació de no-imatge si escau.",
+            "es": "Bloque de texto plano limpio que incluye dictamen de complejidad, dimensiones evaluadas, CIF decodificado, pauta de ejercicios prescrita y justificación de no-imagen si procede."
+          }
+        }
+      ]
+    }
+  },
+  "body_chart_tool": {
+    "id": "PRINTABLE_BODY_CHART",
+    "location_in_app": {
+      "ca": "Desplegable compacte integrat dins de MOD_01_CONTEXTO_ALICIA, just sota el camp 'L - Localització'",
+      "es": "Desplegable compacto integrado dentro de MOD_01_CONTEXTO_ALICIA, justo debajo del campo 'L - Localización'"
+    },
+    "trigger_label": {
+      "ca": "Mapa Corporal (Body Chart imprimible per a fluxos de dolor)",
+      "es": "Mapa Corporal (Body Chart imprimible para flujos de dolor)"
+    },
+    "default_open": false,
+    "purpose": {
+      "ca": "Permetre al pacient dibuixar a mà (en paper imprès) o marcar en pantalla la distribució exacta, irradiació i qualitat dels seus símptomes (dolor axial vs. referit somàtic vs. dermatomal vs. difús nociplàstic).",
+      "es": "Permitir al paciente dibujar a mano (en papel impreso) o marcar en pantalla la distribución exacta, irradiación y cualidad de sus síntomas (dolor axial vs. referido somático vs. dermatómico vs. difuso nociplástico)."
+    },
+    "visual_views": [
+      {
+        "ca": "Silueta anatòmica Vista Anterior (cos complet amb detall de cara anterior de cuixes, cames i dors dels peus)",
+        "es": "Silueta anatómica Vista Anterior (cuerpo completo con detalle de cara anterior de muslos, piernas y dorso de pies)"
+      },
+      {
+        "ca": "Silueta anatòmica Vista Posterior (columna cervical-dorsal-lumbar, glutis, cara posterior de cuixes, panxells i plantes dels peus)",
+        "es": "Silueta anatómica Vista Posterior (columna cervical-dorsal-lumbar, glúteos, cara posterior de muslos, pantorrillas y plantas de los pies)"
+      }
+    ],
+    "interactive_and_print_features": [
+      {
+        "ca": "Mode interactiu lleuger en pantalla: llenç SVG/Canvas amb pinzell de colors per símptoma i botó 'Esborrar dibuix'",
+        "es": "Modo interactivo ligero en pantalla: lienzo SVG/Canvas con pincel de colores por síntoma y botón 'Limpiar dibujo'"
+      },
+      {
+        "ca": "Botó 'Imprimir Body Chart en blanc (A4)' per lliurar en mà al pacient a consulta",
+        "es": "Botón 'Imprimir Body Chart en blanco (A4)' para entregar en mano al paciente en consulta"
+      },
+      {
+        "ca": "Botó 'Imprimir Body Chart amb marques actuals (A4)' si s'ha dibuixat en pantalla",
+        "es": "Botón 'Imprimir Body Chart con marcas actuales (A4)' si se ha dibujado en pantalla"
+      }
+    ],
+    "pain_symbol_legend": [
+      {
+        "symbol": {
+          "ca": "/// (Vermell)",
+          "es": "/// (Rojo)"
+        },
+        "meaning": {
+          "ca": "Dolor sord, profund o mecànic",
+          "es": "Dolor sordo, profundo o mecánico"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "⚡ / ZZZ (Taronja)",
+          "es": "⚡ / ZZZ (Naranja)"
+        },
+        "meaning": {
+          "ca": "Dolor elèctric, punxant, urent o rampa",
+          "es": "Dolor eléctrico, punzante, quemante o calambre"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "••• (Blau)",
+          "es": "••• (Azul)"
+        },
+        "meaning": {
+          "ca": "Formigueig, parestèsies o adormiment (hipoestèsia)",
+          "es": "Hormigueo, parestesias o acorchamiento (hipoestesia)"
+        }
+      },
+      {
+        "symbol": {
+          "ca": "XXX (Lila)",
+          "es": "XXX (Morado)"
+        },
+        "meaning": {
+          "ca": "Sensació de debilitat o pèrdua de força",
+          "es": "Sensación de debilidad o pérdida de fuerza"
+        }
+      }
+    ],
+    "patient_instructions_print": {
+      "ca": "Si us plau, dibuixeu sobre les figures exactament on noteu el dolor i cap on s'estén utilitzant els símbols de la llegenda. Indiqueu també la intensitat actual del 0 (sense dolor) al 10 (pitjor dolor imaginable).",
+      "es": "Por favor, dibuje sobre las figuras exactamente dónde nota el dolor y hacia dónde se extiende utilizando los símbolos de la leyenda. Indique también la intensidad actual del 0 (sin dolor) al 10 (peor dolor imaginable)."
+    }
+  }
+}

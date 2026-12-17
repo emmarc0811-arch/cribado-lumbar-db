@@ -1,0 +1,303 @@
+{
+  "catsalut_2022_engine": {
+    "core_principle": {
+      "ca": "El codi CIM-10 aïllat NO defineix la complexitat. Una lumbàlgia inespecífica de cartera bàsica (M54, M54.2, M54.5) es manté en Baixa Complexitat (FisioAPiC, 7-10 pts) NOMÉS si compleix TOTS els barems clínics, funcionals i contextuals; superar UNA sola dimensió la situa en Complexitat Intermèdia-Alta (11-19 pts -> SR o Especialitzada). PROTECCIÓ TEMPORAL: cap quadre agut (<6 setmanes) sense Banderes Vermelles ni dèficit motor greu (MRC ≤3/5) es deriva precoçment a Servei de Rehabilitació.",
+      "es": "El código CIM-10 aislado NO define la complejidad. Una lumbalgia de cartera básica (M54, M54.2, M54.5, M53.3) se mantiene en Baja Complejidad (FisioAPiC, 7-10 pts) SOLO si cumple TODOS los baremos clínicos, funcionales y contextuales. PROTECCIÓN TEMPORAL: ningún cuadro agudo (<6 semanas) sin banderas rojas ni déficit motor grave (MRC <=3/5) se deriva precozmente a FisioAPiC ni a SR. MATIZ SUBAGUDO EVA 7 AISLADO: en >6 semanas con EVA == 7 aislado pero función preservada (RMDQ <=13, EQ-5D 1-2, Lasègue -, va al suelo), se opta por Baja Complejidad condicionada (optimizar analgesia en AP 2 semanas y derivar a FisioAPiC al bajar EVA <=6; SR solo si persiste EVA >=7). PRUEBA DE SUELO NEGATIVA: excluye el grupo lumbar; si es paciente de edad avanzada (≥65-70 años) con limitaciones funcionales globales sin alarma ni fractura reciente (<1 mes), sugerir valoración para Grupo de Prefragilidad/Fragilidad FisioAPiC (10-12 sesiones, SPPB + EQ-5D)."
+    },
+    "cutoff_audit_definitions": [
+      {
+        "id": "audit_red_flags",
+        "dimension": {
+          "ca": "Seguretat i Força (Banderes Vermelles / MRC)",
+          "es": "Seguridad y Fuerza (Banderas Rojas / MRC)"
+        },
+        "low_cutoff": {
+          "ca": "0 banderes vermelles · MRC 5/5 · ROT simètrics",
+          "es": "0 banderas rojas · MRC 5/5 · ROT simétricos"
+        },
+        "high_cutoff": {
+          "ca": "Bandera vermella crítica/alta o dèficit motor MRC ≤ 3/5 (Urgències)",
+          "es": "Bandera roja crítica/alta o déficit motor MRC ≤ 3/5 (Urgencias)"
+        }
+      },
+      {
+        "id": "audit_evolution",
+        "dimension": {
+          "ca": "Cronologia (Finestra Temporal)",
+          "es": "Cronología (Ventana Temporal)"
+        },
+        "low_cutoff": {
+          "ca": "> 6 setmanes o ≥ 3 ep./any (FisioAPiC) | < 6 setm. = Maneig AP",
+          "es": "> 6 semanas o ≥ 3 ep./año (FisioAPiC) | < 6 sem = Manejo AP"
+        },
+        "high_cutoff": {
+          "ca": "Radiculàlgia > 6 setm. refractària o fracàs després de grup APiC (SR)",
+          "es": "Radiculalgia > 6 sem refractaria o fracaso tras grupo APiC (SR)"
+        }
+      },
+      {
+        "id": "audit_eva",
+        "dimension": {
+          "ca": "Intensitat del Dolor (EVA)",
+          "es": "Intensidad del Dolor (EVA)"
+        },
+        "low_cutoff": {
+          "ca": "EVA ≤ 6/10 (EVA 7 aïllat >6 setm. amb bona funció = Baixa Complexitat condicionada a optimitzar analgèsia 2 setm.)",
+          "es": "EVA <= 6/10 (EVA 7 aislado >6 sem con buena función = Baja Complejidad condicionada a optimizar analgesia 2 sem)"
+        },
+        "high_cutoff": {
+          "ca": "EVA ≥ 8/10, EVA 7 amb un altre criteri de complexitat, o EVA ≥ 7 persistent després d'ajust analgèsic (-> SR / Clínica del Dolor)",
+          "es": "EVA >= 8/10, EVA 7 con otro criterio de complejidad, o EVA >= 7 persistente tras ajuste analgésico (-> SR / Clínica del Dolor)"
+        }
+      },
+      {
+        "id": "audit_rmdq",
+        "dimension": {
+          "ca": "Discapacitat Lumbar (Roland-Morris)",
+          "es": "Discapacidad Lumbar (Roland-Morris)"
+        },
+        "low_cutoff": "Roland-Morris ≤ 13/24",
+        "high_cutoff": {
+          "ca": "Roland-Morris ≥ 14/24 (trenca baixa complexitat -> SR)",
+          "es": "Roland-Morris ≥ 14/24 (rompe baja complejidad -> SR)"
+        }
+      },
+      {
+        "id": "audit_eq5d",
+        "dimension": {
+          "ca": "Qualitat de Vida (EuroQoL-5D)",
+          "es": "Calidad de Vida (EuroQoL-5D)"
+        },
+        "low_cutoff": {
+          "ca": "Nivells 1-2 i EQ-VAS ≥ 60/100",
+          "es": "Niveles 1-2 y EQ-VAS ≥ 60/100"
+        },
+        "high_cutoff": {
+          "ca": "Nivell ≥ 3 o EQ-VAS < 60/100 (-> SR)",
+          "es": "Nivel ≥ 3 o EQ-VAS < 60/100 (-> SR)"
+        }
+      },
+      {
+        "id": "audit_lasegue",
+        "dimension": {
+          "ca": "Tensió Neural (Lasègue / SLR)",
+          "es": "Tensión Neural (Lasègue / SLR)"
+        },
+        "low_cutoff": {
+          "ca": "Lasègue negatiu",
+          "es": "Lasègue negativo"
+        },
+        "high_cutoff": {
+          "ca": "Lasègue positiu > 6 setm. (13-14 pts -> SR; exclou grup APiC)",
+          "es": "Lasègue positivo > 6 sem (13-14 pts -> SR; excluye grupo APiC)"
+        }
+      },
+      {
+        "id": "audit_autonomy",
+        "dimension": {
+          "ca": "Autonomia (Prova Sòl, Barthel, CIF)",
+          "es": "Autonomía (Prueba Suelo, Barthel, CIF)"
+        },
+        "low_cutoff": {
+          "ca": "Va al sòl · Barthel ≥ 80 · CIF d .0-.2",
+          "es": "Va al suelo · Barthel >= 80 · CIF d .0-.2"
+        },
+        "high_cutoff": {
+          "ca": "No va al sòl (exclou grup lumbar -> si edat avançada valorar Grup Fragilitat FisioAPiC; si discapacitat/radicular -> SR) · Barthel < 80 · CIF d .3-.4",
+          "es": "No va al suelo (excluye grupo lumbar -> si edad avanzada valorar Grupo Fragilidad FisioAPiC; si discapacidad/radicular -> SR) · Barthel < 80 · CIF d .3-.4"
+        }
+      },
+      {
+        "id": "audit_psychosocial",
+        "dimension": {
+          "ca": "Cognició i Context Psicosocial",
+          "es": "Cognición y Contexto Psicosocial"
+        },
+        "low_cutoff": {
+          "ca": "MMSE ≥ 19 · Waddell < 3/5 · Compromís grupal",
+          "es": "MMSE ≥ 19 · Waddell < 3/5 · Compromiso grupal"
+        },
+        "high_cutoff": {
+          "ca": "MMSE < 19, psicopatologia greu, Waddell ≥ 3/5, conflicte laboral o rebuig grupal",
+          "es": "MMSE < 19, psicopatología grave, Waddell ≥ 3/5, conflicto laboral o rechazo grupal"
+        }
+      }
+    ],
+    "priority_rules": [
+      {
+        "priority": 1,
+        "code": "URG_HOSP",
+        "label": {
+          "ca": "Derivació Urgent (<24–72h) — Urgències Hospitalàries / RM Urgent",
+          "es": "Urgencias Hospitalarias (<24-72h)"
+        },
+        "color": "#DC2626",
+        "trigger": {
+          "ca": "Bandera Vermella CRITICAL >=1 OR HIGH >=2 OR MRC <=3/5 OR Ciàtica hiperàlgica incoercible",
+          "es": "Bandera Roja CRITICAL >=1 OR HIGH >=2 OR MRC <=3/5 OR Ciática hiperálgica incoercible"
+        }
+      },
+      {
+        "priority": 2,
+        "code": "REUMA_OR_VISC",
+        "label": {
+          "ca": "Derivació Mèdica Dirigida — Reumatologia / Estudi Vascular o Visceral",
+          "es": "Derivación Especializada (Reumatología / Urología / Vascular)"
+        },
+        "color": "#EA580C",
+        "trigger": {
+          "ca": "ASAS >=4/5 (>6 setm.) OR PPR positiva/sospita visceral OR polsos distals alterats (vascular)",
+          "es": "ASAS >=4/5 (>6 sem) OR PPR positiva/sospecha visceral OR pulsos distales alterados (vascular)"
+        }
+      },
+      {
+        "priority": 3,
+        "code": "ACUTE_AP_CONSERVATIVE",
+        "label": {
+          "ca": "Baixa Complexitat — Maneig Conservador a Atenció Primària (Finestra Aguda <6 setm.)",
+          "es": "Baja Complejidad — Manejo Conservador en Atención Primaria (Ventana Aguda <6 sem)"
+        },
+        "color": "#0066A1",
+        "trigger": {
+          "ca": "alicia_tiempo == 'Agut (<6 setmanes)' AND red_flags == 0 AND mrc_min >= 4 (llevat recurrència >=3 episodis/any)",
+          "es": "alicia_tiempo == 'Agudo (<6 semanas)' AND red_flags == 0 AND mrc_min >= 4 (salvo recurrencia >=3 episodios/año)"
+        }
+      },
+      {
+        "priority": 4,
+        "code": "FISIOAPIC_LOW_GROUP",
+        "label": {
+          "ca": "Baixa Complexitat — FisioAPiC Grup Lumbar (7-10 pts · Agenda 9E / FIS01)",
+          "es": "Baja Complejidad — FisioAPiC Grupo Lumbar (7-10 pts · Agenda 9E / FIS01)"
+        },
+        "color": "#15803D",
+        "trigger": {
+          "ca": "Evolució >6 setm. (o >=3 ep./any) AND CIM-10 bàsic AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND Barthel >=80 AND CIF d <=2 AND compromís actiu",
+          "es": "Evolución >6 sem (o >=3 ep/año) AND CIM-10 básico AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 AND compromiso activo"
+        }
+      },
+      {
+        "priority": 5,
+        "code": "FISIOAPIC_CONDITIONED_EVA7",
+        "label": {
+          "ca": "Baixa Complexitat Condicionada — Optimitzar analgèsia a AP (2 setm.) i derivar a FisioAPiC en baixar EVA ≤6",
+          "es": "Baja Complejidad Condicionada — Optimizar analgesia en AP (2 sem) y derivar a FisioAPiC al bajar EVA <=6"
+        },
+        "color": "#0284C7",
+        "trigger": {
+          "ca": "Evolució >6 setm. AND EVA == 7 (aïllat) AND CIM-10 bàsic AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND Barthel >=80 AND CIF d <=2 (reservar SR només si persisteix EVA >=7 després de 2 setmanes d'ajust analgèsic)",
+          "es": "Evolución >6 sem AND EVA == 7 (aislado) AND CIM-10 básico AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 (reservar SR solo si persiste EVA >=7 tras 2 semanas de ajuste analgésico)"
+        }
+      },
+      {
+        "priority": 6,
+        "code": "FISIOAPIC_FRAGILITY_GROUP",
+        "label": {
+          "ca": "Exclòs de Grup Lumbar (No va al sòl) — Valorar Grup de Prefragilitat/Fragilitat FisioAPiC",
+          "es": "Excluido de Grupo Lumbar (No va al suelo) — Valorar Grupo de Prefragilidad/Fragilidad FisioAPiC"
+        },
+        "color": "#0D9488",
+        "trigger": {
+          "ca": "Evolució >6 setm. AND autonomia sòl == No AND edat avançada (>=65 anys) AND 0 banderes vermelles AND sense fractura recent (<1 mes) AND Lasègue negatiu AND MRC 5/5 AND EVA <=6 (10-12 sessions d'1h, màx. 10 participants; valoració inicial SPPB + EuroQoL-5D)",
+          "es": "Evolución >6 sem AND autonomía suelo == No AND edad avanzada (>=65 años) AND 0 banderas rojas AND sin fractura reciente (<1 mes) AND Lasègue negativo AND MRC 5/5 AND EVA <=6 (10-12 sesiones de 1h, máx. 10 participantes; valoración inicial SPPB + EuroQoL-5D)"
+        }
+      },
+      {
+        "priority": 7,
+        "code": "SR_INTERMEDIATE_HIGH",
+        "label": {
+          "ca": "Complexitat Intermèdia-Alta — Servei de Rehabilitació (11-19 pts)",
+          "es": "Complejidad Intermedia-Alta — Servei de Rehabilitació (11-19 pts)"
+        },
+        "color": "#B45309",
+        "trigger": {
+          "ca": "Evolució >6 setm. AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 amb un altre criteri de complexitat o refractari >2 setm.) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al sòl en <65a o amb discapacitat greu) OR Barthel <80 OR CIF d >=3 OR fractura estabilitzada OR fracàs després de grup APiC)",
+          "es": "Evolución >6 sem AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 con otro criterio de complejidad o refractario >2 sem) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al suelo en <65a o con discapacidad grave) OR Barthel <80 OR CIF d >=3 OR fractura estabilizada OR fracaso tras grupo APiC)"
+        }
+      },
+      {
+        "priority": 8,
+        "code": "COT_OR_PAIN_OR_MULTI",
+        "label": {
+          "ca": "Atenció Especialitzada Hospitalària (COT / Clínica del Dolor / Multidisciplinari)",
+          "es": "Atención Especializada Hospitalaria (COT / Clínica del Dolor / Multidisciplinar)"
+        },
+        "color": "#991B1B",
+        "trigger": {
+          "ca": "Radiculopatia >6 setm. refractària amb RMN / Estenosi invalidant -> COT-TeleCOT | Dolor crònic >3-6m refractari EVA >6 -> Clínica del Dolor | Conflicte laboral / Psicopatologia greu / Waddell >=3/5 -> Circuit Multidisciplinari (RBEC / Salut Mental / Treball Social)",
+          "es": "Radiculopatía >6 sem refractaria con RMN / Estenosis invalidante -> COT-TeleCOT | Dolor crónico >3-6m refractario EVA >6 -> Clínica del Dolor | Conflicto laboral / Psicopatología grave / Waddell >=3/5 -> Circuito Multidisciplinar (RBEC / Salud Mental / Trabajo Social)"
+        }
+      }
+    ],
+    "specialty_referral_requirements": [
+      {
+        "service": {
+          "ca": "Atenció Primària (Alta / Seguiment Conservador)",
+          "es": "Atención Primaria (Alta / Seguimiento Conservador)"
+        },
+        "tests": {
+          "ca": "NO indicada prova d'imatge de rutina (<6 setmanes sense signes d'alarma, Recomanació Grau A / Projecte Essencial). Lliurar pautes actives, exercicis adaptats, Història Natural i Xarxa de seguretat.",
+          "es": "NO indicada prueba de imagen de rutina (<6 semanas sin signos de alarma, Recomendación Grado A / Projecte Essencial). Entregar pautas activas, ejercicios adaptados, Historia Natural y Red de Seguridad."
+        }
+      },
+      {
+        "service": {
+          "ca": "Urgències Hospitalàries",
+          "es": "Urgencias Hospitalarias"
+        },
+        "tests": {
+          "ca": "Exploració neurològica documentada (MRC miotomes, dermatomes, sensibilitat perineal, ROT) -> RM lumbar urgent (<24-72h) o Rx si sospita fractura traumàtica/osteoporòtica.",
+          "es": "Exploración neurológica documentada (MRC miotomas, dermatomas, sensibilidad perineal, ROT) -> RM lumbar urgente (<24-72h) o Rx si sospecha fractura traumática/osteoporótica."
+        }
+      },
+      {
+        "service": "FisioAPiC (9E / FIS01)",
+        "tests": {
+          "ca": "NO requereix imatge (contraindicada de rutina). Registre obligatori a eCAP: CIM-10 + EVA + EuroQoL-5D + Roland-Morris + prova de sòl + anotar grup a MEA[P] + interconsulta 9E tipus CONS.",
+          "es": "NO requiere imagen (contraindicada de rutina). Registro obligatorio en eCAP: CIM-10 + EVA + EuroQoL-5D + Roland-Morris + prueba de suelo + anotar grupo en MEA[P] + interconsulta 9E tipo CONS."
+        }
+      },
+      {
+        "service": {
+          "ca": "FisioAPiC — Grup de Prefragilitat i Fragilitat (Exclòs de Grup Lumbar per sòl)",
+          "es": "FisioAPiC — Grupo de Prefragilidad y Fragilidad (Excluido de Grupo Lumbar por suelo)"
+        },
+        "tests": {
+          "ca": "NO requereix imatge (contraindicat si fractura recent en l'últim mes). Destinat a persones d'edat avançada amb limitacions funcionals que impedeixen baixar al sòl. 10-12 sessions (1h/setm., màx. 10 persones). Valoració inicial recomanada (10-15 min) amb SPPB i EuroQoL-5D.",
+          "es": "NO requiere imagen (contraindicado si fractura reciente en el último mes). Destinado a personas de edad avanzada con limitaciones funcionales que impiden bajar al suelo. 10-12 sesiones (1h/sem, máx. 10 personas). Valoración inicial recomendada (10-15 min) con SPPB y EuroQoL-5D."
+        }
+      },
+      {
+        "service": "Servei de Rehabilitació (SR)",
+        "tests": {
+          "ca": "Volant obligatori amb 4 dades clau: 1) CIM-10 + absència red flags, 2) Cronologia + EVA, 3) Exploració física/neurològica (MRC/ROT/Lasègue) + prova de sòl/Barthel, 4) Desglossament CIF + Roland-Morris + EuroQoL-5D. Imatge: Rx si fractura/listesi o RM si radiculàlgia >6 setm. persistent.",
+          "es": "Volante obligatorio con 4 datos clave: 1) CIM-10 + ausencia red flags, 2) Cronología + EVA, 3) Exploración física/neurológica (MRC/ROT/Lasègue) + prueba de suelo/Barthel, 4) Desglose CIF + Roland-Morris + EuroQoL-5D. Imagen: Rx si fractura/listesis o RM si radiculalgia >6 sem persistente."
+        }
+      },
+      {
+        "service": "COT / Raquis / TeleCOT",
+        "tests": {
+          "ca": "RMN lumbar recent (imprescindible) + Rx lumbar en càrrega (AP/perfil; dinàmiques si listesi) + exploració miotomes/dermatomes/ROT/Lasègue + EVA/RMDQ. (EMG només si dubte neurofisiològic).",
+          "es": "RMN lumbar reciente (imprescindible) + Rx lumbar en carga (AP/perfil; dinámicas si listesis) + exploración miotomas/dermatomas/ROT/Lasègue + EVA/RMDQ. (EMG solo si duda neurofisiológica)."
+        }
+      },
+      {
+        "service": {
+          "ca": "Reumatologia",
+          "es": "Reumatología"
+        },
+        "tests": {
+          "ca": "Analítica sanguínia (Hemograma, VSG, PCR, bioquímica bàsica, HLA-B27) + Rx simple AP de pelvis/sacroilíaques (+ RM sacroilíaques si Rx normal i alta sospita).",
+          "es": "Analítica sanguínea (Hemograma, VSG, PCR, bioquímica básica, HLA-B27) + Rx simple AP de pelvis/sacroilíacas (+ RM sacroilíacas si Rx normal y alta sospecha)."
+        }
+      },
+      {
+        "service": "Clínica del Dolor",
+        "tests": {
+          "ca": "RMN lumbar actualitzada + informe estructurat en curs clínic (tipologia del dolor, pauta analgèsica provada amb dosi/durada/resposta, RHB prèvia, EVA/RMDQ/cribratge psicosocial i descartament quirúrgic).",
+          "es": "RMN lumbar actualizada + informe estructurado en curso clínico (tipología del dolor, pauta analgésica probada con dosis/duración/respuesta, RHB previa, EVA/RMDQ/cribado psicosocial y descarte quirúrgico)."
+        }
+      }
+    ]
+  }
+}

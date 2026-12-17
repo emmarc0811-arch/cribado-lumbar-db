@@ -1,0 +1,545 @@
+{
+  "metadata": {
+    "id": "LUMBAR_DEMOS_V2",
+    "version": "9.2.0",
+    "region": "lumbar",
+    "count": 12
+  },
+  "demo_cases": [
+    {
+      "id": "fisioapic_low",
+      "label": {
+        "ca": "1. Lumbàlgia mecànica >6s → FisioAPiC (Verd)",
+        "es": "1. Lumbalgia mecánica >6s → FisioAPiC (Verde)"
+      },
+      "patch": {
+        "age": 46,
+        "sex": "Mujer",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "1-2 episodios previos",
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_inicio": "Tras postura mantenida / sedestación",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Glúteo / muslo proximal (hasta rodilla)"
+        ],
+        "alicia_eva": 4,
+        "alicia_caracteristicas": [
+          "Mecánico / opresivo / tirante"
+        ],
+        "alicia_irradiacion": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+        "alicia_agravantes": [
+          "Sedestación prolongada / flexión del tronco / mañanas"
+        ],
+        "alicia_aliviantes": [
+          "Ponerse de pie y caminar a ritmo suave (bomba hidráulica)"
+        ],
+        "modifiable_risk_factors": [
+          "Sedentarismo / baja actividad física"
+        ],
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "sdm_compromiso_grupal": true,
+        "sdm_objetivo": "Caminar 30 min al dia i reincorporar-se al gimnàs suau.",
+        "rmdqAnswers": {
+          "2": true,
+          "3": true,
+          "5": true,
+          "9": true,
+          "12": true,
+          "16": true,
+          "20": true
+        },
+        "eq5dDimensions": {
+          "Movilidad": 2,
+          "Cuidado personal": 1,
+          "Actividades cotidianas": 2,
+          "Dolor/Malestar": 2,
+          "Ansiedad/Depresión": 1
+        },
+        "eq5dVas": 72
+      }
+    },
+    {
+      "id": "sr_radiculopatia",
+      "label": {
+        "ca": "2. Radiculopatia L5 >6s → Servei Rehabilitació (Ambre)",
+        "es": "2. Radiculopatía L5 >6s → Servei Rehabilitació (Ámbar)"
+      },
+      "patch": {
+        "age": 54,
+        "sex": "Hombre",
+        "work_status": "En Incapacidad Temporal (IT) por lumbalgia",
+        "previous_episodes": "Primer episodio",
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_inicio": "Brusco tras esfuerzo / carga",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Irradiado por debajo de rodilla / pie"
+        ],
+        "alicia_eva": 7,
+        "alicia_caracteristicas": [
+          "Eléctrico / quemante / punzante / parestesias"
+        ],
+        "alicia_irradiacion": "Irradiación radicular unilateral (por debajo de rodilla)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "altered",
+        "hancockUnilateralLegPain": true,
+        "smart2012": {
+          "smart_1": true,
+          "smart_2": true,
+          "smart_3": true
+        },
+        "neurodinamia": {
+          "nd_slr": true,
+          "nd_cslr": false,
+          "nd_slump": true,
+          "nd_fnst": false
+        },
+        "neuroRoots": {
+          "L2": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "No aplica"
+          },
+          "L3": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          },
+          "L4": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          },
+          "L5": {
+            "mrc": "4/5",
+            "sensory": "Hipoestesia / Parestesia",
+            "reflex": "Normal / Simétrico"
+          },
+          "S1": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          }
+        },
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "rmdqAnswers": {
+          "1": true,
+          "2": true,
+          "3": true,
+          "4": true,
+          "5": true,
+          "7": true,
+          "9": true,
+          "10": true,
+          "11": true,
+          "13": true,
+          "16": true,
+          "17": true,
+          "18": true,
+          "21": true,
+          "23": true
+        },
+        "eq5dDimensions": {
+          "Movilidad": 3,
+          "Cuidado personal": 2,
+          "Actividades cotidianas": 3,
+          "Dolor/Malestar": 3,
+          "Ansiedad/Depresión": 2
+        },
+        "eq5dVas": 50,
+        "previousTreatmentsNote": "AINEs + paracetamol + pauta postural 6 setmanes amb millora parcial.",
+        "complementaryTestsNote": "Pendent RMN lumbar si evolució tòrpida."
+      }
+    },
+    {
+      "id": "urg_cauda",
+      "label": {
+        "ca": "3. Cauda Equina → Urgències Hospitalàries (Vermell)",
+        "es": "3. Cauda Equina → Urgencias Hospitalarias (Rojo)"
+      },
+      "patch": {
+        "age": 59,
+        "sex": "Hombre",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "Primer episodio",
+        "alicia_tiempo": "Agudo (<6 semanas)",
+        "alicia_inicio": "Brusco tras esfuerzo / carga",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Irradiado por debajo de rodilla / pie"
+        ],
+        "alicia_eva": 9,
+        "alicia_caracteristicas": [
+          "Eléctrico / quemante / punzante / parestesias"
+        ],
+        "alicia_irradiacion": "Irradiación bilateral en piernas",
+        "redFlags": {
+          "rf_ce_esfinteres": true,
+          "rf_ce_silla_montar": true,
+          "rf_ce_motor_bilat": true
+        },
+        "redFlagsReviewedNormal": false,
+        "neuroOverallStatus": "altered",
+        "neurodinamia": {
+          "nd_slr": true,
+          "nd_cslr": true,
+          "nd_slump": false,
+          "nd_fnst": false
+        },
+        "neuroRoots": {
+          "L2": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "No aplica"
+          },
+          "L3": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          },
+          "L4": {
+            "mrc": "4/5",
+            "sensory": "Normal",
+            "reflex": "Disminuido / Abolido"
+          },
+          "L5": {
+            "mrc": "≤3/5",
+            "sensory": "Hipoestesia / Parestesia",
+            "reflex": "Disminuido / Abolido"
+          },
+          "S1": {
+            "mrc": "≤3/5",
+            "sensory": "Hipoestesia / Parestesia",
+            "reflex": "Disminuido / Abolido"
+          }
+        }
+      }
+    },
+    {
+      "id": "reuma_asas",
+      "label": {
+        "ca": "4. Sospita Espondiloartritis ASAS 4/5 → Reumatologia",
+        "es": "4. Sospecha Espondiloartritis ASAS 4/5 → Reumatología"
+      },
+      "patch": {
+        "age": 32,
+        "sex": "Hombre",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "1-2 episodios previos",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Glúteo alternante"
+        ],
+        "alicia_eva": 5,
+        "alicia_caracteristicas": [
+          "Sordo profundo / constante"
+        ],
+        "alicia_irradiacion": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+        "alicia_agravantes": [
+          "Reposo prolongado y 2ª mitad de la noche con rigidez matinal >45 min"
+        ],
+        "alicia_aliviantes": [
+          "Movimiento, ejercicio físico y respuesta rápida a AINEs"
+        ],
+        "modifiable_risk_factors": [
+          "Antecedente de psoriasis / uveítis / EII"
+        ],
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "asas": {
+          "asas_1": true,
+          "asas_2": true,
+          "asas_3": true,
+          "asas_4": true,
+          "asas_5": true
+        },
+        "asasSupporting": {
+          "asas_rigidez": true,
+          "asas_gluteo_alt": true,
+          "asas_aine_resp": true,
+          "asas_extraarticular": true
+        },
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)"
+      }
+    },
+    {
+      "id": "clinica_dolor",
+      "label": {
+        "ca": "5. Dolor crònic refractari >6m → Clínica del Dolor",
+        "es": "5. Dolor crónico refractario >6m → Clínica del Dolor"
+      },
+      "patch": {
+        "age": 61,
+        "sex": "Mujer",
+        "work_status": "En Incapacidad Temporal (IT) por lumbalgia",
+        "previous_episodes": "Recurrente (≥3 episodios/año)",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Paravertebral unilateral"
+        ],
+        "alicia_eva": 8,
+        "alicia_caracteristicas": [
+          "Sordo profundo / constante"
+        ],
+        "alicia_irradiacion": "Sin irradiación (axial puro)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "fracaso_fisioapic_previo": true,
+        "refractory_pain_clinic": true,
+        "mv_kinesiofobia": 7,
+        "ex_autonomia_suelo": "No (incapaz de ir al suelo -> valorar 9R o SR)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "previousTreatmentsNote": "Esgotats 3 esglaons analgèsics + duloxetina + cicle complet de RHB hospitalària i FisioAPiC sense resposta.",
+        "complementaryTestsNote": "RMN lumbar sense criteri quirúrgic per COT (espondiloartrosi degenerativa sense estenosi crítica)."
+      }
+    },
+    {
+      "id": "agut_gpc",
+      "label": {
+        "ca": "6. Lumbàlgia aguda <6s (EVA 6) → Maneig EAP",
+        "es": "6. Lumbalgia aguda <6s (EVA 6) → Manejo EAP"
+      },
+      "patch": {
+        "age": 39,
+        "sex": "Hombre",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "Primer episodio",
+        "alicia_tiempo": "Agudo (<6 semanas)",
+        "alicia_inicio": "Brusco tras esfuerzo / carga",
+        "alicia_localizacion": [
+          "Lumbar central / en barra"
+        ],
+        "alicia_eva": 6,
+        "alicia_irradiacion": "Sin irradiación (axial puro)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "clinicianNote": "Finestra aguda protegida: educació tranquil·litzadora anti-nocebo, mantenir activitat habitual i revaluació en 4 setmanes."
+      }
+    },
+    {
+      "id": "estenosi_cook",
+      "label": {
+        "ca": "7. Estenosi canal >65a (Cook 5/5) → SR",
+        "es": "7. Estenosis canal >65a (Cook 5/5) → SR"
+      },
+      "patch": {
+        "age": 72,
+        "sex": "Hombre",
+        "work_status": "Jubilado / Inactivo",
+        "previous_episodes": "Recurrente (≥3 episodios/año)",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Irradiado por debajo de rodilla / pie"
+        ],
+        "alicia_eva": 6,
+        "alicia_irradiacion": "Irradiación bilateral en piernas",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "cook": {
+          "cook_1": true,
+          "cook_2": true,
+          "cook_3": true,
+          "cook_4": true,
+          "cook_5": true
+        },
+        "ex_autonomia_suelo": "No (incapaz de ir al suelo -> valorar 9R o SR)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "clinicianNote": "Claudicació neurògena típica (signe del carretó positiu), no baixa al sòl: derivat a Servei de Rehabilitació (OC AD00001)."
+      }
+    },
+    {
+      "id": "cot_deficit",
+      "label": {
+        "ca": "8. Ciàtica L5 amb MRC ≤3/5 → Urgències / COT",
+        "es": "8. Ciática L5 con MRC ≤3/5 → Urgencias / COT"
+      },
+      "patch": {
+        "age": 49,
+        "sex": "Mujer",
+        "work_status": "En Incapacidad Temporal (IT) por lumbalgia",
+        "previous_episodes": "1-2 episodios previos en último año",
+        "alicia_tiempo": "Agudo (<6 semanas)",
+        "alicia_inicio": "Brusco tras esfuerzo / carga",
+        "alicia_localizacion": [
+          "Irradiado por debajo de rodilla / pie"
+        ],
+        "alicia_eva": 8,
+        "alicia_irradiacion": "Irradiación radicular unilateral (por debajo de rodilla)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "altered",
+        "neurodinamia": {
+          "nd_slr": true,
+          "nd_cslr": true,
+          "nd_slump": false,
+          "nd_fnst": false
+        },
+        "neuroRoots": {
+          "L2": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "No aplica"
+          },
+          "L3": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          },
+          "L4": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          },
+          "L5": {
+            "mrc": "≤3/5",
+            "sensory": "Hipoestesia / Parestesia",
+            "reflex": "Normal / Simétrico"
+          },
+          "S1": {
+            "mrc": "5/5",
+            "sensory": "Normal",
+            "reflex": "Normal / Simétrico"
+          }
+        },
+        "clinicianNote": "Peu caigut agut L5 (MRC ≤3/5) + Lasègue creuat positiu: derivació hospitalària urgent (<24-72h)."
+      }
+    },
+    {
+      "id": "multi_sbst_alt",
+      "label": {
+        "ca": "9. Dolor crònic + STarT Back Alt → Multidisciplinar",
+        "es": "9. Dolor crónico + STarT Back Alto → Multidisciplinar"
+      },
+      "patch": {
+        "age": 46,
+        "sex": "Mujer",
+        "work_status": "En Incapacidad Temporal (IT) por lumbalgia",
+        "previous_episodes": "Recurrente (≥3 episodios/año)",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Lumbar central / en barra",
+          "Paravertebral unilateral"
+        ],
+        "alicia_eva": 7,
+        "alicia_irradiacion": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "mv_kinesiofobia": 8,
+        "mv_laboral": 8,
+        "mv_animo": true,
+        "flag_waddell": true,
+        "sbstAnswers": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "clinicianNote": "Alt risc biopsicosocial (STarT Back Alt + kinesiofòbia 8/10 + ànim deprimit): indicat circuit multidisciplinar."
+      }
+    },
+    {
+      "id": "sij_laslett_case",
+      "label": {
+        "ca": "10. Dolor Sacroilíac (Laslett 4/5 + Fortin+) → APiC",
+        "es": "10. Dolor Sacroilíaco (Laslett 4/5 + Fortin+) → APiC"
+      },
+      "patch": {
+        "age": 36,
+        "sex": "Mujer",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "1-2 episodios previos en último año",
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_inicio": "Tras postura mantenida / sedestación",
+        "alicia_localizacion": [
+          "Unilateral bajo EIPS (Punto de Fortin)"
+        ],
+        "alicia_eva": 5,
+        "alicia_irradiacion": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "si_fortin": true,
+        "laslett_1_distraccion": true,
+        "laslett_2_thigh_thrust": true,
+        "laslett_3_compresion": true,
+        "laslett_4_sacral_thrust": true,
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "sdm_compromiso_grupal": true,
+        "clinicianNote": "Clúster de Laslett 4/5 positiu amb Punt de Fortin positiu: orientació dolor sacroilíac de baixa complexitat → FisioAPiC."
+      }
+    },
+    {
+      "id": "hip_diff_case",
+      "label": {
+        "ca": "11. Dolor de Maluc (FABER/FADIR+ engonal) → Diferencial",
+        "es": "11. Dolor de Cadera (FABER/FADIR+ ingle) → Diferencial"
+      },
+      "patch": {
+        "age": 63,
+        "sex": "Hombre",
+        "work_status": "Activo sin IT",
+        "previous_episodes": "1-2 episodios previos en último año",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Glúteo / muslo proximal (hasta rodilla)"
+        ],
+        "alicia_eva": 6,
+        "alicia_irradiacion": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "hip_faber": "Positiva en ingle / cara anterior (sospecha cadera)",
+        "hip_fadir": true,
+        "hip_log_roll": true,
+        "ex_autonomia_suelo": "Sí (apto para grupo FisioAPiC)",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "clinicianNote": "FABER engonal + FADIR + Log Roll positius: valorar patologia coxofemoral primària (Rx pelvis/maluc) abans de tractar com a lumbàlgia."
+      }
+    },
+    {
+      "id": "vascular_claud_case",
+      "label": {
+        "ca": "12. Claudicació Vascular (Polsos alterats) → Cir. Vascular",
+        "es": "12. Claudicación Vascular (Pulsos alterados) → Cir. Vascular"
+      },
+      "patch": {
+        "age": 69,
+        "sex": "Hombre",
+        "work_status": "Jubilado / Inactivo",
+        "previous_episodes": "1-2 episodios previos en último año",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin causa clara",
+        "alicia_localizacion": [
+          "Irradiado por debajo de rodilla / pie"
+        ],
+        "alicia_eva": 6,
+        "alicia_irradiacion": "Irradiación bilateral en piernas",
+        "redFlagsReviewedNormal": true,
+        "neuroOverallStatus": "normal",
+        "dif_pulsos_alterados": true,
+        "clinicianNote": "Polsos pedis i tibials posteriors absents/disminuïts: sospita claudicació vascular perifèrica → ITB i derivació a Cirurgia Vascular."
+      }
+    }
+  ]
+}

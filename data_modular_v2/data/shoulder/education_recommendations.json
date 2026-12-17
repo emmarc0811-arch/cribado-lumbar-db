@@ -1,0 +1,195 @@
+{
+  "education_and_metaphors_single_source": {
+    "note_for_ui": {
+      "ca": "RENDERITZAR EN UN ÚNIC MODAL ('Educació i Metàfores'). Inclou les metàfores compartides amb Columna Lumbar + les específiques de Tendó i Espatlla.",
+      "es": "RENDERIZAR EN UN ÚNICO MODAL ('Educación y Metáforas'). Incluye las metáforas compartidas con Columna Lumbar + las específicas de Tendón y Hombro."
+    },
+    "natural_history_for_doctor": {
+      "title": {
+        "ca": "Història Natural i Evidència de Primera Línia (Desactivar el Nocebo d'Imatge)",
+        "es": "Historia Natural y Evidencia de Primera Línea (Desactivar el Nocebo de Imagen)"
+      },
+      "content": {
+        "ca": "El SDRMR (RCRSP) representa el 85% de les consultes d'espatlla a AP. Entre el 65% i el 80% milloren de forma clínicament rellevant amb 12 setmanes d'educació i exercici progressiu sense necessitat de cirurgia (Evidència Forta AAOS en ruptures petites-mitjanes). En majors de 65 anys és habitual trobar tendinopaties o ruptures parcials en persones totalment asimptomàtiques ('arrugues o canes internes').",
+        "es": "El RCRSP representa el 85% de las consultas por hombro en AP. Entre el 65% y el 80% mejoran de forma clínicamente relevante con 12 semanas de educación y ejercicio progresivo sin necesidad de cirugía (Evidencia Fuerte AAOS en roturas pequeñas-medianas). En mayores de 65 años es habitual encontrar tendinopatías o roturas parciales en personas totalmente asintomáticas ('arrugas o canas internas')."
+      }
+    },
+    "metaphor_1_scott_dye": {
+      "title": {
+        "ca": "1. L'Embolcall de la Funció (Scott Dye) — Capacitat vs. Demanda Tissular",
+        "es": "1. El Envoltorio de la Función (Scott Dye) — Capacidad vs. Demanda Tisular"
+      },
+      "zones": [
+        {
+          "ca": "Zona de Subcàrrega Fisiològica: repòs absolut o cabestrell -> desacondicionament, atròfia i rigidesa (encongeix l'embolcall).",
+          "es": "Zona de Subcarga Fisiológica: reposo absoluto o cabestrillo -> desacondicionamiento, atrofia y rigidez (encoge el envoltorio)."
+        },
+        {
+          "ca": "Zona d'Homeòstasi (Embolcall de la Funció): equilibri biològic i tolerància a ABVD sense irritació.",
+          "es": "Zona de Homeostasis (Envoltorio de la Función): equilibrio biológico y tolerancia a AVD sin irritación."
+        },
+        {
+          "ca": "Zona de Sobrecàrrega Suprafisiològica: altera homeòstasi i genera dolor/irritabilitat SENSE ruptura estructural; estímul clau per expandir l'embolcall (mecanotransducció).",
+          "es": "Zona de Sobrecarga Suprafisiológica: altera homeostasis y genera dolor/irritabilidad SIN rotura estructural; estímulo clave para expandir el envoltorio (mecanotransducción)."
+        },
+        {
+          "ca": "Zona de Fallada Estructural: càrrega massiva o freqüència extrema sense descans (48-72h) que supera resistència del tendó.",
+          "es": "Zona de Fallo Estructural: carga masiva o frecuencia extrema sin descanso (48-72h) que supera resistencia del tendón."
+        }
+      ]
+    },
+    "metaphor_2_multidimensional_load": {
+      "title": {
+        "ca": "2. Càrrega Multidimensional i Biopsicosocial Acumulativa",
+        "es": "2. Carga Multidimensional y Biopsicosocial Acumulativa"
+      },
+      "content": {
+        "ca": "El sistema nerviós suma de forma acumulativa l'Estrès Mecànic (càrregues overhead, repeticions, palanques llargues) i l'Estrès Biopsicosocial/Metabòlic (kinesiofòbia, estrès crònic, mal son, tabac, diabetis/tiroide i alerta central).",
+        "es": "El sistema nervioso suma de forma acumulativa el Estrés Mecánico (cargas overhead, repeticiones, palancas largas) y el Estrés Biopsicosocial/Metabólico (kinesiofobia, estrés crónico, mal sueño, tabaco, diabetes/tiroides y alerta central)."
+      }
+    },
+    "metaphor_3_cup": {
+      "title": {
+        "ca": "3. La Metàfora del Got (Louis Gifford / Paul Lagerman)",
+        "es": "3. La Metáfora del Vaso (Louis Gifford / Paul Lagerman)"
+      },
+      "content": {
+        "ca": "El Got és la capacitat actual de l'espatlla; l'Aigua són les demandes acumulades (càrrega física, mal son, estrès, por); l'Aigua Vessada és el dolor. El dolor no vol dir que el got estigui trencat. Les tècniques passives o una infiltració buiden aigua temporalment, però l'exercici progressiu és l'únic que FA EL GOT MÉS GRAN.",
+        "es": "El Vaso es la capacidad actual del hombro; el Agua son las demandas acumuladas (carga física, mal sueño, estrés, miedo); el Agua Derramada es el dolor. El dolor no significa que el vaso esté roto. Las técnicas pasivas o una infiltración vacían agua temporalmente, pero el ejercicio progresivo es lo único que HACE EL VASO MÁS GRANDE."
+      }
+    },
+    "metaphor_4_burkhart_bridge": {
+      "title": {
+        "ca": "4. El Pont Penjant de Burkhart (Cable Rotador vs. Mitja Lluna)",
+        "es": "4. El Puente Colgante de Burkhart (Cable Rotador vs. Media Luna)"
+      },
+      "content": {
+        "ca": "El maneguet dels rotadors compta amb un 'cable mestre' gruixut (cable rotador) que envolta la zona més fina i sensible (mitja lluna). Encara que existeixin fibres desgastades o una petita ruptura al centre, si enfortim els pilars del pont (maneguet sa i escàpula), l'espatlla transmet tota la força sense col·lapsar.",
+        "es": "El manguito rotador cuenta con un 'cable maestro' grueso (cable rotador) que rodea la zona más fina y sensible (media luna). Aunque existan fibras desgastadas o una pequeña rotura en el centro, si fortalecemos los pilares del puente (manguito sano y escápula), el hombro transmite toda la fuerza sin colapsar."
+      }
+    },
+    "metaphor_5_tendon_biology_and_traffic_light": {
+      "title": {
+        "ca": "5. Biologia del Tendó (48-72h), Fre Protector i Regla del Semàfor (24-48h)",
+        "es": "5. Biología del Tendón (48-72h), Freno Protector y Regla del Semáforo (24-48h)"
+      },
+      "content": {
+        "ca": "El dolor agut no significa que l'os estigui tallant el tendó, sinó que el teixit està sensibilitzat i activa un 'fre protector' (inhibició reflexa de la força). L'exercici en Zona Verda (0-3/10) o Groga (4-5/10 que cedeix en 24-48h) estimula la síntesi de col·lagen, respectant 48-72h de descans entre sessions de força alta.",
+        "es": "El dolor agudo no significa que el hueso esté cortando el tendón, sino que el tejido está sensibilizado y activa un 'freno protector' (inhibición refleja de la fuerza). El ejercicio en Zona Verde (0-3/10) o Amarilla (4-5/10 que cede en 24-48h) estimula la síntesis de colágeno, respetando 48-72h de descanso entre sesiones de fuerza alta."
+      }
+    },
+    "metaphor_6_pyramid": {
+      "title": {
+        "ca": "6. La Piràmide de Tractament (TOTS / ALGUNS / POCS)",
+        "es": "6. La Pirámide de Tratamiento (TODOS / ALGUNOS / POCOS)"
+      },
+      "zones": [
+        {
+          "ca": "Base (1a Línia · Per a TOTS): Educació tranquil·litzadora, exercici terapèutic progressiu (12 setmanes) i hàbits saludables (tabac, pes, metabolisme, son).",
+          "es": "Base (1ª Línea · Para TODOS): Educación tranquilizadora, ejercicio terapéutico progresivo (12 semanas) y hábitos saludables (tabaco, peso, metabolismo, sueño)."
+        },
+        {
+          "ca": "Centre (2a Línia · Per a ALGUNS): Teràpia manual puntual, analgèsia/AINEs a curt termini o 1 infiltració CS (màx. 2 en total) com a finestra terapèutica si el dolor bloqueja l'exercici.",
+          "es": "Centro (2ª Línea · Para ALGUNOS): Terapia manual puntual, analgesia/AINEs a corto plazo o 1 infiltración CS (máx. 2 en total) como ventana terapéutica si el dolor bloquea el ejercicio."
+        },
+        {
+          "ca": "Cúspide (3a Línia · Per a POCS): Cirurgia reservada a ruptures traumàtiques agudes específiques o fracàs real després de 12 setmanes (i >6 mesos en descompressió) de rehabilitació activa.",
+          "es": "Cúspide (3ª Línea · Para POCOS): Cirugía reservada a roturas traumáticas agudas específicas o fracaso real tras 12 semanas (y >6 meses en descompresión) de rehabilitación activa."
+        }
+      ]
+    }
+  },
+  "actionable_recommendations": [
+    {
+      "trigger": "Tabaquismo",
+      "action": {
+        "ca": "Consell breu antitabac: la nicotina redueix la microvascularització tendinosa del maneguet dels rotadors i empitjora el pronòstic conservador i quirúrgic.",
+        "es": "Consejo breve antitabaco: la nicotina reduce la microvascularización tendinosa del manguito rotador y empeora el pronóstico conservador y quirúrgico."
+      }
+    },
+    {
+      "trigger": "Sobrepeso / Obesidad (IMC elevado)",
+      "action": {
+        "ca": "Abordar l'estat proinflamatori metabòlic (base de la piràmide terapèutica) mitjançant activitat aeròbica regular (≥150 min/setm. OMS) i consell nutricional positiu.",
+        "es": "Abordar el estado proinflamatorio metabólico (base de la pirámide terapéutica) mediante actividad aeróbica regular (≥150 min/sem OMS) y consejo nutricional positivo."
+      }
+    },
+    {
+      "trigger": "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)",
+      "action": {
+        "ca": "Explicar relació metabòlica (glicació del col·lagen) amb rigidesa capsular i tendinopatia; optimitzar control glucèmic juntament amb progressió de càrrega més gradual.",
+        "es": "Explicar relación metabólica (glicación del colágeno) con rigidez capsular y tendinopatía; optimizar control glucémico junto con progresión de carga más gradual."
+      }
+    },
+    {
+      "trigger": "Patología tiroidea (hipotiroidismo)",
+      "action": {
+        "ca": "Verificar control tiroïdal: l'hipotiroïdisme s'associa a major prevalença de tendinopatia del maneguet i capsulitis adhesiva.",
+        "es": "Verificar control tiroideo: el hipotiroidismo se asocia a mayor prevalencia de tendinopatía del manguito y capsulitis adhesiva."
+      }
+    },
+    {
+      "trigger": "Sedentarismo / desacondicionamiento físico",
+      "action": {
+        "ca": "Evitar repòs absolut i cabestrell. Explicar L'Embolcall de la Funció de Scott Dye: caminar diàriament i mobilitzar el braç en plans còmodes expandeix la tolerància tissular.",
+        "es": "Evitar reposo absoluto y cabestrillo. Explicar el Envoltorio de la Función de Scott Dye: caminar a diario y movilizar el brazo en planos cómodos expande la tolerancia tisular."
+      }
+    },
+    {
+      "trigger": "Mala calidad del sueño / estrés elevado",
+      "action": {
+        "ca": "Higiene del son, regulació de l'estrès i posicionament nocturn: evitar dormir sobre l'espatlla afectada i col·locar un coixí de suport sota el braç per reduir despertars.",
+        "es": "Higiene del sueño, regulación del estrés y posicionamiento nocturno: evitar dormir sobre el hombro afecto y colocar una almohada de apoyo bajo el brazo para reducir despertares."
+      }
+    },
+    {
+      "trigger": "Trabajo repetitivo overhead (Kuijpers)",
+      "action": {
+        "ca": "Adaptació temporal sense repòs absolut: usar braç de palanca curt (colzes a prop del tronc), emprar un esglaó per evitar treball mantingut >90°, programar micropauses i entrenar resistència escapulohumeral.",
+        "es": "Adaptación temporal sin reposo absoluto: usar brazo de palanca corto (codos cerca del tronco), emplear un escalón para evitar trabajo mantenido >90°, programar micropausas y entrenar resistencia escapulohumeral."
+      }
+    },
+    {
+      "trigger": "TENDON_BIOLOGY",
+      "action": {
+        "ca": "Consells específics de tendó: espaiar sessions de força alta 48-72 hores (cicle de síntesi de col·lagen), mantenir constància mínima de 12 setmanes, explicar debilitat com a fre protector i evitar teràpies passives aïllades de baix valor (US, làser, punció seca aïllada, PRP/hialurònic).",
+        "es": "Consejos específicos de tendón: espaciar sesiones de fuerza alta 48-72 horas (ciclo de síntesis de colágeno), mantener constancia mínima de 12 semanas, explicar debilidad como freno protector y evitar terapias pasivas aisladas de bajo valor (US, láser, punción seca aislada, PRP/hialurónico)."
+      }
+    },
+    {
+      "trigger": "YELLOW_FLAGS",
+      "action": {
+        "ca": "Kinesiofòbia (TSK-11 ≥27), catastrofisme (PCS ≥30) o baixa autoeficàcia (PSEQ <20-30): aplicar Metàfora del Got, desactivar nocebo d'imatge ('arrugues internes'), explicar inhibició reflexa per dolor i iniciar amb exercicis recolzats en taula.",
+        "es": "Kinesiofobia (TSK-11 ≥27), catastrofismo (PCS ≥30) o baja autoeficacia (PSEQ <20-30): aplicar Metáfora del Vaso, desactivar nocebo de imagen ('arrugas internas'), explicar inhibición refleja por dolor e iniciar con ejercicios apoyados en mesa."
+      }
+    },
+    {
+      "trigger": "ORANGE_FLAGS",
+      "action": {
+        "ca": "Valorar estat d'ànim (PHQ-9/HADS), fomentar activitats gratificants progressives i valorar suport per RBEC a AP.",
+        "es": "Valorar estado de ánimo (PHQ-9/HADS), fomentar actividades gratificantes progresivas y valorar soporte por RBEC en AP."
+      }
+    },
+    {
+      "trigger": "BLUE_BLACK_FLAGS",
+      "action": {
+        "ca": "Evitar baixa laboral passiva prolongada; pla de retorn progressiu i, si existeix conflicte laboral actiu o litigi, derivar a circuit multidisciplinari (NO cirurgia).",
+        "es": "Evitar baja laboral pasiva prolongada; plan de retorno progresivo y, si existe conflicto laboral activo o litigio, derivar a circuito multidisciplinar (NO cirugía)."
+      }
+    },
+    {
+      "trigger": "CORTICOID_LIMIT",
+      "action": {
+        "ca": "Límit de seguretat assolit (≥2 infiltracions): evitar noves infiltracions de corticosteroides per risc de deteriorament de la síntesi de col·lagen tendinós.",
+        "es": "Límite de seguridad alcanzado (≥2 infiltraciones): evitar nuevas infiltraciones de corticosteroides por riesgo de deterioro de la síntesis de colágeno tendinoso."
+      }
+    },
+    {
+      "trigger": "SAFETY_NET",
+      "action": {
+        "ca": "Xarxa de seguretat (sempre visible en alta a AP): reconsultar de manera immediata si apareix febre/enrogiment articular, traumatisme nou amb pèrdua brusca d'elevació, formigueig/debilitat en mà o dolor toràcic atípic.",
+        "es": "Red de seguridad (siempre visible en alta a AP): reconsultar de inmediato si aparece fiebre/enrojecimiento articular, traumatismo nuevo con pérdida brusca de elevación, hormigueo/debilidad en mano o dolor torácico atípico."
+      }
+    }
+  ]
+}

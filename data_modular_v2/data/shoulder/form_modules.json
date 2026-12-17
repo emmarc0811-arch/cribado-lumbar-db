@@ -1,0 +1,1796 @@
+{
+  "clinical_modules": [
+    {
+      "module_id": "MOD_01_CONTEXTO_ALICIA",
+      "step_number": 1,
+      "title": {
+        "ca": "1. Context Clínic, Ocupació, Anamnesi (ALÍCIA + Body Chart) i Irritabilitat 24h",
+        "es": "1. Contexto Clínico, Ocupación, Anamnesis (ALÍCIA + Body Chart) e Irritabilidad"
+      },
+      "subtitle": {
+        "ca": "Dominància/costat, IT/treball overhead, ALÍCIA, Mapa Corporal EESS, guia 24h STAR-Shoulder i factors modificables",
+        "es": "Edad, lado/dominancia, trabajo repetitivo (Kuijpers), EVA, dolor nocturno, irritabilidad STAR-Shoulder y comorbilidades metabólicas"
+      },
+      "default_open": false,
+      "fields": [
+        {
+          "id": "age",
+          "label": {
+            "ca": "Edat (anys)",
+            "es": "Edad (años)"
+          },
+          "type": "number",
+          "triggers": [
+            {
+              "ca": "<40 (perfil inestabilitat glenohumeral; 10-35 típic)",
+              "es": "<40 (perfil inestabilidad glenohumeral; 10-35 típico)"
+            },
+            {
+              "ca": "35-75 (rang habitual SDRMR / subacromial)",
+              "es": "35-75 (rango habitual RCRSP / subacromial)"
+            },
+            {
+              "ca": "40-65 (rang típic capsulitis adhesiva / espatlla congelada)",
+              "es": "40-65 (rango típico capsulitis adhesiva / hombro congelado)"
+            },
+            {
+              "ca": ">50 (cribar polimiàlgia reumàtica i vigilància oncològica)",
+              "es": ">50 (cribar polimialgia reumática y vigilancia oncológica)"
+            },
+            {
+              "ca": ">60 (prevalença artrosi glenohumeral 32% -> valorar Rx si rigidesa)",
+              "es": ">60 (prevalencia artrosis glenohumeral 32% -> valorar Rx si rigidez)"
+            },
+            {
+              "ca": ">65 (ruptures asimptomàtiques freqüents en imatge)",
+              "es": ">65 (roturas asintomáticas frecuentes en imagen)"
+            },
+            {
+              "ca": ">75 (ruptures massives generalment no reparables)",
+              "es": ">75 (roturas masivas generalmente no reparables)"
+            }
+          ]
+        },
+        {
+          "id": "sex",
+          "label": {
+            "ca": "Sexe",
+            "es": "Sexo"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "mujer",
+              "key": "Mujer",
+              "ca": "Dona",
+              "es": "Mujer"
+            },
+            {
+              "id": "hombre",
+              "key": "Hombre",
+              "ca": "Home",
+              "es": "Hombre"
+            },
+            {
+              "id": "otro",
+              "key": "Otro",
+              "ca": "Altre",
+              "es": "Otro"
+            }
+          ]
+        },
+        {
+          "id": "dominant_hand",
+          "label": {
+            "ca": "Mà dominant",
+            "es": "Mano dominante"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "derecha",
+              "key": "Derecha",
+              "ca": "Dreta",
+              "es": "Derecha"
+            },
+            {
+              "id": "izquierda",
+              "key": "Izquierda",
+              "ca": "Esquerra",
+              "es": "Izquierda"
+            },
+            {
+              "id": "ambidiestra",
+              "key": "Ambidiestra",
+              "ca": "Ambidextra",
+              "es": "Ambidiestra"
+            }
+          ]
+        },
+        {
+          "id": "affected_side",
+          "label": {
+            "ca": "Espatlla afectada",
+            "es": "Hombro afectado"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "derecho",
+              "key": "Derecho",
+              "ca": "Dreta",
+              "es": "Derecho"
+            },
+            {
+              "id": "izquierdo",
+              "key": "Izquierdo",
+              "ca": "Esquerra",
+              "es": "Izquierdo"
+            },
+            {
+              "id": "bilateral",
+              "key": "Bilateral",
+              "ca": "Bilateral",
+              "es": "Bilateral"
+            }
+          ]
+        },
+        {
+          "id": "work_status",
+          "label": {
+            "ca": "Situació laboral / IT",
+            "es": "Situación laboral / IT"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "activo_sin_it",
+              "key": "Activo sin IT",
+              "ca": "Actiu sense IT",
+              "es": "Activo sin IT"
+            },
+            {
+              "id": "en_incapacidad_temporal_it_por_dolor_de_hombro",
+              "key": "En Incapacidad Temporal (IT) por dolor de hombro",
+              "ca": "En Incapacitat Temporal (IT) per dolor d'espatlla",
+              "es": "En Incapacidad Temporal (IT) por dolor de hombro"
+            },
+            {
+              "id": "susceptible_de_it_2_semanas_previstas",
+              "key": "Susceptible de IT (>2 semanas previstas)",
+              "ca": "Susceptible d'IT (>2 setmanes previstes)",
+              "es": "Susceptible de IT (>2 semanas previstas)"
+            },
+            {
+              "id": "jubilado_desempleado_estudiante",
+              "key": "Jubilado / Desempleado / Estudiante",
+              "ca": "Jubilat / Desocupat / Estudiant",
+              "es": "Jubilado / Desempleado / Estudiante"
+            }
+          ]
+        },
+        {
+          "id": "repetitive_overhead_work",
+          "label": {
+            "ca": "Treball repetitiu a nivell de l'espatlla o per sobre del cap (Criteri Kuijpers)",
+            "es": "Trabajo repetitivo a nivel del hombro o por encima de la cabeza (Criterio Kuijpers)"
+          },
+          "type": "boolean"
+        },
+        {
+          "id": "alicia_tiempo",
+          "label": {
+            "ca": "A - Temps d'evolució",
+            "es": "A - Tiempo de evolución"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "agudo_6_semanas",
+              "key": "Agudo (<6 semanas)",
+              "ca": "Agut (<6 setmanes)",
+              "es": "Agudo (<6 semanas)"
+            },
+            {
+              "id": "subagudo_6_12_semanas",
+              "key": "Subagudo (6-12 semanas)",
+              "ca": "Subagut (6-12 setmanes)",
+              "es": "Subagudo (6-12 semanas)"
+            },
+            {
+              "id": "cronico_12_semanas",
+              "key": "Crónico (>12 semanas)",
+              "ca": "Crònic (>12 setmanes)",
+              "es": "Crónico (>12 semanas)"
+            }
+          ]
+        },
+        {
+          "id": "alicia_inicio",
+          "label": {
+            "ca": "A - Mode d'inici / mecanisme",
+            "es": "A - Modo de inicio / mecanismo"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "insidioso_progresivo_sin_trauma_claro",
+              "key": "Insidioso / progresivo sin trauma claro",
+              "ca": "Insidiós / progressiu sense trauma clar",
+              "es": "Insidioso / progresivo sin trauma claro"
+            },
+            {
+              "id": "sobrecarga_reciente_o_gesto_repetitivo_overhead",
+              "key": "Sobrecarga reciente o gesto repetitivo overhead",
+              "ca": "Sobrecàrrega recent o gest repetitiu overhead",
+              "es": "Sobrecarga reciente o gesto repetitivo overhead"
+            },
+            {
+              "id": "traumatismo_agudo_caida_sobre_brazo_o_munon_del",
+              "key": "Traumatismo agudo / caída sobre brazo o muñón del hombro",
+              "ca": "Traumatisme agut / caiguda sobre braç o monyó de l'espatlla",
+              "es": "Traumatismo agudo / caída sobre brazo o muñón del hombro"
+            },
+            {
+              "id": "post_inmovilizacion_o_post_cirugia",
+              "key": "Post-inmovilización o post-cirugía",
+              "ca": "Postimmobilització o postcirurgia",
+              "es": "Post-inmovilización o post-cirugía"
+            }
+          ]
+        },
+        {
+          "id": "alicia_localizacion",
+          "label": {
+            "ca": "L - Localització del dolor (inclou desplegable Mapa Corporal)",
+            "es": "L - Localización del dolor (incluye desplegable Body Chart)"
+          },
+          "type": "multiselect",
+          "has_body_chart_dropdown": true,
+          "options": [
+            {
+              "id": "region_anterolateral_deltoidea_proximal_patron_c",
+              "key": "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)",
+              "ca": "Regió anterolateral / deltoïdal proximal (patró clàssic SDRMR)",
+              "es": "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)"
+            },
+            {
+              "id": "articulacion_acromioclavicular_cima_del_hombro_p",
+              "key": "Articulación acromioclavicular (cima del hombro, puntual)",
+              "ca": "Articulació acromioclavicular (cim de l'espatlla, puntual)",
+              "es": "Articulación acromioclavicular (cima del hombro, puntual)"
+            },
+            {
+              "id": "cara_anterior_corredera_bicipital",
+              "key": "Cara anterior / corredera bicipital",
+              "ca": "Cara anterior / corredora bicipital",
+              "es": "Cara anterior / corredera bicipital"
+            },
+            {
+              "id": "dolor_profundo_articular_axilar_difuso",
+              "key": "Dolor profundo articular / axilar difuso",
+              "ca": "Dolor profund articular / axil·lar difús",
+              "es": "Dolor profundo articular / axilar difuso"
+            },
+            {
+              "id": "region_escapular_dorsal_trapecio_superior",
+              "key": "Región escapular dorsal / trapecio superior",
+              "ca": "Regió escapular dorsal / trapezi superior",
+              "es": "Región escapular dorsal / trapecio superior"
+            },
+            {
+              "id": "irradiado_distal_al_codo_antebrazo_mano_alerta_c",
+              "key": "Irradiado distal al codo / antebrazo / mano (alerta cervical)",
+              "ca": "Irradiat distal al colze / avantbraç / mà (alerta cervical)",
+              "es": "Irradiado distal al codo / antebrazo / mano (alerta cervical)"
+            }
+          ]
+        },
+        {
+          "id": "alicia_eva",
+          "label": {
+            "ca": "I - Intensitat de dolor actual / pitjor 24h (NPRS / EVA 0-10)",
+            "es": "I - Intensidad de dolor actual / peor 24h (NPRS / EVA 0-10)"
+          },
+          "type": "slider",
+          "min": 0,
+          "max": 10
+        },
+        {
+          "id": "night_rest_pain",
+          "label": {
+            "ca": "Comportament nocturn i en repòs (clau STAR-Shoulder)",
+            "es": "Comportamiento nocturno y en reposo (clave STAR-Shoulder)"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "sin_dolor_en_reposo_ni_nocturno",
+              "key": "Sin dolor en reposo ni nocturno",
+              "ca": "Sense dolor en repòs ni nocturn",
+              "es": "Sin dolor en reposo ni nocturno"
+            },
+            {
+              "id": "dolor_nocturno_intermitente_al_apoyarse_sobre_el",
+              "key": "Dolor nocturno intermitente al apoyarse sobre el lado afecto",
+              "ca": "Dolor nocturn intermitent en recolzar-se sobre el costat afectat",
+              "es": "Dolor nocturno intermitente al apoyarse sobre el lado afecto"
+            },
+            {
+              "id": "dolor_nocturno_y_en_reposo_constante_despierta_c",
+              "key": "Dolor nocturno y en reposo constante / despierta cada noche",
+              "ca": "Dolor nocturn i en repòs constant / desperta cada nit",
+              "es": "Dolor nocturno y en reposo constante / despierta cada noche"
+            }
+          ]
+        },
+        {
+          "id": "alicia_agravantes",
+          "label": {
+            "ca": "A - Agreujants",
+            "es": "A - Agravantes"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "actividades_por_encima_de_la_cabeza_overhead_alc",
+              "key": "Actividades por encima de la cabeza (overhead) / alcanzar estantes",
+              "ca": "Activitats per sobre del cap (overhead) / agafar prestatges",
+              "es": "Actividades por encima de la cabeza (overhead) / alcanzar estantes"
+            },
+            {
+              "id": "vestirse_abrocharse_detras_de_la_espalda_o_aseo",
+              "key": "Vestirse, abrocharse detrás de la espalda o aseo personal",
+              "ca": "Vestir-se, cordar-se darrere l'esquena o higiene personal",
+              "es": "Vestirse, abrocharse detrás de la espalda o aseo personal"
+            },
+            {
+              "id": "dormir_sobre_el_hombro_afectado",
+              "key": "Dormir sobre el hombro afectado",
+              "ca": "Dormir sobre l'espatlla afectada",
+              "es": "Dormir sobre el hombro afectado"
+            },
+            {
+              "id": "empuje_traccion_o_llevar_cargas_mochila",
+              "key": "Empuje, tracción o llevar cargas / mochila",
+              "ca": "Empenta, tracció o portar càrregues / motxilla",
+              "es": "Empuje, tracción o llevar cargas / mochila"
+            },
+            {
+              "id": "movimientos_del_cuello_alerta_origen_cervical",
+              "key": "Movimientos del cuello (alerta origen cervical)",
+              "ca": "Moviments del coll (alerta origen cervical)",
+              "es": "Movimientos del cuello (alerta origen cervical)"
+            },
+            {
+              "id": "sensacion_de_que_el_hombro_se_sale_aprehension_e",
+              "key": "Sensación de que el hombro se sale / aprehensión en deporte",
+              "ca": "Sensació que l'espatlla surt de lloc / aprehensió en esport",
+              "es": "Sensación de que el hombro se sale / aprehensión en deporte"
+            }
+          ]
+        },
+        {
+          "id": "modifiable_risk_factors",
+          "label": {
+            "ca": "Comorbiditats metabòliques i factors modificables",
+            "es": "Comorbilidades metabólicas y factores modificables"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "diabetes_mellitus_glicacion_colageno_riesgo_caps",
+              "key": "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)",
+              "ca": "Diabetis mellitus (glicació col·lagen / risc capsulitis i tendinopatia)",
+              "es": "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)"
+            },
+            {
+              "id": "patologia_tiroidea_hipotiroidismo",
+              "key": "Patología tiroidea (hipotiroidismo)",
+              "ca": "Patologia tiroïdal (hipotiroïdisme)",
+              "es": "Patología tiroidea (hipotiroidismo)"
+            },
+            {
+              "id": "dislipidemia_sindrome_metabolico",
+              "key": "Dislipidemia / Síndrome metabólico",
+              "ca": "Dislipèmia / Síndrome metabòlica",
+              "es": "Dislipidemia / Síndrome metabólico"
+            },
+            {
+              "id": "sobrepeso_obesidad_imc_elevado",
+              "key": "Sobrepeso / Obesidad (IMC elevado)",
+              "ca": "Sobrepès / Obesitat (IMC elevat)",
+              "es": "Sobrepeso / Obesidad (IMC elevado)"
+            },
+            {
+              "id": "tabaquismo",
+              "key": "Tabaquismo",
+              "ca": "Tabaquisme",
+              "es": "Tabaquismo"
+            },
+            {
+              "id": "sedentarismo_desacondicionamiento_fisico",
+              "key": "Sedentarismo / desacondicionamiento físico",
+              "ca": "Sedentarisme / descondicionament físic",
+              "es": "Sedentarismo / desacondicionamiento físico"
+            },
+            {
+              "id": "mala_calidad_del_sueno_estres_elevado",
+              "key": "Mala calidad del sueño / estrés elevado",
+              "ca": "Mala qualitat del son / estrès elevat",
+              "es": "Mala calidad del sueño / estrés elevado"
+            },
+            {
+              "id": "afectacion_de_otras_articulaciones_enfermedad_re",
+              "key": "Afectación de otras articulaciones / enfermedad reumática",
+              "ca": "Afectació d'altres articulacions / malaltia reumàtica",
+              "es": "Afectación de otras articulaciones / enfermedad reumática"
+            },
+            {
+              "id": "infiltraciones_previas_de_corticoides_2_infiltra",
+              "key": "Infiltraciones previas de corticoides (≥2 infiltraciones)",
+              "ca": "Infiltracions prèvies de corticoides (≥2 infiltracions)",
+              "es": "Infiltraciones previas de corticoides (≥2 infiltraciones)"
+            }
+          ]
+        }
+      ],
+      "behavior_24h_guide": [
+        {
+          "tier": "ALTA",
+          "label": {
+            "ca": "Irritabilitat Alta (Semàfor Vermell · Protecció Relativa)",
+            "es": "Irritabilidad Alta (Semáforo Rojo · Protección Relativa)"
+          },
+          "pain_pattern": {
+            "ca": "EVA ≥ 7/10, dolor constant en repòs o nocturn que desperta cada nit i impedeix estirar-se sobre el costat afecte.",
+            "es": "EVA ≥ 7/10, dolor constante en reposo o nocturno que despierta cada noche e impide tumbarse sobre el lado afecto."
+          },
+          "rom_behavior": {
+            "ca": "Dolor abans del final del rang; AROM clarament inferior a PROM per dolor o inhibició protectora.",
+            "es": "Dolor antes del final del rango; AROM claramente inferior a PROM por dolor o inhibición protectora."
+          },
+          "clinical_meaning": {
+            "ca": "Prioritzar modulació del dolor, descàrrega relativa (sense cabestrell), lliscament sobre taula i isomètrics suaus sense provocar brots nocturns.",
+            "es": "Priorizar modulación del dolor, descarga relativa (sin cabestrillo), deslizamiento sobre mesa e isométricos suaves sin provocar brotes nocturnos."
+          }
+        },
+        {
+          "tier": "MODERADA",
+          "label": {
+            "ca": "Irritabilitat Moderada (Semàfor Groc · Càrrega Gradual)",
+            "es": "Irritabilidad Moderada (Semáforo Amarillo · Carga Gradual)"
+          },
+          "pain_pattern": {
+            "ca": "EVA 4–6/10, dolor nocturn intermitent només en recolzar-s’hi, cedeix en <24–48h després de l’activitat.",
+            "es": "EVA 4–6/10, dolor nocturno intermitente solo al apoyarse encima, cede en <24–48h tras la actividad."
+          },
+          "rom_behavior": {
+            "ca": "AROM ≈ PROM amb dolor al final del rang o arc dolorós 60°–120°.",
+            "es": "AROM ≈ PROM con dolor al final del rango o arco doloroso 60°–120°."
+          },
+          "clinical_meaning": {
+            "ca": "Iniciar enfortiment progressiu del maneguet i escàpula en Zona Verd/Groga (0–5/10), espaiant càrregues altes 48–72h.",
+            "es": "Iniciar fortalecimiento progresivo del manguito y escápula en Zona Verde/Amarilla (0–5/10), espaciando cargas altas 48–72h."
+          }
+        },
+        {
+          "tier": "BAJA",
+          "label": {
+            "ca": "Irritabilitat Baixa (Semàfor Verd · Enfortiment i Retorn)",
+            "es": "Irritabilidad Baja (Semáforo Verde · Fortalecimiento y Retorno)"
+          },
+          "pain_pattern": {
+            "ca": "EVA ≤ 3/10, sense dolor en repòs ni nocturn; només molèstia amb càrregues altes o gestos repetitius overhead.",
+            "es": "EVA ≤ 3/10, sin dolor en reposo ni nocturno; solo molestia con cargas altas o gestos repetitivos overhead."
+          },
+          "rom_behavior": {
+            "ca": "AROM = PROM complet i gairebé indolor.",
+            "es": "AROM = PROM completo y casi indoloro."
+          },
+          "clinical_meaning": {
+            "ca": "Sobrecàrrega progressiva d’alta càrrega controlada (RPE 7–8), elevació overhead i retorn laboral/esportiu.",
+            "es": "Sobrecarga progresiva de alta carga controlada (RPE 7–8), elevación overhead y retorno laboral/deportivo."
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_02_BANDERAS_ROJAS",
+      "step_number": 2,
+      "title": {
+        "ca": "2. Porta de Seguretat: Banderes Vermelles d'Espatlla",
+        "es": "2. Puerta de Seguridad: Banderas Rojas de Hombro"
+      },
+      "subtitle": {
+        "ca": "Cribratge obligatori: Emergència Urgent (mateix dia) o Via Ràpida Oncologia / COT",
+        "es": "Rotura traumática aguda, fractura/luxación, infección, tumor y origen cardiopulmonar/visceral"
+      },
+      "default_open": false,
+      "groups": [
+        {
+          "id": "RF_TRAUMA_CUFF_TENDON",
+          "label": {
+            "ca": "Traumatisme Agut / Ruptura Tendinosa Aguda (COT Prioritària ≤ 1 setmana)",
+            "es": "Sospecha de Rotura Aguda Traumática de Manguito / Pectoral / Bíceps Distal (Vía Rápida COT ≤1 sem)"
+          },
+          "items": [
+            {
+              "id": "rf_sh_acute_tear",
+              "label": {
+                "ca": "Traumatisme agut amb pèrdua sobtada d’abducció/força o luxació en >40 anys amb feblesa de rotació externa",
+                "es": "Traumatismo agudo con dolor severo y pérdida súbita de abducción/fuerza (especialmente <65 años o tras luxación en >40 años con debilidad RE)"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_pec_biceps",
+              "label": {
+                "ca": "Ruptura aguda de pectoral major (pèrdua plec axil·lar + equimosi) o bíceps distal al colze (Nota: la ruptura proximal del bíceps / Signe de Popeye és conservadora)",
+                "es": "Sospecha rotura aguda de pectoral mayor (pérdida pliegue axilar + equimosis) o bíceps distal en codo (Nota: rotura proximal / Popeye = conservadora)"
+              },
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_FRACTURA_LUXACION",
+          "label": {
+            "ca": "Luxació No Reduïda o Emergència Vascular/Traqueal (Urgències mateix dia)",
+            "es": "Fractura o Luxación No Reducida (Urgencias Hospitalarias mismo día)"
+          },
+          "items": [
+            {
+              "id": "rf_sh_dislocation",
+              "label": {
+                "ca": "Traumatisme, crisi epilèptica o descàrrega elèctrica amb deformitat/contorn anormal i pèrdua total de rotació",
+                "es": "Traumatismo, crisis epiléptica o descarga eléctrica con deformidad/contorno anormal y pérdida total de rotación"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_sc_posterior",
+              "label": {
+                "ca": "Luxació esternoclavicular posterior amb dispnea, disfàgia o compromís vascular",
+                "es": "Trauma esternoclavicular posterior con disnea, disfagia o compromiso vascular"
+              },
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_INFECCION",
+          "label": {
+            "ca": "Infecció / Artritis Sèptica (Urgències mateix dia)",
+            "es": "Sospecha de Infección / Artritis Séptica (Urgencias <24h)"
+          },
+          "items": [
+            {
+              "id": "rf_sh_infection",
+              "label": {
+                "ca": "Pell eritematosa/calenta, tumefacció articular aguda, febre (>38°C) o malestar sistèmic",
+                "es": "Piel eritematosa/caliente, tumefacción articular aguda, fiebre (>38°C) o malestar sistémico"
+              },
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_TUMOR",
+          "label": {
+            "ca": "Sospita Oncològica (Via Ràpida Oncologia ≤ 2 setmanes)",
+            "es": "Sospecha Oncológica / Tumoral (Vía rápida <1-2 semanas)"
+          },
+          "items": [
+            {
+              "id": "rf_sh_mass",
+              "label": {
+                "ca": "Massa o tumefacció òssia/parts toves inexplicable a la cintura escapular",
+                "es": "Masa o tumefacción ósea/partes blandas inexplicable en cintura escapular"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_cancer_hx",
+              "label": {
+                "ca": "Antecedent de càncer, pèrdua de pes inexplicable o dolor nocturn no mecànic constant",
+                "es": "Antecedente de neoplasia, pérdida de peso inexplicable o dolor nocturno no mecánico constante que no cede con postura"
+              },
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_CARDIO_VASC_SYS",
+          "label": {
+            "ca": "Urgència Cardiopulmonar o Reumatològica Crítica (Urgències mateix dia)",
+            "es": "Origen Cardiopulmonar, Vascular o Arteritis de Células Gigantes (Urgencias mismo día)"
+          },
+          "items": [
+            {
+              "id": "rf_sh_cardio",
+              "label": {
+                "ca": "Dolor toràcic/espatlla esquerra atípic amb dispnea, sudoració o relació amb esforç cardíac/pulmonar",
+                "es": "Dolor torácico/hombro izquierdo atípico con disnea, sudoración o relación con esfuerzo cardíaco/pulmonar"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_sh_gca",
+              "label": {
+                "ca": "Sospita ACG (>50 anys): cefalea temporal nova, claudicació mandibular o alteració visual",
+                "es": "Rigidez bilateral >50 años con cefalea temporal, claudicación mandibular o alteración visual (sospecha ACG)"
+              },
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_03_CRIBADO_CERVICAL_ROM_FUERZA",
+      "step_number": 3,
+      "title": {
+        "ca": "3. Cribratge Cervical, Mobilitat Activa/Passiva (ROM), Escàpula i Força",
+        "es": "3. Cribado Cervical, Movilidad Activa/Pasiva (ROM), Escápula y Fuerza"
+      },
+      "subtitle": {
+        "ca": "Diferenciació Coll vs. Espatlla, Rotació Externa Passiva (discriminador clau), antepulsió >100°/<100°, escàpula (<1 min) i força HHD",
+        "es": "Diferenciación Cuello vs. Hombro, Rotación Externa Pasiva (discriminador clave), antepulsión >100°/<100°, escápula (<1 min) y fuerza HHD"
+      },
+      "default_open": false,
+      "cervical_screen": {
+        "title": {
+          "ca": "Pas 1 · Cribratge de Columna Cervical (Coll vs. Espatlla)",
+          "es": "Paso 1 · Cribado de Columna Cervical (¿Cuello u Hombro?)"
+        },
+        "items": [
+          {
+            "id": "cerv_reproduces_pain",
+            "label": {
+              "ca": "El moviment actiu cervical reprodueix el dolor principal de l'espatlla",
+              "es": "El movimiento activo cervical reproduce el dolor principal del hombro"
+            }
+          },
+          {
+            "id": "cerv_distal_elbow",
+            "label": {
+              "ca": "Dolor irradiat distal al colze amb parestèsies / formigueig a avantbraç o mà",
+              "es": "Dolor irradiado distal al codo con parestesias / hormigueo en antebrazo o mano"
+            }
+          },
+          {
+            "id": "cerv_spurling_neuro",
+            "label": {
+              "ca": "Test de Spurling positiu o dèficit neurològic (miotoma/dermatoma/ROT C5-T1)",
+              "es": "Test de Spurling positivo, Wainner ≥3/4 o déficit neurológico (miotoma/dermatoma/ROT C5-T1)"
+            }
+          }
+        ],
+        "rule": {
+          "ca": "Si el dolor es reprodueix amb el coll o existeix radiculopatia cervical -> seguir la via clínica de columna cervical.",
+          "es": "Si el dolor se reproduce con el cuello o existe radiculopatía cervical -> seguir la vía clínica de columna cervical."
+        }
+      },
+      "rom_and_passive_er": {
+        "title": {
+          "ca": "Pas 2 · Rang de Moviment Bilateral (AROM vs. PROM) i Rotació Externa Passiva",
+          "es": "Paso 2 · Rango de Movimiento Bilateral (AROM vs. PROM) y Rotación Externa Pasiva"
+        },
+        "fields": [
+          {
+            "id": "rom_flexion_active",
+            "label": {
+              "ca": "Flexió anterior / Antepulsió activa (tall protocol AP-AE: 100°)",
+              "es": "Flexión anterior / Antepulsión activa (corte protocolo AP-AE: 100°)"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "completa_indolora_170_180",
+                "key": "Completa indolora (~170-180°)",
+                "ca": "Completa indolora (~170-180°)",
+                "es": "Completa indolora (~170-180°)"
+              },
+              {
+                "id": "completa_con_dolor_arco_doloroso_100",
+                "key": "Completa con dolor / arco doloroso (>100°)",
+                "ca": "Completa amb dolor / arc dolorós (>100°)",
+                "es": "Completa con dolor / arco doloroso (>100°)"
+              },
+              {
+                "id": "limitada_por_dolor_100_140",
+                "key": "Limitada por dolor (100°-140°)",
+                "ca": "Limitada per dolor (100°-140°)",
+                "es": "Limitada por dolor (100°-140°)"
+              },
+              {
+                "id": "severamente_limitada_100",
+                "key": "Severamente limitada (<100°)",
+                "ca": "Severament limitada (<100°)",
+                "es": "Severamente limitada (<100°)"
+              }
+            ]
+          },
+          {
+            "id": "rom_abduction_active",
+            "label": {
+              "ca": "Abducció / Escapció activa",
+              "es": "Abducción / Escapción activa"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "completa_indolora",
+                "key": "Completa indolora",
+                "ca": "Completa indolora",
+                "es": "Completa indolora"
+              },
+              {
+                "id": "arco_doloroso_60_120",
+                "key": "Arco doloroso 60°-120°",
+                "ca": "Arc dolorós 60°-120°",
+                "es": "Arco doloroso 60°-120°"
+              },
+              {
+                "id": "arco_doloroso_alto_160_180_ac",
+                "key": "Arco doloroso alto 160°-180° (AC)",
+                "ca": "Arc dolorós alt 160°-180° (AC)",
+                "es": "Arco doloroso alto 160°-180° (AC)"
+              },
+              {
+                "id": "limitada_90",
+                "key": "Limitada <90°",
+                "ca": "Limitada <90°",
+                "es": "Limitada <90°"
+              }
+            ]
+          },
+          {
+            "id": "rom_passive_er",
+            "label": {
+              "ca": "Rotació Externa Passiva (0° ABD) — DISCRIMINADOR CLAU",
+              "es": "Rotación Externa PASIVA (0° ABD) — DISCRIMINADOR CLAVE"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "conservada_y_simetrica_descarta_capsulitis_artro",
+                "key": "Conservada y simétrica (descarta capsulitis/artrosis)",
+                "ca": "Conservada i simètrica (descarta capsulitis/artrosi)",
+                "es": "Conservada y simétrica (descarta capsulitis/artrosis)"
+              },
+              {
+                "id": "limitacion_leve_50_respecto_contralateral",
+                "key": "Limitación leve (<50% respecto contralateral)",
+                "ca": "Limitació lleu (<50% respecte contralateral)",
+                "es": "Limitación leve (<50% respecto contralateral)"
+              },
+              {
+                "id": "restriccion_marcada_50_orienta_a_capsulitis_adhe",
+                "key": "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)",
+                "ca": "Restricció marcada ≥50% (orienta a Capsulitis adhesiva o Artrosi glenohumeral)",
+                "es": "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)"
+              }
+            ]
+          },
+          {
+            "id": "rom_arom_vs_prom",
+            "label": {
+              "ca": "Relació AROM vs. PROM (Irritabilitat STAR-Shoulder)",
+              "es": "Relación AROM vs. PROM (Irritabilidad STAR-Shoulder)"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "arom_prom_completo_baja_irritabilidad",
+                "key": "AROM = PROM completo (Baja irritabilidad)",
+                "ca": "AROM = PROM complet (Baixa irritabilitat)",
+                "es": "AROM = PROM completo (Baja irritabilidad)"
+              },
+              {
+                "id": "arom_prom_con_dolor_solo_al_final_del_rango_mode",
+                "key": "AROM ≈ PROM con dolor solo al final del rango (Moderada)",
+                "ca": "AROM ≈ PROM amb dolor només al final del rang (Moderada)",
+                "es": "AROM ≈ PROM con dolor solo al final del rango (Moderada)"
+              },
+              {
+                "id": "arom_significativamente_menor_que_prom_dolor_ant",
+                "key": "AROM significativamente menor que PROM / dolor antes del fin de rango (Alta)",
+                "ca": "AROM significativament menor que PROM / dolor abans del fi de rang (Alta)",
+                "es": "AROM significativamente menor que PROM / dolor antes del fin de rango (Alta)"
+              }
+            ]
+          },
+          {
+            "id": "rom_ir_vertebral",
+            "label": {
+              "ca": "Rotació interna funcional (nivell vertebral amb polze / mà-esquena)",
+              "es": "Rotación interna funcional (nivel vertebral con pulgar / mano-espalda)"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "simetrica_t7_t10",
+                "key": "Simétrica (T7-T10)",
+                "ca": "Simètrica (T7-T10)",
+                "es": "Simétrica (T7-T10)"
+              },
+              {
+                "id": "limitada_moderada_l1_l5",
+                "key": "Limitada moderada (L1-L5)",
+                "ca": "Limitada moderada (L1-L5)",
+                "es": "Limitada moderada (L1-L5)"
+              },
+              {
+                "id": "muy_limitada_gluteo_trocanter",
+                "key": "Muy limitada (glúteo / trocánter)",
+                "ca": "Molt limitada (gluti / trocànter)",
+                "es": "Muy limitada (glúteo / trocánter)"
+              }
+            ]
+          }
+        ]
+      },
+      "scapula_and_strength": {
+        "title": {
+          "ca": "Pas 3 · Valoració Escapular (<1 min) i Força (HHD / MRC)",
+          "es": "Paso 3 · Valoración Escapular (<1 min) y Fuerza (HHD / MRC)"
+        },
+        "items": [
+          {
+            "id": "scap_dyskinesis",
+            "label": {
+              "ca": "Discinèsia escapular visible o alteració del ritme escapulohumeral",
+              "es": "Discinesia escapular visible o alteración del ritmo escapulohumeral"
+            }
+          },
+          {
+            "id": "scap_sat_positive",
+            "label": {
+              "ca": "Scapular Assistance Test (SAT) o Retraction Test (SRT) positiu (millora dolor/força en assistir escàpula)",
+              "es": "Scapular Assistance Test (SAT) o Retraction Test (SRT) positivo (mejora dolor/fuerza al asistir escápula)"
+            }
+          },
+          {
+            "id": "strength_abd_deficit",
+            "label": {
+              "ca": "Dèficit de força o dolor en Abducció resistida (HHD / MRC <5/5)",
+              "es": "Déficit de fuerza o dolor en Abducción resistida (HHD / MRC <5/5)"
+            }
+          },
+          {
+            "id": "strength_er_deficit",
+            "label": {
+              "ca": "Dèficit de força o dolor en Rotació Externa resistida a 0° (HHD / MRC <5/5)",
+              "es": "Déficit de fuerza o dolor en Rotación Externa resistida a 0° (HHD / MRC <5/5)"
+            }
+          }
+        ],
+        "hhd_note": {
+          "ca": "La dinamometria manual estabilitzada amb cinxa (Belt-Stabilized HHD) ofereix una fiabilitat excel·lent (ICC 0.91-0.99); cal recordar que el dolor agut produeix inhibició neurofisiològica de la força.",
+          "es": "La dinamometría manual estabilizada con cincha (Belt-Stabilized HHD) ofrece excelente fiabilidad (ICC 0.91-0.99); recordar que el dolor agudo produce inhibición neurofisiológica refleja de la fuerza."
+        }
+      }
+    },
+    {
+      "module_id": "MOD_04_CLUSTERS_Y_DIFERENCIAL",
+      "step_number": 4,
+      "title": {
+        "ca": "4. Clústers Diagnòstics Especials i Diagnòstic Diferencial Estructurat",
+        "es": "4. Clusters Diagnósticos Especiales y Diagnóstico Diferencial Estructurado"
+      },
+      "subtitle": {
+        "ca": "Clúster de Michener (SDRMR), Clúster de Park + Lag Signs (ruptura completa), Subescapular, AC/Bíceps/SLAP, Inestabilitat i Rigidesa/Sistèmic",
+        "es": "Michener (RCRSP), Park (Rotura completa), Subescapular, Capsulitis/Artrosis, AC, Bíceps/SLAP, Inestabilidad y Polimialgia"
+      },
+      "default_open": false,
+      "clusters": [
+        {
+          "cluster_id": "CLUSTER_MICHENER",
+          "title": {
+            "ca": "A. Clúster de Michener et al. (2009) — Dolor Subacromial / SDRMR (RCRSP)",
+            "es": "A. Clúster de Michener et al. (2009) — Dolor Subacromial / RCRSP"
+          },
+          "cutoff": {
+            "ca": "≥3/5 positius confirma SDRMR (+LR 2.93). Hawkins i Neer junts negatius ajuden a descartar-lo (SnNout).",
+            "es": "≥ 3 de 5 pruebas positivas confirma RCRSP (Sn 75%, Sp 74%, +LR 2.93; <3/5 -LR 0.34). Hawkins/Neer negativos descartan (SnNout)."
+          },
+          "items": [
+            {
+              "id": "mich_hawkins",
+              "label": {
+                "ca": "Test de Hawkins-Kennedy positiu",
+                "es": "Test de Hawkins-Kennedy positivo"
+              }
+            },
+            {
+              "id": "mich_neer",
+              "label": {
+                "ca": "Signe de Neer positiu",
+                "es": "Signo de Neer positivo"
+              }
+            },
+            {
+              "id": "mich_painful_arc",
+              "label": {
+                "ca": "Arc Dolorós (60° - 120°) positiu (SpPin)",
+                "es": "Arco Doloroso (60° - 120°) positivo (SpPin)"
+              }
+            },
+            {
+              "id": "mich_jobe",
+              "label": {
+                "ca": "Test de Jobe (Empty Can / Full Can) positiu",
+                "es": "Test de Jobe (Empty Can / Full Can) positivo"
+              }
+            },
+            {
+              "id": "mich_er_resisted",
+              "label": {
+                "ca": "Dolor/debilitat en Rotació Externa resistida",
+                "es": "Dolor/debilidad en Rotación Externa resistida"
+              }
+            }
+          ]
+        },
+        {
+          "cluster_id": "CLUSTER_PARK",
+          "title": {
+            "ca": "B. Clúster de Park et al. (2005) i Lag Signs — Ruptura de Gruix Complet",
+            "es": "B. Clúster de Park et al. (2005) y Lag Signs — Rotura de Espesor Completo"
+          },
+          "cutoff": {
+            "ca": "3/3 positius a Park -> +LR 15.57 (91% probabilitat post-test de ruptura completa). Drop-arm o ERLS positiu justifica valorar imatge.",
+            "es": "3/3 positivos en Park -> +LR 15.57 (91% probabilidad post-test de rotura completa). Drop-arm o ERLS positivo justifica valorar imagen."
+          },
+          "items": [
+            {
+              "id": "park_painful_arc",
+              "label": {
+                "ca": "Arc dolorós positiu",
+                "es": "Arco doloroso positivo"
+              }
+            },
+            {
+              "id": "park_drop_arm",
+              "label": {
+                "ca": "Signe de caiguda del braç (Drop-Arm Test) positiu (Sp 88-98%)",
+                "es": "Signo de caída del brazo (Drop-Arm Test) positivo (Sp 88-98%)"
+              }
+            },
+            {
+              "id": "park_er_weakness",
+              "label": {
+                "ca": "Debilitat en Rotació Externa resistida amb braç al costat (Sp 87%)",
+                "es": "Debilidad en Rotación Externa resistida con brazo al costado (Sp 87%)"
+              }
+            },
+            {
+              "id": "lag_erls",
+              "label": {
+                "ca": "External Rotation Lag Sign (ERLS) o Hornblower positiu",
+                "es": "External Rotation Lag Sign (ERLS) o Hornblower positivo"
+              }
+            }
+          ]
+        },
+        {
+          "cluster_id": "CLUSTER_SUBESCAPULAR",
+          "title": "C. Clúster del Subescapular",
+          "items": [
+            {
+              "id": "sub_liftoff",
+              "label": {
+                "ca": "Lift-Off Test (enlairament) positiu",
+                "es": "Lift-Off Test (despegue) positivo"
+              }
+            },
+            {
+              "id": "sub_belly_bear",
+              "label": {
+                "ca": "Belly-Press / Bear-Hug o Rotació Interna resistida positiva",
+                "es": "Belly-Press / Bear-Hug o Rotación Interna resistida positiva"
+              }
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_AC_BICEPS_SLAP",
+          "title": {
+            "ca": "D. Articulació Acromioclavicular (AC), Bíceps (Rosas) i SLAP",
+            "es": "D. Articulación Acromioclavicular (AC), Bíceps (Rosas) y SLAP"
+          },
+          "items": [
+            {
+              "id": "ac_palpation",
+              "label": {
+                "ca": "Dolor selectiu a la palpació de l'articulació AC",
+                "es": "Dolor selectivo a la palpación de la articulación AC"
+              }
+            },
+            {
+              "id": "ac_cross_arm",
+              "label": {
+                "ca": "Cross-Arm Adduction Test (Adducció horitzontal) positiu (+LR 3.67) / Paxinos +",
+                "es": "Cross-Arm Adduction Test (Aducción horizontal) positivo (+LR 3.67) / Paxinos +"
+              }
+            },
+            {
+              "id": "biceps_rosas",
+              "label": {
+                "ca": "Clúster Bíceps (Uppercut + dolor corredora bicipital; o Speed / Yergason +)",
+                "es": "Clúster Bíceps (Uppercut + dolor corredera bicipital; o Speed / Yergason +)"
+              }
+            },
+            {
+              "id": "slap_obrien",
+              "label": {
+                "ca": "Test d'O'Brien (dolor profund) + Anterior Slide Test positius (sospita SLAP)",
+                "es": "Test de O'Brien (dolor profundo) + Anterior Slide Test positivos (sospecha SLAP)"
+              }
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_INESTABILIDAD",
+          "title": {
+            "ca": "E. Inestabilitat Glenohumeral (10-35/40 anys) i Hiperlaxitud",
+            "es": "E. Inestabilidad Glenohumeral (10-35/40 años) e Hiperlaxitud"
+          },
+          "cutoff": {
+            "ca": "Aprehensió + Recol·locació anterior: Sp 96-99%, +LR >10. Jerk + Kim combinats: Sn 97% per a inestabilitat posterior.",
+            "es": "Aprehensión + Recolocación anterior: Sp 96-99%, +LR >10. Jerk + Kim combinados: Sn 97% para inestabilidad posterior."
+          },
+          "items": [
+            {
+              "id": "inst_apprehension_reloc",
+              "label": {
+                "ca": "Parell Aprehensió Anterior + Recol·locació positiu (aprehensió, no només dolor)",
+                "es": "Par Aprehensión Anterior + Recolocación positivo (aprehensión, no solo dolor)"
+              }
+            },
+            {
+              "id": "inst_posterior_jerk_kim",
+              "label": {
+                "ca": "Inestabilitat posterior: Jerk Test i/o Kim Test positius",
+                "es": "Inestabilidad posterior: Jerk Test y/o Kim Test positivos"
+              }
+            },
+            {
+              "id": "inst_sulcus_beighton",
+              "label": {
+                "ca": "Hiperlaxitud (Beighton ≥4-5/9 o Sulcus Sign >2 cm) — perfil atraumàtic",
+                "es": "Hiperlaxitud (Beighton ≥4-5/9 o Sulcus Sign >2 cm) — perfil atraumático"
+              }
+            },
+            {
+              "id": "inst_traumatic_hx",
+              "label": {
+                "ca": "Antecedent de luxació traumàtica, visites repetides a Urgències o subluxació persistent",
+                "es": "Antecedente de luxación traumática, visitas repetidas a Urgencias o subluxación persistente"
+              }
+            }
+          ]
+        },
+        {
+          "cluster_id": "DIF_RIGIDEZ_SISTEMICO",
+          "title": {
+            "ca": "F. Capsulitis Adhesiva, Artrosi GH i Sospita Reumatològica / Neurològica",
+            "es": "F. Capsulitis Adhesiva, Artrosis GH y Sospecha Reumatológica / Neurológica"
+          },
+          "items": [
+            {
+              "id": "dif_capsulitis",
+              "label": {
+                "ca": "Patró capsular (RE > ABD > RI passives reduïdes ≥50%) + dolor coracoïdal (40-65 anys)",
+                "es": "Patrón capsular (RE > ABD > RI pasivas reducidas ≥50%) + dolor coracoideo (40-65 años)"
+              }
+            },
+            {
+              "id": "dif_gh_oa",
+              "label": {
+                "ca": "Sospita Artrosi Glenohumeral (>60 anys, crepitació, pèrdua passiva -> confirmar amb Rx AP + Axil·lar)",
+                "es": "Sospecha Artrosis Glenohumeral (>60 años, crepitación, pérdida pasiva -> confirmar con Rx AP + Axilar)"
+              }
+            },
+            {
+              "id": "dif_pmr",
+              "label": {
+                "ca": "Sospita Polimiàlgia Reumàtica (>50 anys, rigidesa bilateral espatlles/malucs >45 min -> demanar VSG/PCR)",
+                "es": "Sospecha Polimialgia Reumática (>50 años, rigidez bilateral hombros/caderas >45 min -> pedir VSG/PCR)"
+              }
+            },
+            {
+              "id": "dif_neuro_suprascap",
+              "label": {
+                "ca": "Sospita neuropatia perifèrica (Parsonage-Turner / nervi supraescapular / atròfia fossa infraespinosa)",
+                "es": "Sospecha neuropatía periférica (Parsonage-Turner / nervio supraescapular / atrofia fosa infraespinosa)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_05_BIOPSICOSOCIAL_PRONOSTICO_PROMS",
+      "step_number": 5,
+      "title": {
+        "ca": "5. Filtre Biopsicosocial, Regla de Kuijpers i Escales amb Mode Pacient (SPADI, TSK-11, PSEQ, PCS, PainDETECT, EQ-5D)",
+        "es": "5. Filtro Biopsicosocial, Regla de Kuijpers y Escalas (SPADI, PSEQ, TSK-11, PCS, EQ-5D)"
+      },
+      "subtitle": {
+        "ca": "Pronòstic a 6 setmanes (Kuijpers), banderes biopsicosocials/PainDETECT i 6 escales PROM interactives i imprimibles",
+        "es": "Pronóstico a 6 semanas (Kuijpers), banderas amarillas/PainDETECT y PROMs con cálculo de MCID y Modo Paciente"
+      },
+      "default_open": false,
+      "kuijpers_cpr": {
+        "title": {
+          "ca": "Regla de Predicció Clínica Pronòstica de Kuijpers (Persistència a 6 setmanes en AP)",
+          "es": "Regla de Predicción Clínica Pronóstica de Kuijpers (Persistencia a 6 semanas en AP)"
+        },
+        "items": [
+          {
+            "id": "kuij_high_pain",
+            "label": {
+              "ca": "Alta intensitat basal de dolor a l'espatlla (EVA ≥ 7/10)",
+              "es": "Alta intensidad basal de dolor en el hombro (EVA ≥ 7/10)"
+            }
+          },
+          {
+            "id": "kuij_repetitive_work",
+            "label": {
+              "ca": "Moviments repetitius en el lloc de treball",
+              "es": "Movimientos repetitivos en el puesto de trabajo"
+            }
+          },
+          {
+            "id": "kuij_gradual_long",
+            "label": {
+              "ca": "Inici gradual i llarga durada prèvia dels símptomes (>3 mesos)",
+              "es": "Inicio gradual y larga duración previa de los síntomas (>3 meses)"
+            }
+          },
+          {
+            "id": "kuij_psych_neck",
+            "label": {
+              "ca": "Queixes psicològiques concomitants o dolor cervical associat",
+              "es": "Quejas psicológicas concomitantes o dolor cervical asociado"
+            }
+          }
+        ]
+      },
+      "flags": [
+        {
+          "id": "paindetect_gt19",
+          "type": "YELLOW",
+          "label": {
+            "ca": "PainDETECT > 19 (sospita component neuropàtic / sensibilització central)",
+            "es": "PainDETECT > 19 (sospecha componente neuropático / sensibilización central -> NO cirugía)"
+          },
+          "input": "boolean"
+        },
+        {
+          "id": "flag_conflicto_laboral",
+          "type": "BLACK",
+          "label": {
+            "ca": "Conflicte laboral explícit, litigi actiu o disputa amb mútua",
+            "es": "Conflicto laboral explícito, litigio activo o disputa con mutua"
+          },
+          "input": "boolean"
+        },
+        {
+          "id": "flag_psiquiatria_grave",
+          "type": "ORANGE",
+          "label": {
+            "ca": "Psicopatologia greu descompensada o barrera emocional severa",
+            "es": "Psicopatología grave descompensada o barrera emocional severa"
+          },
+          "input": "boolean"
+        }
+      ],
+      "proms_definitions": [
+        {
+          "id": "spadi_score",
+          "label": "SPADI (Shoulder Pain and Disability Index, 0-100%)",
+          "min": 0,
+          "max": 100,
+          "mcid": {
+            "ca": "MCID: 8-13 punts (18 pts canvi sòlid). Major puntuació = major discapacitat.",
+            "es": "MCID: 8-13 puntos (18 pts cambio sólido). Mayor puntuación = mayor discapacidad."
+          }
+        },
+        {
+          "id": "pseq_score",
+          "label": {
+            "ca": "PSEQ (Autoeficàcia davant el Dolor, 0-60)",
+            "es": "PSEQ (Autoeficacia ante el Dolor, 0-60)"
+          },
+          "min": 0,
+          "max": 60,
+          "cutoff": {
+            "ca": "< 20-30 indica baixa autoeficàcia (predictor clau de resposta a fisioteràpia).",
+            "es": "< 20-30 indica baja autoeficacia (predictor clave de respuesta a fisioterapia)."
+          }
+        },
+        {
+          "id": "tsk11_score",
+          "label": {
+            "ca": "TSK-11 (Kinesiofòbia, 11-44)",
+            "es": "TSK-11 (Kinesiofobia, 11-44)"
+          },
+          "min": 11,
+          "max": 44,
+          "cutoff": {
+            "ca": "≥ 27 indica kinesiofòbia elevada (iniciar amb exercicis recolzats a taula).",
+            "es": "≥ 27 indica kinesiofobia elevada (iniciar con ejercicios apoyados en mesa)."
+          }
+        },
+        {
+          "id": "pcs_score",
+          "label": {
+            "ca": "PCS (Catastrofisme davant el Dolor, 0-52)",
+            "es": "PCS (Catastrofismo ante el Dolor, 0-52)"
+          },
+          "min": 0,
+          "max": 52,
+          "cutoff": {
+            "ca": "≥ 30 indica catastrofisme clínicament rellevant.",
+            "es": "≥ 30 indica catastrofismo clínicamente relevante."
+          }
+        },
+        {
+          "id": "eq5d_vas",
+          "label": "EuroQoL EQ-VAS (0-100)",
+          "min": 0,
+          "max": 100,
+          "cutoff": {
+            "ca": "≥ 60 compatible amb Baixa Complexitat FisioAPiC.",
+            "es": "≥ 60 compatible con Baja Complejidad FisioAPiC."
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_06_IMAGEN_Y_COMPLEJIDAD",
+      "step_number": 6,
+      "title": {
+        "ca": "6. Ús Racional d'Imatge (Choosing Wisely / ACR), Historial Terapèutic i Autonomia",
+        "es": "6. Uso Racional de Imagen (Choosing Wisely / ACR), Historial Terapéutico y Autonomía"
+      },
+      "subtitle": {
+        "ca": "Finestra terapèutica (infiltració CS prèvia), protecció Eco/RM <12 setm., Rx simple i Barthel",
+        "es": "Ventana terapéutica (infiltración CS previa), protección Eco/RM <12 sem, Rx simple y Barthel"
+      },
+      "default_open": false,
+      "fields": [
+        {
+          "id": "prior_treatment_step",
+          "label": {
+            "ca": "Esglaó terapèutic realitzat fins ara en aquest episodi (clau abans de derivar a RHB/COT)",
+            "es": "Escalón terapéutico realizado hasta ahora en este episodio (clave antes de derivar a RHB/COT)"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "sin_tratamiento_previo_inicio_en_ap",
+              "key": "Sin tratamiento previo / Inicio en AP",
+              "ca": "Sense tractament previ / Inici a AP",
+              "es": "Sin tratamiento previo / Inicio en AP"
+            },
+            {
+              "id": "fisioterapia_activa_en_curso_6_12_sem_sin_infilt",
+              "key": "Fisioterapia activa en curso (<6-12 sem) sin infiltración",
+              "ca": "Fisioteràpia activa en curs (<6-12 setm.) sense infiltració",
+              "es": "Fisioterapia activa en curso (<6-12 sem) sin infiltración"
+            },
+            {
+              "id": "infiltracion_de_corticosteroide_realizada_sin_me",
+              "key": "Infiltración de corticosteroide realizada sin mejoría suficiente (fracaso ventana terapéutica)",
+              "ca": "Infiltració de corticosteroide realitzada sense millora suficient (fracàs finestra terapèutica)",
+              "es": "Infiltración de corticosteroide realizada sin mejoría suficiente (fracaso ventana terapéutica)"
+            },
+            {
+              "id": "fracaso_tras_ciclo_completo_12_sem_de_fisioterap",
+              "key": "Fracaso tras ciclo completo (≥12 sem) de fisioterapia activa + manejo médico",
+              "ca": "Fracàs després de cicle complet (≥12 setm.) de fisioteràpia activa + maneig mèdic",
+              "es": "Fracaso tras ciclo completo (≥12 sem) de fisioterapia activa + manejo médico"
+            }
+          ]
+        },
+        {
+          "id": "failed_12w_physio",
+          "label": {
+            "ca": "Ha completat ≥12 setmanes de fisioteràpia activa ben executada sense millora (sense assolir MCID SPADI 8-13 pts)?",
+            "es": "¿Ha completado ≥12 semanas de fisioterapia activa bien ejecutada sin mejoría (sin alcanzar MCID SPADI 8-13 pts)?"
+          },
+          "type": "boolean"
+        },
+        {
+          "id": "corticoid_injections_count",
+          "label": {
+            "ca": "Nombre d'infiltracions de corticoides prèvies en aquesta espatlla",
+            "es": "Número de infiltraciones de corticoides previas en este hombro"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "0",
+              "key": "0",
+              "ca": "0",
+              "es": "0"
+            },
+            {
+              "id": "1",
+              "key": "1",
+              "ca": "1",
+              "es": "1"
+            },
+            {
+              "id": "2_limite_maximo_recomendado",
+              "key": "2 (límite máximo recomendado)",
+              "ca": "2 (límit màxim recomanat)",
+              "es": "2 (límite máximo recomendado)"
+            },
+            {
+              "id": "3_evitar_nuevas_infiltraciones_por_dano_tendinos",
+              "key": "≥3 (evitar nuevas infiltraciones por daño tendinoso)",
+              "ca": "≥3 (evitar noves infiltracions per dany tendinós)",
+              "es": "≥3 (evitar nuevas infiltraciones por daño tendinoso)"
+            }
+          ]
+        },
+        {
+          "id": "xray_done",
+          "label": {
+            "ca": "Radiografia simple (AP vertadera Grashey + Axil·lar)",
+            "es": "Radiografía simple (AP verdadera Grashey + Axilar)"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "no_realizada_no_indicada",
+              "key": "No realizada / No indicada",
+              "ca": "No realitzada / No indicada",
+              "es": "No realizada / No indicada"
+            },
+            {
+              "id": "normal_descarta_artrosis_calcificacion",
+              "key": "Normal (descarta artrosis/calcificación)",
+              "ca": "Normal (descarta artrosi/calcificació)",
+              "es": "Normal (descarta artrosis/calcificación)"
+            },
+            {
+              "id": "artrosis_glenohumeral_confirmada",
+              "key": "Artrosis glenohumeral confirmada",
+              "ca": "Artrosi glenohumeral confirmada",
+              "es": "Artrosis glenohumeral confirmada"
+            },
+            {
+              "id": "tendinitis_calcificante_confirmada",
+              "key": "Tendinitis calcificante confirmada",
+              "ca": "Tendinitis calcificant confirmada",
+              "es": "Tendinitis calcificante confirmada"
+            },
+            {
+              "id": "fractura_luxacion",
+              "key": "Fractura / Luxación",
+              "ca": "Fractura / Luxació",
+              "es": "Fractura / Luxación"
+            }
+          ]
+        },
+        {
+          "id": "ex_barthel_ge80",
+          "label": {
+            "ca": "Autonomia en ABVD conservada (Índex de Barthel ≥ 80)",
+            "es": "Autonomía en ABVD conservada (Índice de Barthel ≥ 80)"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "no_valorado",
+              "key": "No valorado",
+              "ca": "No valorat",
+              "es": "No valorado"
+            },
+            {
+              "id": "si_barthel_80",
+              "key": "Sí (Barthel ≥ 80)",
+              "ca": "Sí (Barthel ≥ 80)",
+              "es": "Sí (Barthel ≥ 80)"
+            },
+            {
+              "id": "no_barthel_80_criterio_sr",
+              "key": "No (Barthel < 80 -> criterio SR)",
+              "ca": "No (Barthel < 80 -> criteri SR)",
+              "es": "No (Barthel < 80 -> criterio SR)"
+            }
+          ]
+        }
+      ],
+      "choosing_wisely_rules": [
+        {
+          "ca": "NO sol·licitar ecografia ni RM durant les primeres 12 setmanes en SDRMR atraumàtic sense banderes vermelles (Grau F, JOSPT 2025).",
+          "es": "NO solicitar ecografía ni RM durante las primeras 12 semanas en RCRSP atraumático sin banderas rojas (Grado F, JOSPT 2025)."
+        },
+        {
+          "ca": "Radiografia simple (AP vertadera + Axil·lar) indicada només davant traumatisme agut, rigidesa passiva >40-60 anys (diferenciar capsulitis vs artrosi) o sospita de tendinitis calcificant.",
+          "es": "Radiografía simple (AP verdadera + Axilar) indicada solo ante traumatismo agudo, rigidez pasiva >40-60 años (diferenciar capsulitis vs artrosis) o sospecha de tendinitis calcificante."
+        },
+        {
+          "ca": "Després de fracàs de 12 setmanes d'exercici terapèutic actiu: preferir Ecografia diagnòstica davant RM de rutina (sensibilitat equivalent per a ruptures, menor cost).",
+          "es": "Tras fracaso de 12 semanas de ejercicio terapéutico activo: preferir Ecografía diagnóstica frente a RM de rutina (sensibilidad equivalente para roturas, menor coste)."
+        },
+        {
+          "ca": "NO sol·licitar RM ni TC a Atenció Primària en artrosi glenohumeral confirmada per Rx ni en inestabilitat atraumàtica (10-35 anys).",
+          "es": "NO solicitar RM ni TC en Atención Primaria en artrosis glenohumeral confirmada por Rx ni en inestabilidad atraumática (10-35 años)."
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_07_CIM10_CIF",
+      "step_number": 7,
+      "title": {
+        "ca": "7. Codificació Integrada (CIM-10 + Matriu Funcional CIF Explicada) i Acord Actiu",
+        "es": "7. Codificación Integrada (CIM-10 + Matriz Funcional CIF Explicada) y Acuerdo Activo"
+      },
+      "subtitle": {
+        "ca": "Diagnòstic de treball CIM-10, perfil CIF de membre superior i compromís compartit",
+        "es": "Diagnóstico de trabajo CIM-10, significado clínico de cada número CIF y compromiso compartido"
+      },
+      "default_open": false,
+      "cim10_options": [
+        {
+          "code": "M75.4",
+          "label": {
+            "ca": "M75.4 - Dolor subacromial / SDRMR (Síndrome de pinçament de l'espatlla)",
+            "es": "M75.4 - Dolor subacromial / RCRSP (Síndrome de pinzamiento del hombro)"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.1",
+          "label": {
+            "ca": "M75.1 - Síndrome / Tendinopatia del maneguet dels rotadors (o ruptura degenerativa)",
+            "es": "M75.1 - Síndrome / Tendinopatía del manguito rotador (o rotura degenerativa)"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.2",
+          "label": {
+            "ca": "M75.2 - Tendinopatia de la porció llarga del bíceps",
+            "es": "M75.2 - Tendinopatía de la porción larga del bíceps"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M75.0",
+          "label": {
+            "ca": "M75.0 - Capsulitis adhesiva de l'espatlla (Espatlla congelada)",
+            "es": "M75.0 - Capsulitis adhesiva del hombro (Hombro congelado)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M75.3",
+          "label": {
+            "ca": "M75.3 - Tendinitis calcificant de l'espatlla",
+            "es": "M75.3 - Tendinitis calcificante del hombro"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M19.01",
+          "label": {
+            "ca": "M19.01 - Artrosi primària de l'espatlla (glenohumeral o AC)",
+            "es": "M19.01 - Artrosis primaria del hombro (glenohumeral o AC)"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M25.31",
+          "label": {
+            "ca": "M25.31 - Inestabilitat atraumàtica d'espatlla",
+            "es": "M25.31 - Inestabilidad atraumática de hombro"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "S43.0",
+          "label": {
+            "ca": "S43.0 - Luxació / Inestabilitat traumàtica d'espatlla",
+            "es": "S43.0 - Luxación / Inestabilidad traumática de hombro"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "S46.0",
+          "label": {
+            "ca": "S46.0 - Ruptura traumàtica aguda del maneguet dels rotadors (URGENT COT)",
+            "es": "S46.0 - Rotura traumática aguda del manguito rotador (VÍA RÁPIDA COT)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M35.3",
+          "label": {
+            "ca": "M35.3 - Polimiàlgia reumàtica (REUMATOLOGIA)",
+            "es": "M35.3 - Polimialgia reumática (REUMATOLOGÍA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M00.9",
+          "label": {
+            "ca": "M00.9 - Artritis sèptica / Infecció articular (URGÈNCIA)",
+            "es": "M00.9 - Artritis séptica / Infección articular (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "S42.2",
+          "label": {
+            "ca": "S42.2 - Fractura d'extrem proximal d'húmer (URGÈNCIA)",
+            "es": "S42.2 - Fractura de extremo proximal de húmero (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "C40.0",
+          "label": {
+            "ca": "C40.0 - Sospita neoplàsia cintura escapular (URGÈNCIA)",
+            "es": "C40.0 - Sospecha neoplasia cintura escapular (VÍA RÁPIDA ONCO)"
+          },
+          "fisioapic_basic": false
+        }
+      ],
+      "cif_domains_detailed": {
+        "b_functions": [
+          {
+            "code": "b28016",
+            "name": {
+              "ca": "Dolor en espatlla / extremitat superior",
+              "es": "Dolor en hombro / extremidad superior"
+            },
+            "affects": {
+              "ca": "Intensitat del dolor anterolateral/articular i dolor nocturn.",
+              "es": "Intensidad del dolor anterolateral/articular y dolor nocturno."
+            }
+          },
+          {
+            "code": "b134",
+            "name": {
+              "ca": "Funcions del son",
+              "es": "Funciones del sueño"
+            },
+            "affects": {
+              "ca": "Despertars nocturns en recolzar-se sobre l'espatlla afectada.",
+              "es": "Despertares nocturnos al apoyarse sobre el hombro afecto."
+            }
+          },
+          {
+            "code": "b152",
+            "name": {
+              "ca": "Funcions emocionals",
+              "es": "Funciones emocionales"
+            },
+            "affects": {
+              "ca": "Kinesiofòbia (TSK-11), catastrofisme (PCS) i autoeficàcia (PSEQ).",
+              "es": "Kinesiofobia (TSK-11), catastrofismo (PCS) y autoeficacia (PSEQ)."
+            }
+          },
+          {
+            "code": "b710",
+            "name": {
+              "ca": "Mobilitat de les articulacions",
+              "es": "Movilidad de las articulaciones"
+            },
+            "affects": {
+              "ca": "Elevació, rotació externa passiva i mobilitat escapulotoràcica.",
+              "es": "Elevación, rotación externa pasiva y movilidad escapulotorácica."
+            }
+          },
+          {
+            "code": "b730",
+            "name": {
+              "ca": "Força muscular",
+              "es": "Fuerza muscular"
+            },
+            "affects": {
+              "ca": "Força relativa en abducció i rotació externa (HHD) / inhibició per dolor.",
+              "es": "Fuerza relativa en abducción y rotación externa (HHD) / inhibición por dolor."
+            }
+          },
+          {
+            "code": "b715",
+            "name": {
+              "ca": "Estabilitat articular",
+              "es": "Estabilidad articular"
+            },
+            "affects": {
+              "ca": "Control sensoriomotor i aprehensió glenohumeral.",
+              "es": "Control sensoriomotor y aprehensión glenohumeral."
+            }
+          }
+        ],
+        "s_structures": [
+          {
+            "code": "s720",
+            "name": {
+              "ca": "Estructura de la regió de l'espatlla",
+              "es": "Estructura de la región del hombro"
+            },
+            "affects": {
+              "ca": "Maneguet dels rotadors, càpsula glenohumeral, articulació AC i làbrum.",
+              "es": "Manguito rotador, cápsula glenohumeral, articulación AC y labrum."
+            }
+          }
+        ],
+        "d_activities": [
+          {
+            "code": "d430",
+            "name": {
+              "ca": "Aixecar i portar objectes",
+              "es": "Levantar y llevar objetos"
+            },
+            "affects": {
+              "ca": "Carregar bosses, caixes o eines amb el braç afectat.",
+              "es": "Cargar bolsas, cajas o herramientas con el brazo afecto."
+            }
+          },
+          {
+            "code": "d445",
+            "name": {
+              "ca": "Ús de la mà i el braç (Overhead)",
+              "es": "Uso de la mano y el brazo (Overhead)"
+            },
+            "affects": {
+              "ca": "Abastar objectes en alt, empènyer, estirar o llançar.",
+              "es": "Alcanzar objetos en alto, empujar, tirar o lanzar."
+            }
+          },
+          {
+            "code": "d510",
+            "name": {
+              "ca": "Rentar-se / higiene personal",
+              "es": "Lavarse / aseo personal"
+            },
+            "affects": {
+              "ca": "Rentar-se els cabells o l'esquena.",
+              "es": "Lavarse el cabello o la espalda."
+            }
+          },
+          {
+            "code": "d540",
+            "name": {
+              "ca": "Vestir-se",
+              "es": "Vestirse"
+            },
+            "affects": {
+              "ca": "Posar-se jaqueta, samarreta o cordar-se darrere l'esquena.",
+              "es": "Ponerse chaqueta, camiseta o abrocharse detrás de la espalda."
+            }
+          },
+          {
+            "code": "d640",
+            "name": {
+              "ca": "Realitzar tasques domèstiques",
+              "es": "Realizar tareas domésticas"
+            },
+            "affects": {
+              "ca": "Estendre roba, netejar o cuinar.",
+              "es": "Tender ropa, limpiar o cocinar."
+            }
+          },
+          {
+            "code": "d850",
+            "name": {
+              "ca": "Treball remunerat (IT)",
+              "es": "Trabajo remunerado (IT)"
+            },
+            "affects": {
+              "ca": "Desenvolupament de treball repetitiu/overhead o incapacitat temporal.",
+              "es": "Desempeño de trabajo repetitivo/overhead o incapacidad temporal."
+            }
+          }
+        ],
+        "e_environment": [
+          {
+            "code": "e135",
+            "name": {
+              "ca": "Ergonomia i demandes laborals",
+              "es": "Ergonomía y demandas laborales"
+            },
+            "affects": {
+              "ca": "Tasques repetitives per sobre del cap o càrregues pesades.",
+              "es": "Tareas repetitivas por encima de la cabeza o cargas pesadas."
+            }
+          },
+          {
+            "code": "e310",
+            "name": {
+              "ca": "Suport familiar proper",
+              "es": "Apoyo familiar cercano"
+            },
+            "affects": {
+              "ca": "Facilitador per a l'adherència vs. sobreprotecció.",
+              "es": "Facilitador para adherencia vs. sobreprotección."
+            }
+          },
+          {
+            "code": "e450",
+            "name": {
+              "ca": "Actituds de professionals sanitaris",
+              "es": "Actitudes de profesionales sanitarios"
+            },
+            "affects": {
+              "ca": "Evitar llenguatge nocebo ('pinçament/os frega tendó') i promoure autoeficàcia.",
+              "es": "Evitar lenguaje nocebo ('pinzamiento/hueso roza tendón') y promover autoeficacia."
+            }
+          },
+          {
+            "code": "e580",
+            "name": {
+              "ca": "Serveis sanitaris i mútues",
+              "es": "Servicios sanitarios y mutuas"
+            },
+            "affects": {
+              "ca": "Accés ràpid a fisioteràpia activa vs. litigi laboral.",
+              "es": "Acceso rápido a fisioterapia activa vs. litigio laboral."
+            }
+          }
+        ]
+      },
+      "shared_decision": [
+        {
+          "id": "sdm_compromiso_activo",
+          "label": {
+            "ca": "Compromís actiu explícit del pacient amb el programa d'exercici (requisit FisioAPiC)",
+            "es": "Compromiso activo explícito del paciente con programa de ejercicio (requisito FisioAPiC)"
+          },
+          "type": "boolean"
+        },
+        {
+          "id": "sdm_objetivo",
+          "label": {
+            "ca": "Objectiu funcional pactat amb el pacient (ex. dormir sense dolor, tornar al treball overhead)",
+            "es": "Objetivo funcional pactado con el paciente (ej. dormir sin dolor, volver a trabajo overhead)"
+          },
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
