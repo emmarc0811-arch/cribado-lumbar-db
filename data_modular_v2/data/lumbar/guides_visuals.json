@@ -319,24 +319,24 @@
     {
       "id": "suelo_barthel",
       "title": {
-        "ca": "Prova del Sòl i Índex de Barthel (≥80)",
-        "es": "Prueba del Suelo e Índice de Barthel (≥80)"
+        "ca": "Prova del Sòl i Compromís Actiu APiC",
+        "es": "Prueba del Suelo y Compromiso Activo APiC"
       },
       "category": {
         "ca": "Nivell 1 · Idoneïtat APiC",
         "es": "Nivel 1 · Idoneidad APiC"
       },
       "howTo": {
-        "ca": "Prova del sòl: demanar al pacient (o confirmar clínicament) si és capaç d'estirar-se a una màrfega a terra i aixecar-se sol amb seguretat. Barthel: autonomia bàsica en AVD (vestir-se, higiene, deambulació, escales).",
-        "es": "Prueba del suelo: preguntar al paciente (o confirmar clínicamente) si es capaz de tumbarse en una colchoneta en el suelo y levantarse solo con seguridad. Barthel: autonomía básica en AVD (vestirse, higiene, deambulación, escaleras)."
+        "ca": "Prova del sòl: demanar al pacient (o confirmar clínicament) si és capaç d'estirar-se a una màrfega a terra i aixecar-se sol amb seguretat. Compromís explícit: confirmar adherència al programa actiu grupal i pautes d'exercici.",
+        "es": "Prueba del suelo: preguntar al paciente (o confirmar clínicamente) si es capaz de tumbarse en una colchoneta en el suelo y levantarse solo con seguridad. Compromiso explícito: confirmar adherencia al programa activo grupal y pautas de ejercicio."
       },
       "positiveVsFalse": {
         "ca": "No cal fer estirar un pacient amb vertigen greu o artrosi severa de genoll si ja sabem que no pot anar a terra; registrar directament 'No (incapaç d'anar al sòl)'.",
         "es": "No hace falta tumbar a un paciente con vértigo grave o artrosis severa de rodilla si ya sabemos que no puede ir al suelo; registrar directamente 'No (excluido de grupo lumbar)'."
       },
       "cutoffs": {
-        "ca": "Tall Alt Empordà & CatSalut: Sòl = Sí i Barthel ≥ 80 són requisits obligatoris per a grup FisioAPiC (9E). Incapaç d'anar al sòl o Barthel < 80 = exclusió de grup APiC (valorar SR o agenda individual 9R segons discapacitat).",
-        "es": "Corte Alt Empordà & CatSalut v9.2.0: Suelo = Sí y Barthel ≥ 80 son obligatorios para Grupo Lumbar FisioAPiC (9E). Si No va al suelo y edad ≥65 años sin red flags ni fractura reciente (<1 mes) ni Lasègue+ ni EVA >6 = valorar Grupo Prefragilidad/Fragilidad FisioAPiC; resto (<65a o discapacidad) = SR."
+        "ca": "Tall Alt Empordà & CatSalut: Sòl = Sí i Compromís actiu = Sí són requisits obligatoris per a grup FisioAPiC (9E). Incapaç d'anar al sòl = exclusió de grup APiC (valorar Grup Fragilitat si ≥65 anys o SR segons discapacitat).",
+        "es": "Corte Alt Empordà & CatSalut v9.2.0: Suelo = Sí y Compromiso activo = Sí son obligatorios para Grupo Lumbar FisioAPiC (9E). Si No va al suelo y edad ≥65 años sin red flags ni fractura reciente (<1 mes) ni Lasègue+ ni EVA >6 = valorar Grupo Prefragilidad/Fragilidad FisioAPiC; resto (<65a o discapacidad) = SR."
       },
       "clinicalImpact": {
         "ca": "Evita derivacions fallides a grups de terra FisioAPiC (rebuigs pre-visita).",
@@ -344,10 +344,10 @@
       },
       "visual": {
         "caption": {
-          "ca": "Autonomia al sòl (estora) + Barthel ≥80 = criteri clau per a FisioAPiC grupal",
-          "es": "Autonomía en el suelo (colchoneta) + Barthel ≥80 = criterio clave para FisioAPiC grupal"
+          "ca": "Autonomia al sòl (estora) + compromís actiu = criteri clau per a FisioAPiC grupal",
+          "es": "Autonomía en el suelo (colchoneta) + compromiso activo = criterio clave para FisioAPiC grupal"
         },
-        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Prova d'autonomia al sòl i Barthel\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Prova d'Autonomia al Sòl (Estora APiC)</text>\n      <!-- Mat -->\n      <rect x=\"26\" y=\"146\" width=\"150\" height=\"10\" rx=\"5\" fill=\"#0F766E\" opacity=\"0.28\"/>\n      <!-- Animated stand -> kneel/mat sequence -->\n      <g class=\"anim-floor-transfer\" style=\"transform-origin:95px 146px;\">\n        <circle cx=\"95\" cy=\"58\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n        <line x1=\"95\" y1=\"69\" x2=\"95\" y2=\"108\" stroke=\"#003B5C\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 82,128 82,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 112,128 112,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n      </g>\n      <rect x=\"196\" y=\"38\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"204\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">✓ APTE FisioAPiC (9E):</text>\n      <text x=\"204\" y=\"72\" font-size=\"8.8\" fill=\"#065F46\">Baixa i puja del sòl sol</text>\n      <text x=\"204\" y=\"86\" font-size=\"8.8\" fill=\"#065F46\">+ Barthel ≥ 80</text>\n\n      <rect x=\"196\" y=\"108\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n      <text x=\"204\" y=\"126\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">⚠ Derivar a SR (OC):</text>\n      <text x=\"204\" y=\"142\" font-size=\"8.8\" fill=\"#991B1B\">Incapaç d'anar al sòl o</text>\n      <text x=\"204\" y=\"156\" font-size=\"8.8\" fill=\"#991B1B\">Barthel &lt; 80</text>\n    </svg>"
+        "svg": "<svg viewBox=\"0 0 360 190\" class=\"cl-anim-svg\" role=\"img\" aria-label=\"Prova d'autonomia al sòl i compromís actiu\">\n      <rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"10\" fill=\"#F8FBFE\"/>\n      <text x=\"14\" y=\"20\" font-size=\"11\" font-weight=\"800\" fill=\"#003B5C\">Prova d'Autonomia al Sòl (Estora APiC)</text>\n      <!-- Mat -->\n      <rect x=\"26\" y=\"146\" width=\"150\" height=\"10\" rx=\"5\" fill=\"#0F766E\" opacity=\"0.28\"/>\n      <!-- Animated stand -> kneel/mat sequence -->\n      <g class=\"anim-floor-transfer\" style=\"transform-origin:95px 146px;\">\n        <circle cx=\"95\" cy=\"58\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#003B5C\" stroke-width=\"2.2\"/>\n        <line x1=\"95\" y1=\"69\" x2=\"95\" y2=\"108\" stroke=\"#003B5C\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 82,128 82,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n        <polyline points=\"95,108 112,128 112,146\" fill=\"none\" stroke=\"#0066A1\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n      </g>\n      <rect x=\"196\" y=\"38\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n      <text x=\"204\" y=\"56\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\">✓ APTE FisioAPiC (9E):</text>\n      <text x=\"204\" y=\"72\" font-size=\"8.8\" fill=\"#065F46\">Baixa i puja del sòl sol</text>\n      <text x=\"204\" y=\"86\" font-size=\"8.8\" fill=\"#065F46\">+ Compromís actiu = Sí</text>\n\n      <rect x=\"196\" y=\"108\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n      <text x=\"204\" y=\"126\" font-size=\"9.5\" font-weight=\"800\" fill=\"#B91C1C\">⚠ Derivar a SR / Fragilitat:</text>\n      <text x=\"204\" y=\"142\" font-size=\"8.8\" fill=\"#991B1B\">Incapaç d'anar al sòl o</text>\n      <text x=\"204\" y=\"156\" font-size=\"8.8\" fill=\"#991B1B\">sense compromís grupal</text>\n    </svg>"
       }
     },
     {
@@ -958,8 +958,8 @@
         },
         "code": "9E · FISIO · FIS01",
         "criteria": {
-          "ca": "Raquiàlgia mecànica M54/M54.5 >6 setm o ≥3 ep/any; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al sòl, Barthel ≥80, accepta grup.",
-          "es": "Raquialgia mecánica M54/M54.5 >6 sem o ≥3 ep/año; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al suelo, Barthel ≥80, acepta grupo."
+          "ca": "Raquiàlgia mecànica M54/M54.5 >6 setm o ≥3 ep/any; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al sòl, CIF d ≤2, accepta grup.",
+          "es": "Raquialgia mecánica M54/M54.5 >6 sem o ≥3 ep/año; EVA ≤6, RMDQ ≤13, EQ-5D 1–2 (EQ-VAS ≥60), MRC 5/5, Lasègue −, va al suelo, CIF d ≤2, acepta grupo."
         }
       },
       {
@@ -969,8 +969,8 @@
         },
         "code": "OC AD00001",
         "criteria": {
-          "ca": "Trenca llindar verd APiC; fracàs a grup APiC; radiculàlgia >6 setm; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaç d'anar al sòl / Barthel <80; CIF .3 greu; PAOs fora AP.",
-          "es": "Rompe umbral verde APiC; fracaso en grupo APiC; radiculalgia >6 sem; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaz ir al suelo (<65a) / Barthel <80; CIF .3 grave; PAOs fuera AP."
+          "ca": "Trenca llindar verd APiC; fracàs a grup APiC; radiculàlgia >6 setm; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaç d'anar al sòl (<65a) / sense compromís actiu; CIF .3 greu; PAOs fora AP.",
+          "es": "Rompe umbral verde APiC; fracaso en grupo APiC; radiculalgia >6 sem; RMDQ ≥14; EVA >6; EQ-5D ≥3 / EQ-VAS <60; incapaz ir al suelo (<65a) / sin compromiso activo; CIF .3 grave; PAOs fuera AP."
         }
       },
       {
@@ -1033,8 +1033,8 @@
       ]
     },
     "ceroAltasMudas": {
-      "ca": "Tot alta o ICSP hospitalària ha de registrar obligatòriament: (1) Resposta al motiu i diagnòstic definitiu, (2) Tractaments realitzats i resposta, (3) Pla de seguiment a AP, (4) Indicació quirúrgica, (5) Recomanació sobre IT. Entrada a FisioAPiC post-alta: SÍ si quadre mecànic establert + autònom (va al sòl, Barthel ≥80) + accepta grup + ≥12 mesos sense fer el mateix grup.",
-      "es": "Toda alta o ICSP hospitalaria debe registrar obligatoriamente: (1) Respuesta al motivo y diagnóstico definitivo, (2) Tratamientos realizados y respuesta, (3) Plan de seguimiento en AP, (4) Indicación quirúrgica, (5) Recomendación sobre IT. Entrada en FisioAPiC post-alta: SÍ si cuadro mecánico establecido + autónomo (va al suelo, Barthel ≥80) + acepta grupo + ≥12 meses sin hacer el mismo grupo."
+      "ca": "Tot alta o ICSP hospitalària ha de registrar obligatòriament: (1) Resposta al motiu i diagnòstic definitiu, (2) Tractaments realitzats i resposta, (3) Pla de seguiment a AP, (4) Indicació quirúrgica, (5) Recomanació sobre IT. Entrada a FisioAPiC post-alta: SÍ si quadre mecànic establert + autònom (va al sòl, CIF d ≤2) + accepta grup + ≥12 mesos sense fer el mateix grup.",
+      "es": "Toda alta o ICSP hospitalaria debe registrar obligatoriamente: (1) Respuesta al motivo y diagnóstico definitivo, (2) Tratamientos realizados y respuesta, (3) Plan de seguimiento en AP, (4) Indicación quirúrgica, (5) Recomendación sobre IT. Entrada en FisioAPiC post-alta: SÍ si cuadro mecánico establecido + autónomo (va al suelo, CIF d ≤2) + acepta grupo + ≥12 meses sin hacer el mismo grupo."
     },
     "cierreDeCirculo": {
       "etapa1": {

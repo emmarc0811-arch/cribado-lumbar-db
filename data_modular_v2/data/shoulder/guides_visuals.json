@@ -400,8 +400,8 @@
         },
         "code": "9E · FISIO · FIS01",
         "criteria": {
-          "ca": "SDRMR atraumàtic (M75.4/M75.1), EVA ≤6, RE passiva conservada (<50% pèrdua), antepulsió >100°, Barthel ≥80, EQ-VAS ≥60 i compromís actiu. Sense Eco/RM <12 setmanes.",
-          "es": "RCRSP atraumático (M75.4/M75.1), EVA ≤6, RE pasiva conservada (<50% pérdida), antepulsión >100°, Barthel ≥80, EQ-VAS ≥60 y compromiso activo. Sin Eco/RM <12 semanas."
+          "ca": "SDRMR atraumàtic (M75.4/M75.1), EVA ≤6, RE passiva conservada (<50% pèrdua), antepulsió >100°, CIF d ≤2, EQ-VAS ≥60 i compromís actiu. Sense Eco/RM <12 setmanes.",
+          "es": "RCRSP atraumático (M75.4/M75.1), EVA ≤6, RE pasiva conservada (<50% pérdida), antepulsión >100°, CIF d ≤2, EQ-VAS ≥60 y compromiso activo. Sin Eco/RM <12 semanas."
         }
       },
       {
@@ -422,8 +422,8 @@
         },
         "code": "OC AD00001",
         "criteria": {
-          "ca": "Fracàs de finestra CS a 6s (persisteix EVA ≥7 / SPADI >60%), capsulitis adhesiva / RE passiva ≥50% pèrdua / antepulsió <100° (+ Rx), calcificant refractària (ESWT/barbotatge), Barthel <80, CIF d ≥3 o fracàs FisioAPiC.",
-          "es": "Fracaso de ventana CS a 6s (persiste EVA ≥7 / SPADI >60%), capsulitis adhesiva / RE pasiva ≥50% pérdida / antepulsión <100° (+ Rx), calcificante refractaria (ESWT/barbotaje), Barthel <80, CIF d ≥3 o fracaso FisioAPiC."
+          "ca": "Fracàs de finestra CS a 6s (persisteix EVA ≥7 / SPADI >60%), capsulitis adhesiva / RE passiva ≥50% pèrdua / antepulsió <100° (+ Rx), calcificant refractària (ESWT/barbotatge), sense compromís actiu, CIF d ≥3 o fracàs FisioAPiC.",
+          "es": "Fracaso de ventana CS a 6s (persiste EVA ≥7 / SPADI >60%), capsulitis adhesiva / RE pasiva ≥50% pérdida / antepulsión <100° (+ Rx), calcificante refractaria (ESWT/barbotaje), sin compromiso activo, CIF d ≥3 o fracaso FisioAPiC."
         }
       },
       {

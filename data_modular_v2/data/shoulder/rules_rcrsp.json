@@ -53,8 +53,8 @@
         },
         "color": "#15803D",
         "trigger": {
-          "ca": "SDRMR atraumàtic (Michener ≥3/5), tendinopatia bicipital, AC lleu o inestabilitat atraumàtica sense alarma AND EVA <=6 AND RE passiva conservada (<50% pèrdua) AND antepulsió >100° AND Barthel >=80 AND EQ-VAS >=60 AND compromís actiu",
-          "es": "RCRSP atraumático (Michener ≥3/5), tendinopatía bicipital, AC leve o inestabilidad atraumática sin alarma AND EVA <=6 AND RE pasiva conservada (<50% pérdida) AND antepulsión >100° AND Barthel >=80 AND EQ-VAS >=60 AND compromiso activo"
+          "ca": "SDRMR atraumàtic (Michener ≥3/5), tendinopatia bicipital, AC lleu o inestabilitat atraumàtica sense alarma AND EVA <=6 AND RE passiva conservada (<50% pèrdua) AND antepulsió >100° AND CIF d ≤2 AND EQ-VAS >=60 AND compromís actiu",
+          "es": "RCRSP atraumático (Michener ≥3/5), tendinopatía bicipital, AC leve o inestabilidad atraumática sin alarma AND EVA <=6 AND RE pasiva conservada (<50% pérdida) AND antepulsión >100° AND CIF d <=2 AND EQ-VAS >=60 AND compromiso activo"
         }
       },
       {
@@ -66,8 +66,8 @@
         },
         "color": "#0284C7",
         "trigger": {
-          "ca": "Quadre subagut/crònic atraumàtic sense alarma ni origen cervical AND (EVA >=7 OR dolor nocturn constant) AND RE passiva conservada (<50% pèrdua) AND Barthel >=80 AND sense infiltració prèvia (prior_treatment_step sense infiltració) -> Optimitzar analgèsia + valorar 1 infiltració CS a AP per permetre pla d'exercicis i reavaluar a les 6 setmanes ABANS de derivar a SR",
-          "es": "Cuadro subagudo/crónico atraumático sin alarma ni origen cervical AND (EVA >=7 OR dolor nocturno constante) AND RE pasiva conservada (<50% pérdida) AND Barthel >=80 AND sin infiltración previa (prior_treatment_step sin infiltración) -> Optimizar analgesia + valorar 1 infiltración CS en AP para permitir plan de ejercicios y reevaluar a las 6 semanas ANTES de derivar a SR"
+          "ca": "Quadre subagut/crònic atraumàtic sense alarma ni origen cervical AND (EVA >=7 OR dolor nocturn constant) AND RE passiva conservada (<50% pèrdua) AND sense infiltració prèvia (prior_treatment_step sense infiltració) -> Optimitzar analgèsia + valorar 1 infiltració CS a AP per permetre pla d'exercicis i reavaluar a les 6 setmanes ABANS de derivar a SR",
+          "es": "Cuadro subagudo/crónico atraumático sin alarma ni origen cervical AND (EVA >=7 OR dolor nocturno constante) AND RE pasiva conservada (<50% pérdida) AND sin infiltración previa (prior_treatment_step sin infiltración) -> Optimizar analgesia + valorar 1 infiltración CS en AP para permitir plan de ejercicios y reevaluar a las 6 semanas ANTES de derivar a SR"
         }
       },
       {
@@ -79,8 +79,8 @@
         },
         "color": "#B45309",
         "trigger": {
-          "ca": "Fracàs de finestra terapèutica (infiltració CS realitzada sense millora i persisteix EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidesa passiva ≥50% RE / antepulsió <100° OR Tendinitis calcificant refractària amb límit superat (EVA ≥7/SPADI >60%/infiltració sense millora → ESWT/barbotatge) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracàs grup FisioAPiC. NOTA: l'artrosi GH i la tendinitis calcificant NO són motiu de derivació per si soles; es decideix pels mateixos punts de tall que el dolor relacionat amb el maneguet (SDRMR)",
-          "es": "Fracaso de ventana terapéutica (infiltración CS realizada sin mejoría y persiste EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidez pasiva ≥50% RE / antepulsión <100° OR Tendinitis calcificante refractaria con límite superado (EVA ≥7/SPADI >60%/infiltración sin mejoría → ESWT/barbotaje) OR Barthel <80 OR CIF d >=3 OR EQ-VAS <60 OR fracaso grupo FisioAPiC. NOTA: la artrosis GH y la tendinitis calcificante NO son motivo de derivación por sí solas; se decide con los mismos puntos de corte que el dolor relacionado con el manguito (RCRSP)"
+          "ca": "Fracàs de finestra terapèutica (infiltració CS realitzada sense millora i persisteix EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidesa passiva ≥50% RE / antepulsió <100° OR Tendinitis calcificant refractària amb límit superat (EVA ≥7/SPADI >60%/infiltració sense millora → ESWT/barbotatge) OR sense compromís actiu OR CIF d >=3 OR EQ-VAS <60 OR fracàs grup FisioAPiC. NOTA: l'artrosi GH i la tendinitis calcificant NO són motiu de derivació per si soles; es decideix pels mateixos punts de tall que el dolor relacionat amb el maneguet (SDRMR)",
+          "es": "Fracaso de ventana terapéutica (infiltración CS realizada sin mejoría y persiste EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidez pasiva ≥50% RE / antepulsión <100° OR Tendinitis calcificante refractaria con límite superado (EVA ≥7/SPADI >60%/infiltración sin mejoría → ESWT/barbotaje) OR sin compromiso activo OR CIF d >=3 OR EQ-VAS <60 OR fracaso grupo FisioAPiC. NOTA: la artrosis GH y la tendinitis calcificante NO son motivo de derivación por sí solas; se decide con los mismos puntos de corte que el dolor relacionado con el manguito (RCRSP)"
         }
       },
       {
@@ -201,14 +201,14 @@
       {
         "id": "audit_autonomy",
         "dimension": {
-          "ca": "Autonomia Funcional (Barthel / CIF)",
-          "es": "Autonomía Funcional (Barthel / CIF)"
+          "ca": "Autonomia Funcional (CIF d)",
+          "es": "Autonomía Funcional (CIF d)"
         },
         "low_cutoff": {
-          "ca": "Barthel ≥80 · CIF Activitats d ≤2",
-          "es": "Barthel ≥80 · CIF Actividades d ≤2"
+          "ca": "CIF Activitats d ≤2",
+          "es": "CIF Actividades d ≤2"
         },
-        "high_cutoff": "Barthel <80 o CIF d .3-.4 (-> SR)"
+        "high_cutoff": "CIF d .3-.4 (-> SR)"
       },
       {
         "id": "audit_psychosocial",

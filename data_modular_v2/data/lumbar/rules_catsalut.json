@@ -95,16 +95,16 @@
       {
         "id": "audit_autonomy",
         "dimension": {
-          "ca": "Autonomia (Prova Sòl, Barthel, CIF)",
-          "es": "Autonomía (Prueba Suelo, Barthel, CIF)"
+          "ca": "Autonomia (Prova Sòl, CIF)",
+          "es": "Autonomía (Prueba Suelo, CIF)"
         },
         "low_cutoff": {
-          "ca": "Va al sòl · Barthel ≥ 80 · CIF d .0-.2",
-          "es": "Va al suelo · Barthel >= 80 · CIF d .0-.2"
+          "ca": "Va al sòl · Compromís actiu · CIF d .0-.2",
+          "es": "Va al suelo · Compromiso activo · CIF d .0-.2"
         },
         "high_cutoff": {
-          "ca": "No va al sòl (exclou grup lumbar -> si edat avançada valorar Grup Fragilitat FisioAPiC; si discapacitat/radicular -> SR) · Barthel < 80 · CIF d .3-.4",
-          "es": "No va al suelo (excluye grupo lumbar -> si edad avanzada valorar Grupo Fragilidad FisioAPiC; si discapacidad/radicular -> SR) · Barthel < 80 · CIF d .3-.4"
+          "ca": "No va al sòl (exclou grup lumbar -> si edat avançada valorar Grup Fragilitat FisioAPiC; si discapacitat/radicular -> SR) · Sense compromís · CIF d .3-.4",
+          "es": "No va al suelo (excluye grupo lumbar -> si edad avanzada valorar Grupo Fragilidad FisioAPiC; si discapacidad/radicular -> SR) · Sin compromiso · CIF d .3-.4"
         }
       },
       {
@@ -172,8 +172,8 @@
         },
         "color": "#15803D",
         "trigger": {
-          "ca": "Evolució >6 setm. (o >=3 ep./any) AND CIM-10 bàsic AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND Barthel >=80 AND CIF d <=2 AND compromís actiu",
-          "es": "Evolución >6 sem (o >=3 ep/año) AND CIM-10 básico AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 AND compromiso activo"
+          "ca": "Evolució >6 setm. (o >=3 ep./any) AND CIM-10 bàsic AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND CIF d <=2 AND compromís actiu",
+          "es": "Evolución >6 sem (o >=3 ep/año) AND CIM-10 básico AND EVA <=6 AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND CIF d <=2 AND compromiso activo"
         }
       },
       {
@@ -185,8 +185,8 @@
         },
         "color": "#0284C7",
         "trigger": {
-          "ca": "Evolució >6 setm. AND EVA == 7 (aïllat) AND CIM-10 bàsic AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND Barthel >=80 AND CIF d <=2 (reservar SR només si persisteix EVA >=7 després de 2 setmanes d'ajust analgèsic)",
-          "es": "Evolución >6 sem AND EVA == 7 (aislado) AND CIM-10 básico AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND Barthel >=80 AND CIF d <=2 (reservar SR solo si persiste EVA >=7 tras 2 semanas de ajuste analgésico)"
+          "ca": "Evolució >6 setm. AND EVA == 7 (aïllat) AND CIM-10 bàsic AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negatiu AND autonomia sòl == Sí AND CIF d <=2 (reservar SR només si persisteix EVA >=7 després de 2 setmanes d'ajust analgèsic)",
+          "es": "Evolución >6 sem AND EVA == 7 (aislado) AND CIM-10 básico AND RMDQ <=13 AND EQ-5D 1-2 (EQ-VAS >=60) AND MRC 5/5 AND Lasègue negativo AND autonomía suelo == Sí AND CIF d <=2 (reservar SR solo si persiste EVA >=7 tras 2 semanas de ajuste analgésico)"
         }
       },
       {
@@ -211,8 +211,8 @@
         },
         "color": "#B45309",
         "trigger": {
-          "ca": "Evolució >6 setm. AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 amb un altre criteri de complexitat o refractari >2 setm.) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al sòl en <65a o amb discapacitat greu) OR Barthel <80 OR CIF d >=3 OR fractura estabilitzada OR fracàs després de grup APiC)",
-          "es": "Evolución >6 sem AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 con otro criterio de complejidad o refractario >2 sem) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al suelo en <65a o con discapacidad grave) OR Barthel <80 OR CIF d >=3 OR fractura estabilizada OR fracaso tras grupo APiC)"
+          "ca": "Evolució >6 setm. AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 amb un altre criteri de complexitat o refractari >2 setm.) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al sòl en <65a o amb discapacitat greu) OR sense compromís actiu OR CIF d >=3 OR fractura estabilitzada OR fracàs després de grup APiC)",
+          "es": "Evolución >6 sem AND (Lasègue + OR RMDQ >=14 OR EVA >=8 OR (EVA == 7 con otro criterio de complejidad o refractario >2 sem) OR EQ-5D >=3 OR EQ-VAS <60 OR (no va al suelo en <65a o con discapacidad grave) OR sin compromiso activo OR CIF d >=3 OR fractura estabilizada OR fracaso tras grupo APiC)"
         }
       },
       {
@@ -270,8 +270,8 @@
       {
         "service": "Servei de Rehabilitació (SR)",
         "tests": {
-          "ca": "Volant obligatori amb 4 dades clau: 1) CIM-10 + absència red flags, 2) Cronologia + EVA, 3) Exploració física/neurològica (MRC/ROT/Lasègue) + prova de sòl/Barthel, 4) Desglossament CIF + Roland-Morris + EuroQoL-5D. Imatge: Rx si fractura/listesi o RM si radiculàlgia >6 setm. persistent.",
-          "es": "Volante obligatorio con 4 datos clave: 1) CIM-10 + ausencia red flags, 2) Cronología + EVA, 3) Exploración física/neurológica (MRC/ROT/Lasègue) + prueba de suelo/Barthel, 4) Desglose CIF + Roland-Morris + EuroQoL-5D. Imagen: Rx si fractura/listesis o RM si radiculalgia >6 sem persistente."
+          "ca": "Volant obligatori amb 4 dades clau: 1) CIM-10 + absència red flags, 2) Cronologia + EVA, 3) Exploració física/neurològica (MRC/ROT/Lasègue) + prova de sòl i compromís, 4) Desglossament CIF + Roland-Morris + EuroQoL-5D. Imatge: Rx si fractura/listesi o RM si radiculàlgia >6 setm. persistent.",
+          "es": "Volante obligatorio con 4 datos clave: 1) CIM-10 + ausencia red flags, 2) Cronología + EVA, 3) Exploración física/neurológica (MRC/ROT/Lasègue) + prueba de suelo y compromiso, 4) Desglose CIF + Roland-Morris + EuroQoL-5D. Imagen: Rx si fractura/listesis o RM si radiculalgia >6 sem persistente."
         }
       },
       {
