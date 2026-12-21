@@ -1,0 +1,369 @@
+{
+  "bibliography": {
+    "section_1_clinical_practice_guidelines_by_year": [
+      {
+        "id": "GPC_2024_KNGF",
+        "year": 2024,
+        "organization": {
+          "ca": "Reial Societat Neerlandesa de Fisioteràpia (KNGF)",
+          "es": "Real Sociedad Holandesa de Fisioterapia (KNGF)"
+        },
+        "authors": "Apeldoorn AT, Swart NM, Conijn D, Meerhoff GA, Ostelo RW",
+        "title": "Management of low back pain and lumbosacral radicular syndrome: the Guideline of the Royal Dutch Society for Physical Therapy (KNGF)",
+        "publication": "Eur J Phys Rehabil Med. 2024;60(2):292-318",
+        "url": "https://doi.org/10.23736/S1973-9087.24.08352-7",
+        "summary": {
+          "ca": "Maneig integral basat en CIF per a dolor lumbar agut, subagut, crònic i síndrome radicular lumbosacre (LRS) sense banderes vermelles en 3 perfils de risc.",
+          "es": "Manejo integral basado en CIF para dolor lumbar agudo, subagudo, crónico y síndrome radicular lumbosacro (LRS) sin banderas rojas en 3 perfiles de riesgo."
+        }
+      },
+      {
+        "id": "GPC_2024_WFNS",
+        "year": 2024,
+        "organization": {
+          "ca": "Federació Mundial de Societats de Neurocirurgia (WFNS)",
+          "es": "Federación Mundial de Sociedades de Neurocirugía (WFNS)"
+        },
+        "authors": "WFNS Spine Committee",
+        "title": "Acute low back pain: Epidemiology, etiology, and prevention: WFNS spine committee recommendations",
+        "publication": "World Neurosurg X. 2024;22:100309",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10951075/",
+        "summary": {
+          "ca": "Consens sobre epidemiologia, etiologia, factors de risc modificables i prevenció de cronificació en dolor lumbar agut (≤4 setmanes).",
+          "es": "Consenso sobre epidemiología, etiología, factores de riesgo modificables y prevención de cronificación en dolor lumbar agudo (≤4 semanas)."
+        }
+      },
+      {
+        "id": "GPC_2024_BACPAP",
+        "year": 2024,
+        "organization": {
+          "ca": "Consorci Internacional BACPAP",
+          "es": "Consorcio Internacional BACPAP"
+        },
+        "authors": "Nijs J, Kosek E, Chiarotto A, Cook C, et al.",
+        "title": "Nociceptive, neuropathic, or nociplastic low back pain? The low back pain phenotyping (BACPAP) consortium's international and multidisciplinary consensus recommendations",
+        "publication": "The Lancet Rheumatology. 2024;6(3):e178-e188",
+        "url": "https://doi.org/10.1016/S2665-9913(23)00324-7",
+        "summary": {
+          "ca": "Arbre de decisió internacional per identificar el fenotip dominant del dolor lumbar (nociceptiu, neuropàtic o nociplàstic).",
+          "es": "Árbol de decisión internacional para identificar el fenotipo dominante del dolor lumbar (nociceptivo, neuropático o nociplástico)."
+        }
+      },
+      {
+        "id": "GPC_2023_OMS",
+        "year": 2023,
+        "organization": {
+          "ca": "Organització Mundial de la Salut (OMS / WHO)",
+          "es": "Organización Mundial de la Salud (OMS / WHO)"
+        },
+        "authors": "World Health Organization",
+        "title": "WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings",
+        "publication": "World Health Organization, 2023",
+        "url": "https://www.who.int/publications/i/item/9789240081789",
+        "summary": {
+          "ca": "Primera guia global de l'OMS per a dolor lumbar crònic primari a Atenció Primària i Comunitària.",
+          "es": "Primera guía global de la OMS para dolor lumbar crónico primario en Atención Primaria y Comunitaria."
+        }
+      },
+      {
+        "id": "GPC_2022_VADOD",
+        "year": 2022,
+        "organization": {
+          "ca": "Departament d'Afers de Veterans i Defensa (VA/DoD)",
+          "es": "Departamento de Asuntos de Veteranos y Defensa (VA/DoD)"
+        },
+        "authors": "VA/DoD Work Group",
+        "title": "VA/DoD Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain (Version 3.0)",
+        "publication": "VHA & DHA, 2022",
+        "url": "https://www.healthquality.va.gov/guidelines/Pain/lbp/",
+        "summary": {
+          "ca": "Avaluació, cribratge neurològic i psicosocial (STarT Back/Örebro), restricció d'imatge precoç i tractaments conservadors.",
+          "es": "Evaluación, cribado neurológico y psicosocial (STarT Back/Örebro), restricción de imagen precoz y tratamientos conservadores."
+        }
+      },
+      {
+        "id": "GPC_2022_CATSALUT",
+        "year": 2022,
+        "organization": "CatSalut / Institut Català de la Salut (ICS)",
+        "authors": "Departament de Salut — Generalitat de Catalunya",
+        "title": "Pla de Rehabilitació de Catalunya 2022, Programa d'Esquena (Raquis) i Pla Funcional FisioAPiC",
+        "publication": "Generalitat de Catalunya, 2022",
+        "url": "https://ics.gencat.cat/ca/Professionals/expertesa-ics/programes-assistencials/programa-desquena-raquis/",
+        "summary": {
+          "ca": "Estratificació per complexitat funcional (escala 6-19 pts, CIM-10 + CIF) per coordinar Baixa Complexitat (FisioAPiC 9E/FIS01) i Servei de Rehabilitació.",
+          "es": "Estratificación por complejidad funcional (escala 6-19 pts, CIM-10 + CIF) para coordinar Baja Complejidad (FisioAPiC 9E/FIS01) y Servei de Rehabilitació."
+        }
+      },
+      {
+        "id": "GPC_2021_APTA",
+        "year": 2021,
+        "organization": {
+          "ca": "Associació Americana de Fisioteràpia (APTA)",
+          "es": "Asociación Americana de Fisioterapia (APTA)"
+        },
+        "authors": "George SZ, Fritz JM, Silfies SP, Schneider MJ, et al.",
+        "title": "Interventions for the Management of Acute and Chronic Low Back Pain: Revision 2021",
+        "publication": "J Orthop Sports Phys Ther. 2021;51(11):CPG1-CPG60",
+        "url": "https://doi.org/10.2519/jospt.2021.0304",
+        "summary": {
+          "ca": "Actualització vinculada a la CIF sobre exercici, teràpia manual, educació del pacient i sistemes de classificació.",
+          "es": "Actualización vinculada a la CIF sobre ejercicio, terapia manual, educación del paciente y sistemas de clasificación."
+        }
+      },
+      {
+        "id": "GPC_2021_ESSENCIAL",
+        "year": 2021,
+        "organization": "Projecte Essencial (AQuAS — CatSalut)",
+        "authors": "AQuAS",
+        "title": "Proves d'imatge en la lumbàlgia inespecífica (Recomanació de no fer)",
+        "publication": "Projecte Essencial, CatSalut",
+        "url": "https://essencialsalut.gencat.cat/ca/detalls/Article/proves_imatge_lumbalgia_2013",
+        "summary": {
+          "ca": "Recomanació oficial a Catalunya en contra de proves d'imatge durant les primeres 6 setmanes sense signes d'alarma.",
+          "es": "Recomendación oficial en Catalunya en contra de pruebas de imagen durante las primeras 6 semanas sin signos de alarma."
+        }
+      },
+      {
+        "id": "GPC_2020_NASS",
+        "year": 2020,
+        "organization": {
+          "ca": "Societat Nord-americana de Columna (NASS)",
+          "es": "Sociedad Norteamericana de Columna (NASS)"
+        },
+        "authors": "Kreiner DS, Matz P, Bono CM, et al.",
+        "title": "Guideline summary review: an evidence-based clinical guideline for the diagnosis and treatment of low back pain",
+        "publication": "Spine J. 2020;20(7):998-1024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32333996/",
+        "summary": {
+          "ca": "Guia basada en l'evidència per a diagnòstic clínic, ús racional de proves i abordatge interdisciplinari.",
+          "es": "Guía basada en la evidencia para diagnóstico clínico, uso racional de pruebas y abordaje interdisciplinario."
+        }
+      },
+      {
+        "id": "GPC_2020_NICE",
+        "year": 2020,
+        "organization": "National Institute for Health and Care Excellence (NICE)",
+        "authors": "NICE Guideline Committee",
+        "title": {
+          "ca": "Low back pain and sciatica in over 16s: assessment and management (NG59 — Revisió Sept. 2020)",
+          "es": "Low back pain and sciatica in over 16s: assessment and management (NG59 — Revisión Sept. 2020)"
+        },
+        "publication": {
+          "ca": "NICE (UK), base 2016 / revisió 2020",
+          "es": "NICE (UK), base 2016 / revisión 2020"
+        },
+        "url": "https://www.nice.org.uk/guidance/ng59",
+        "summary": {
+          "ca": "Estratificació de risc, no imatge rutinària i actualització 2020 en ciàtica (desaconsella gabapentinoides, benzodiazepines i corticoides orals).",
+          "es": "Estratificación de riesgo, no imagen rutinaria y actualización 2020 en ciática (desaconseja gabapentinoides, benzodiacepinas y corticoides orales)."
+        }
+      }
+    ],
+    "section_2_supporting_scientific_evidence_by_year": [
+      {
+        "id": "EV_2025_MCCORMICK",
+        "year": 2025,
+        "authors": "McCormick ZL, Hurley RW, Anitescu M, et al.",
+        "title": "Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group",
+        "publication": "Pain Med. 2025;26(12):817-917",
+        "url": "https://doi.org/10.1093/pm/pnaf129",
+        "summary": {
+          "ca": "Consens internacional multidisciplinari actualitzat sobre diagnòstic clínic i maneig del dolor sacroilíac.",
+          "es": "Consenso internacional multidisciplinar actualizado sobre diagnóstico clínico y manejo del dolor sacroilíaco."
+        }
+      },
+      {
+        "id": "EV_2023_RESTORE",
+        "year": 2023,
+        "authors": "Kent P, Haines T, O'Sullivan P, et al. (RESTORE Trial)",
+        "title": "Cognitive functional therapy with or without movement sensor biofeedback versus usual care for chronic, disabling low back pain",
+        "publication": "The Lancet. 2023;401(10391):1866-1877",
+        "url": "https://doi.org/10.1016/S0140-6736(23)00441-5",
+        "summary": {
+          "ca": "Millores grans i sostingudes en discapacitat mitjançant Teràpia Cognitivo-Funcional (CFT) enfront de l'atenció habitual.",
+          "es": "Mejoras grandes y sostenidas en discapacidad mediante Terapia Cognitivo-Funcional (CFT) frente a atención habitual."
+        }
+      },
+      {
+        "id": "EV_2023_HAN",
+        "year": 2023,
+        "authors": "Han CS, Hancock MJ, Sharma S, et al.",
+        "title": "Low back pain of disc, sacroiliac joint, or facet joint origin: a diagnostic accuracy systematic review",
+        "publication": "eClinicalMedicine. 2023;59:101960",
+        "url": "https://doi.org/10.1016/j.eclinm.2023.101960",
+        "summary": {
+          "ca": "Revisió sistemàtica sobre precisió diagnòstica clínica per a origen discal, sacroilíac i facetari.",
+          "es": "Revisión sistemática sobre precisión diagnóstica clínica para origen discal, sacroilíaco y facetario."
+        }
+      },
+      {
+        "id": "EV_2021_KNEZEVIC",
+        "year": 2021,
+        "authors": "Knezevic NN, Candido KD, Vlaeyen JWS, Van Zundert J, Cohen SP",
+        "title": "Low back pain",
+        "publication": "The Lancet. 2021;398(10294):78-92",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34115979/",
+        "summary": {
+          "ca": "Revisió clínica integral sobre fisiopatologia, triatge diagnòstic i abordatge multimodal del dolor lumbar.",
+          "es": "Revisión clínica integral sobre fisiopatología, triaje diagnóstico y abordaje multimodal del dolor lumbar."
+        }
+      },
+      {
+        "id": "EV_2021_HALL",
+        "year": 2021,
+        "authors": "Hall AM, Aubrey-Bassler K, Thorne B, Maher CG",
+        "title": "Do not routinely offer imaging for uncomplicated low back pain",
+        "publication": "BMJ. 2021;372:n291",
+        "url": "https://doi.org/10.1136/bmj.n291",
+        "summary": {
+          "ca": "Evidència sobre efecte nocebo, cascades diagnòstiques i pitjors resultats clínics derivats de la imatge precoç innecessària.",
+          "es": "Evidencia sobre efecto nocebo, cascadas diagnósticas y peores resultados clínicos derivados de la imagen precoz innecesaria."
+        }
+      },
+      {
+        "id": "EV_2021_SAUERESSIG",
+        "year": 2021,
+        "authors": "Saueressig T, Owen PJ, Diemer F, Zebisch J, Belavy DL",
+        "title": "Diagnostic Accuracy of Clusters of Pain Provocation Tests for Detecting Sacroiliac Joint Pain",
+        "publication": "J Orthop Sports Phys Ther. 2021;51(9):422-431",
+        "url": "https://doi.org/10.2519/jospt.2021.10469",
+        "summary": {
+          "ca": "Metaanàlisi de precisió diagnòstica del clúster de provocació sacroilíaca (molt útil per descartar ASI si és negatiu).",
+          "es": "Metaanálisis de precisión diagnóstica del clúster de provocación sacroilíaca (muy útil para descartar ASI si es negativo)."
+        }
+      },
+      {
+        "id": "EV_2021_STEVANS",
+        "year": 2021,
+        "authors": "Stevans JM, Delitto A, Khoja SS, et al.",
+        "title": "Risk factors associated with transition from acute to chronic low back pain in US patients seeking primary care",
+        "publication": "JAMA Netw Open. 2021;4(2):e2037371",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7887659/",
+        "summary": {
+          "ca": "Confirma que les cures no concordants amb guies (imatge precoç, derivació primerenca innecessària, opioides) augmenten la cronificació.",
+          "es": "Confirma que los cuidados no concordantes con guías (imagen precoz, derivación temprana innecesaria, opioides) aumentan la cronificación."
+        }
+      },
+      {
+        "id": "EV_2021_NIEMINEN",
+        "year": 2021,
+        "authors": "Nieminen LK, Pyysalo LM, Kankaanpää MJ",
+        "title": "Prognostic factors for pain chronicity in low back pain: a systematic review",
+        "publication": "Pain Rep. 2021;6(1):e919",
+        "url": "https://doi.org/10.1097/PR9.0000000000000919",
+        "summary": {
+          "ca": "Factors pronòstics de cronificació (kinesiofòbia, catastrofisme, baixa autoeficàcia, recurrència i insatisfacció laboral).",
+          "es": "Factores pronósticos de cronificación (kinesiofobia, catastrofismo, baja autoeficacia, recurrencia e insatisfacción laboral)."
+        }
+      },
+      {
+        "id": "EV_2020_FINUCANE",
+        "year": 2020,
+        "authors": "Finucane LM, Downie A, Mercer C, Greenhalgh SM, et al.",
+        "title": "International Framework for Red Flags for Potential Serious Spinal Pathologies",
+        "publication": "J Orthop Sports Phys Ther. 2020;50(7):350-372",
+        "url": "https://doi.org/10.2519/jospt.2020.9971",
+        "summary": {
+          "ca": "Marc internacional de raonament clínic per al cribratge de cauda equina, fractura, infecció i malignitat espinal.",
+          "es": "Marco internacional de razonamiento clínico para el cribado de cauda equina, fractura, infección y malignidad espinal."
+        }
+      },
+      {
+        "id": "EV_2020_ALONSO",
+        "year": 2020,
+        "authors": "Alonso-García M, Sarría-Santamera A",
+        "title": "The economic and social burden of low back pain in Spain: a national assessment",
+        "publication": "Spine. 2020;45(16):E1026-E1032",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32706566/",
+        "summary": {
+          "ca": "Impacte socioeconòmic, prevalença i costos sanitaris/laborals del dolor lumbar a Espanya.",
+          "es": "Impacto socioeconómico, prevalencia y costes sanitarios/laborales del dolor lumbar en España."
+        }
+      },
+      {
+        "id": "EV_2020_RAJA",
+        "year": 2020,
+        "authors": "Raja SN, Carr DB, Cohen M, et al.",
+        "title": "The revised International Association for the Study of Pain definition of pain",
+        "publication": "Pain. 2020;161(9):1976-1982",
+        "url": "https://doi.org/10.1097/j.pain.0000000000001939",
+        "summary": {
+          "ca": "Definició revisada de la IASP que conceptualitza el dolor com a experiència sensorial i emocional personal.",
+          "es": "Definición revisada de la IASP que conceptualiza el dolor como experiencia sensorial y emocional personal."
+        }
+      },
+      {
+        "id": "EV_2018_HARTVIGSEN",
+        "year": 2018,
+        "authors": "Hartvigsen J, Hancock MJ, Kongsted A, Louw Q, et al.",
+        "title": "What low back pain is and why we need to pay attention (Lancet Low Back Pain Series)",
+        "publication": "The Lancet. 2018;391(10137):2356-2367",
+        "url": "https://doi.org/10.1016/S0140-6736(18)30480-X",
+        "summary": {
+          "ca": "Paradigma biopsicosocial i càrrega global de discapacitat del dolor lumbar.",
+          "es": "Paradigma biopsicosocial y carga global de discapacidad del dolor lumbar."
+        }
+      },
+      {
+        "id": "EV_2017_MAHER",
+        "year": 2017,
+        "authors": "Maher C, Underwood M, Buchbinder R",
+        "title": "Non-specific low back pain",
+        "publication": "The Lancet. 2017;389(10070):736-747",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27745712/",
+        "summary": {
+          "ca": "Història natural favorable del dolor lumbar inespecífic, triatge diagnòstic i tractaments basats en evidència.",
+          "es": "Historia natural favorable del dolor lumbar inespecífico, triaje diagnóstico y tratamientos basados en evidencia."
+        }
+      },
+      {
+        "id": "EV_2015_JUANOLA",
+        "year": 2015,
+        "authors": "Juanola-Roura X, Collantes-Estévez E, León-Vázquez F, et al.",
+        "title": "Recomendaciones para la detección, investigación y derivación del dolor lumbar inflamatorio en Atención Primaria",
+        "publication": "Reumatol Clin. 2015;11(2):90-98",
+        "url": "https://doi.org/10.1016/j.reuma.2014.04.007",
+        "summary": {
+          "ca": "Consens clínic espanyol per aplicar els criteris ASAS a Atenció Primària i coordinar derivació a Reumatologia.",
+          "es": "Consenso clínico español para aplicar los criterios ASAS en Atención Primaria y coordinar derivación a Reumatología."
+        }
+      },
+      {
+        "id": "EV_2012_SMART",
+        "year": 2012,
+        "authors": "Smart KM, Blake C, Staines A, Doody C",
+        "title": "Mechanisms-based classifications of musculoskeletal pain: Part 2 of 3: Symptoms and signs of peripheral neuropathic pain",
+        "publication": "Man Ther. 2012;17(4):345-351",
+        "url": "https://doi.org/10.1016/j.math.2012.03.002",
+        "summary": {
+          "ca": "Validació del clúster de 3 criteris clínics per a dolor neuropàtic perifèric (Sensibilitat 86.3%, Especificitat 96.0%, +LR 21.5).",
+          "es": "Validación del clúster de 3 criterios clínicos para dolor neuropático periférico (Sensibilidad 86.3%, Especificidad 96.0%, +LR 21.5)."
+        }
+      },
+      {
+        "id": "EV_2008_HILL_SBST",
+        "year": 2008,
+        "authors": "Hill JC, Dunn KM, Lewis M, et al.",
+        "title": "A primary care back pain screening tool: identifying patient subgroups for initial treatment (STarT Back)",
+        "publication": "Arthritis Rheum. 2008;59(5):632-641",
+        "url": "https://doi.org/10.1002/art.23563",
+        "summary": {
+          "ca": "Validació de l'eina STarT Back de 9 ítems per a estratificació de risc a Atenció Primària.",
+          "es": "Validación de la herramienta STarT Back de 9 ítems para estratificación de riesgo en Atención Primaria."
+        }
+      },
+      {
+        "id": "EV_2008_OSTELO",
+        "year": 2008,
+        "authors": "Ostelo RW, Deyo RA, Stratford P, et al.",
+        "title": "Interpreting change scores for pain and functional status in low back pain (MCID)",
+        "publication": "Spine. 2008;33(1):90-94",
+        "url": "https://doi.org/10.1097/BRS.0b013e31815e3a10",
+        "summary": {
+          "ca": "Consens internacional sobre el Canvi Mínim Clínicament Important (MCID) en EVA, Roland-Morris i Oswestry.",
+          "es": "Consenso internacional sobre el Cambio Mínimo Clínicamente Importante (MCID) en EVA, Roland-Morris y Oswestry."
+        }
+      }
+    ]
+  }
+}

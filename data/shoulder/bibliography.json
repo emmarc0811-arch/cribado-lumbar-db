@@ -1,0 +1,258 @@
+{
+  "bibliography": {
+    "section_1_clinical_practice_guidelines_by_year": [
+      {
+        "id": "GPC_2025_JOSPT",
+        "year": 2025,
+        "organization": "APTA / JOSPT",
+        "authors": "Desmeules F, Roy JS, Lafrance S, et al.",
+        "title": "Rotator Cuff Tendinopathy Diagnosis, Nonsurgical Medical Care, and Rehabilitation: A Clinical Practice Guideline",
+        "publication": "J Orthop Sports Phys Ther. 2025",
+        "summary": {
+          "ca": "Guia clínica de referència: exercici actiu com a 1a línia (Grau A), clústers Michener/Park (Grau B) i no sol·licitar Eco/RM en les primeres 12 setmanes (Grau F).",
+          "es": "Guía clínica de referencia: ejercicio activo como 1ª línea (Grado A), clústers Michener/Park (Grado B) y no solicitar Eco/RM en las primeras 12 semanas (Grado F)."
+        },
+        "url": "https://doi.org/10.2519/jospt.2025.13182"
+      },
+      {
+        "id": "GPC_2025_AAOS",
+        "year": 2025,
+        "organization": "American Academy of Orthopaedic Surgeons (AAOS)",
+        "authors": "AAOS Work Group",
+        "title": "Clinical Practice Guidelines: Management of Rotator Cuff Injuries & Glenohumeral Joint Osteoarthritis",
+        "publication": "AAOS, 2025",
+        "summary": {
+          "ca": "Evidència forta de millora equivalent entre fisioteràpia i cirurgia en ruptures petites-mitjanes simptomàtiques; desaconsella àcid hialurònic/PRP en artrosi glenohumeral.",
+          "es": "Evidencia fuerte de mejora equivalente entre fisioterapia y cirugía en roturas pequeñas-medianas sintomáticas; desaconseja ácido hialurónico/PRP en artrosis GH."
+        },
+        "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/rotator-cuff-injuries/"
+      },
+      {
+        "id": "GPC_2025_BESS",
+        "year": 2025,
+        "organization": "BESS / BOA",
+        "authors": {
+          "ca": "Thomas M, Rangan A, Rees J, et al.",
+          "es": "Pandey M, Thomas M, Rangan A, Rees J, et al."
+        },
+        "title": {
+          "ca": "BESS/BOA Patient Care Pathways for Shoulder Pain in Primary Care",
+          "es": "BESS/BOA Patient Care Pathways for Shoulder Pain in Primary Care (Subacromial, Frozen Shoulder, GJO, Instability)"
+        },
+        "publication": {
+          "ca": "Shoulder & Elbow / BESS-BOA",
+          "es": "Shoulder & Elbow. 2015-2025;17(6):713-724"
+        },
+        "summary": {
+          "ca": "Vies clíniques d'Atenció Primària: banderes vermelles, diferenciació coll-espatlla, rotació externa passiva i piràmide de decisions compartides.",
+          "es": "Vías clínicas de Atención Primaria: banderas rojas, diferenciación cuello-hombro, rotación externa pasiva, ventana con infiltración CS y pirámide de decisiones compartidas."
+        },
+        "url": "https://bess.ac.uk/bess-boa-patient-care-pathways/"
+      },
+      {
+        "id": "GPC_2024_ALBERTA",
+        "year": 2024,
+        "organization": "Alberta Health Services",
+        "authors": {
+          "ca": "Alberta Primary Care Networks",
+          "es": "Alberta Primary Care Networks / Eubank BHF, et al."
+        },
+        "title": {
+          "ca": "Primary Care Clinical Pathway for Shoulder Pain",
+          "es": "Provincial Shoulder Primary Care Clinical Pathway"
+        },
+        "publication": {
+          "ca": "AHS, revisió 2027",
+          "es": "AHS / BMC Fam Pract. 2021-2024"
+        },
+        "summary": {
+          "ca": "Algorisme pràctic a AP amb llistes de verificació prederivació i restricció d'imatge precoç.",
+          "es": "Algoritmo práctico en AP con listas de verificación pre-derivación y restricción de imagen precoz."
+        },
+        "url": "https://doi.org/10.1186/s12875-021-01539-y"
+      },
+      {
+        "id": "GPC_2022_CATSALUT",
+        "year": 2022,
+        "organization": "CatSalut / ICS",
+        "authors": "Departament de Salut — Generalitat de Catalunya",
+        "title": "Pla de Rehabilitació de Catalunya 2022 i Pla Funcional FisioAPiC",
+        "publication": "Generalitat de Catalunya, 2022",
+        "summary": {
+          "ca": "Estratificació de complexitat funcional (6-19 pts, CIM-10 + CIF) per a la coordinació entre FisioAPiC i Servei de Rehabilitació.",
+          "es": "Estratificación de complejidad funcional (6-19 pts, CIM-10 + CIF) para coordinación entre FisioAPiC y Servei de Rehabilitació."
+        },
+        "url": "https://salutweb.gencat.cat/ca/ambits-actuacio/linies-dactuacio/plans-sectorials/pla-rehabilitacio-catalunya/"
+      },
+      {
+        "id": "GPC_ACR",
+        "year": 2022,
+        "organization": "American College of Radiology (ACR)",
+        "authors": "ACR Expert Panel on Musculoskeletal Imaging",
+        "title": "ACR Appropriateness Criteria: Acute & Chronic Shoulder Pain",
+        "publication": "JACR",
+        "summary": {
+          "ca": "Adequació de radiografia inicial en trauma/rigidesa i preferència per ecografia enfront de RM rutinària després del fracàs conservador.",
+          "es": "Adecuación de radiografía inicial en trauma/rigidez y preferencia por ecografía frente a RM rutinaria tras fracaso conservador."
+        },
+        "url": "https://acsearch.acr.org/docs/3101482/Narrative/"
+      },
+      {
+        "id": "GPC_2013_KELLEY",
+        "year": 2013,
+        "organization": "APTA Orthopaedic Section",
+        "authors": "Kelley MJ, Shaffer MA, Kuhn JE, et al.",
+        "title": "Shoulder Pain and Mobility Deficits: Adhesive Capsulitis (ICF-linked CPG)",
+        "publication": "J Orthop Sports Phys Ther. 2013;43(5):A1-A31",
+        "summary": {
+          "ca": "Classificació basada en dèficits CIF i nivells operatius d'irritabilitat tissular.",
+          "es": "Clasificación basada en déficits CIF y niveles operativos de irritabilidad tisular."
+        },
+        "url": "https://doi.org/10.2519/jospt.2013.0302"
+      }
+    ],
+    "section_2_supporting_scientific_evidence_by_year": [
+      {
+        "id": "EV_2026_COOK",
+        "year": 2026,
+        "authors": "Cook T, et al.",
+        "title": "Sussex MSK Health Trial: Relative force indices (HHD) and psychometric scales (PSEQ, PCS, TSK-11) with SPADI in RCRSP",
+        "publication": {
+          "ca": "2026",
+          "es": "JOSPT Methods. 2026"
+        },
+        "summary": {
+          "ca": "Demostra major pes predictiu d'autoeficàcia (PSEQ), catastrofisme (PCS) i kinesiofòbia (TSK-11) sobre SPADI enfront de força aïllada.",
+          "es": "Demuestra mayor peso predictivo de autoeficacia (PSEQ), catastrofismo (PCS) y kinesiofobia (TSK-11) sobre SPADI frente a fuerza aislada."
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sussex+MSK+Health+RCRSP+SPADI+PSEQ"
+      },
+      {
+        "id": "EV_2024_SINGH",
+        "year": 2024,
+        "authors": "Singh V, Berry A, Cramp F",
+        "title": "Rotator cuff-related shoulder pain (RCRSP): patient interviews on barriers and enablers to rehabilitation exercises",
+        "publication": "BMJ Open Sport Exerc Med. 2024;10(4):e001978",
+        "summary": {
+          "ca": "Barreres i facilitadors d'adherència a l'exercici terapèutic en SDRMR / RCRSP.",
+          "es": "Barreras y facilitadores de adherencia al ejercicio terapéutico en RCRSP."
+        },
+        "url": "https://doi.org/10.1136/bmjsem-2024-001978"
+      },
+      {
+        "id": "EV_2021_CHAMORRO",
+        "year": 2021,
+        "authors": "Chamorro C, et al.",
+        "title": "Absolute reliability and concurrent validity of hand-held dynamometry for shoulder strength",
+        "publication": "Int J Environ Res Public Health. 2021",
+        "summary": {
+          "ca": "Fiabilitat intraavaluador excel·lent (ICC 0.91-0.99) de la dinamometria estabilitzada amb cinxa.",
+          "es": "Fiabilidad intraevaluador excelente (ICC 0.91-0.99) de la dinamometría estabilizada con cincha."
+        },
+        "url": "https://doi.org/10.3390/ijerph18179293"
+      },
+      {
+        "id": "EV_2020_RANGAN",
+        "year": 2020,
+        "authors": "Rangan A, et al. (UK FROST)",
+        "title": "Management of adults with primary frozen shoulder in secondary care",
+        "publication": "The Lancet. 2020",
+        "summary": {
+          "ca": "Evidència comparativa en espatlla congelada: fisioteràpia estructurada amb infiltració de corticosteroide com a opció costefectiva.",
+          "es": "Evidencia comparativa en hombro congelado: fisioterapia estructurada con infiltración de corticosteroide como opción coste-efectiva."
+        },
+        "url": "https://doi.org/10.1016/S0140-6736(20)31965-6"
+      },
+      {
+        "id": "EV_2017_ROSAS",
+        "year": 2017,
+        "authors": "Rosas S, et al.",
+        "title": "Clinical evaluation of long head of biceps tendinopathy (Uppercut + palpation cluster)",
+        "publication": "2017",
+        "summary": {
+          "ca": "Clúster bicipital amb Sn 88.3% i Sp 93.3%.",
+          "es": "Clúster bicipital con Sn 88.3% y Sp 93.3%."
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rosas+Uppercut+biceps+tendinopathy+cluster"
+      },
+      {
+        "id": "EV_2016_LEWIS",
+        "year": 2016,
+        "authors": "Lewis J",
+        "title": "Rotator cuff related shoulder pain: Assessment, management and uncertainties",
+        "publication": {
+          "ca": "Man Ther. 2016",
+          "es": "Man Ther. 2016;23:57-68"
+        },
+        "summary": {
+          "ca": "Introducció del paradigma SDRMR / RCRSP enfront del pinçament subacromial clàssic.",
+          "es": "Introducción del paradigma RCRSP frente al pinzamiento subacromial clásico."
+        },
+        "url": "https://doi.org/10.1016/j.math.2016.03.009"
+      },
+      {
+        "id": "EV_2015_MCCLURE",
+        "year": 2015,
+        "authors": "McClure PW, Michener LA",
+        "title": "Staged Approach for Rehabilitation Classification: Shoulder Disorders (STAR-Shoulder)",
+        "publication": "Phys Ther. 2015;95(5):791-800",
+        "summary": {
+          "ca": "Marc operatiu de classificació per irritabilitat tissular (Alta, Moderada, Baixa) per dosificar l'estrès físic.",
+          "es": "Marco operativo de clasificación por irritabilidad tisular (Alta, Moderada, Baja) para dosificar el estrés físico."
+        },
+        "url": "https://doi.org/10.2522/ptj.20140156"
+      },
+      {
+        "id": "EV_2012_HEGEDUS",
+        "year": 2012,
+        "authors": "Hegedus EJ, Goode AP, Cook CE, et al.",
+        "title": "Which physical examination tests provide clinicians with the most value when examining the shoulder?",
+        "publication": {
+          "ca": "Br J Sports Med. 2012",
+          "es": "Br J Sports Med. 2012;46(14):964-978"
+        },
+        "summary": {
+          "ca": "Metaanàlisi psicomètrica de proves especials d'espatlla (SnNout, SpPin, inestabilitat Sp 99%).",
+          "es": "Metaanálisis psicométrico de pruebas especiales de hombro (SnNout, SpPin, inestabilidad Sp 99%)."
+        },
+        "url": "https://doi.org/10.1136/bjsports-2012-091066"
+      },
+      {
+        "id": "EV_2010_KUIJPERS",
+        "year": 2010,
+        "authors": "Kuijpers T, van der Windt DA, et al.",
+        "title": "A clinical prediction rule for the prognosis of shoulder pain in general practice",
+        "publication": "Pain / Primary Care, 2006-2010",
+        "summary": {
+          "ca": "Regla pronòstica en AP: alta intensitat basal + treball repetitiu prediuen persistència a 6 setmanes.",
+          "es": "Regla pronóstica en AP: alta intensidad basal + trabajo repetitivo predicen persistencia a 6 semanas."
+        },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1635047/"
+      },
+      {
+        "id": "EV_2009_MICHENER",
+        "year": 2009,
+        "authors": "Michener LA, Walsworth MK, Doukas WC, Murphy KP",
+        "title": "Reliability and diagnostic accuracy of 5 physical examination tests and combination of tests for subacromial impingement",
+        "publication": "Arch Phys Med Rehabil. 2009",
+        "summary": {
+          "ca": "Clúster de 5 proves (≥3/5: Sn 75%, Sp 74%, +LR 2.93).",
+          "es": "Clúster de 5 pruebas (≥3/5: Sn 75%, Sp 74%, +LR 2.93)."
+        },
+        "url": "https://doi.org/10.1016/j.apmr.2009.05.015"
+      },
+      {
+        "id": "EV_2005_PARK",
+        "year": 2005,
+        "authors": "Park HB, Yokota A, Gill HS, El Rassi G, McFarland EG",
+        "title": "Diagnostic accuracy of clinical tests for the different degrees of subacromial impingement syndrome",
+        "publication": "J Bone Joint Surg Am. 2005",
+        "summary": {
+          "ca": "Clúster de Park per a ruptura completa (Arc dolorós + Drop-Arm + debilitat RE: +LR 15.57, 91% prob. post-test).",
+          "es": "Clúster de Park para rotura completa (Arco doloroso + Drop-Arm + debilidad RE: +LR 15.57, 91% prob. post-test)."
+        },
+        "url": "https://doi.org/10.2106/JBJS.D.02335"
+      }
+    ]
+  }
+}

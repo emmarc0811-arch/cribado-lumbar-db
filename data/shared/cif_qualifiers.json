@@ -1,0 +1,401 @@
+{
+  "bsd_scale": [
+    {
+      "value": 0,
+      "label": {
+        "ca": "Sense problema (0-4%)",
+        "es": "Sin problema (0-4%)"
+      },
+      "impact": {
+        "ca": "Funció/activitat preservada. Compatible amb Baixa Complexitat (FisioAPiC).",
+        "es": "Función/actividad preservada. Compatible con Baja Complejidad (FisioAPiC)."
+      },
+      "breaks_low_complexity": false
+    },
+    {
+      "value": 1,
+      "label": {
+        "ca": "Problema LLEUGER (5-24%)",
+        "es": "Problema LIGERO (5-24%)"
+      },
+      "impact": {
+        "ca": "Limitació lleu puntual que no impedeix autonomia ni AVD. Compatible amb Baixa Complexitat (FisioAPiC).",
+        "es": "Limitación leve puntual que no impide autonomía ni AVD. Compatible con Baja Complejidad (FisioAPiC)."
+      },
+      "breaks_low_complexity": false
+    },
+    {
+      "value": 2,
+      "label": {
+        "ca": "Problema MODERAT (25-49%)",
+        "es": "Problema MODERADO (25-49%)"
+      },
+      "impact": {
+        "ca": "Dificultat apreciable en la tasca diària que requereix adaptació. Valorar amb EVA, RMDQ i Prova de terra.",
+        "es": "Dificultad apreciable en la tarea diaria que requiere adaptación. Valorar con EVA, RMDQ y prueba de suelo."
+      },
+      "breaks_low_complexity": false
+    },
+    {
+      "value": 3,
+      "label": {
+        "ca": "Problema GREU (50-95%)",
+        "es": "Problema GRAVE (50-95%)"
+      },
+      "impact": {
+        "ca": "Restricció funcional severa que impedeix l'activitat habitual de forma autònoma. TRENCA baixa complexitat -> SR.",
+        "es": "Restricción funcional severa que impide la actividad habitual de forma autónoma. ROMPE baja complejidad -> SR."
+      },
+      "breaks_low_complexity": true
+    },
+    {
+      "value": 4,
+      "label": {
+        "ca": "Problema COMPLET (96-100%)",
+        "es": "Problema COMPLETO (96-100%)"
+      },
+      "impact": {
+        "ca": "Incapacitat total per realitzar l'activitat. Alta complexitat funcional -> SR / Especialitzada.",
+        "es": "Incapacidad total para realizar la actividad. Alta complejidad funcional -> SR / Especializada."
+      },
+      "breaks_low_complexity": true
+    }
+  ],
+  "e_environment_scale": [
+    {
+      "value": -4,
+      "label": "Barrera COMPLETA (-4)",
+      "impact": {
+        "ca": "Obstacle institucional/laboral/familiar total que bloqueja recuperació (multidisciplinari).",
+        "es": "Obstáculo institucional/laboral/familiar total que bloquea recuperación (multidisciplinar)."
+      }
+    },
+    {
+      "value": -3,
+      "label": {
+        "ca": "Barrera GREU (-3)",
+        "es": "Barrera GRAVE (-3)"
+      },
+      "impact": {
+        "ca": "Barrera severa (litigi, conflicte laboral o sobreprotecció greu).",
+        "es": "Barrera severa (litigio, conflicto laboral o sobreprotección grave)."
+      }
+    },
+    {
+      "value": -2,
+      "label": "Barrera MODERADA (-2)",
+      "impact": {
+        "ca": "Dificultat contextual rellevant (lloc sense adaptar o estrès laboral).",
+        "es": "Dificultad contextual relevante (puesto sin adaptar o estrés laboral)."
+      }
+    },
+    {
+      "value": -1,
+      "label": {
+        "ca": "Barrera LLEUGERA (-1)",
+        "es": "Barrera LIGERA (-1)"
+      },
+      "impact": {
+        "ca": "Petit obstacle manejable amb pautes educatives.",
+        "es": "Pequeño obstáculo manejable con pautas educativas."
+      }
+    },
+    {
+      "value": 0,
+      "label": {
+        "ca": "Neutre (0)",
+        "es": "Neutro (0)"
+      },
+      "impact": {
+        "ca": "Sense impacte rellevant.",
+        "es": "Sin impacto relevante."
+      }
+    },
+    {
+      "value": 1,
+      "label": {
+        "ca": "Facilitador LLEUGER (+1)",
+        "es": "Facilitador LIGERO (+1)"
+      },
+      "impact": {
+        "ca": "Suport contextual puntual.",
+        "es": "Apoyo contextual puntual."
+      }
+    },
+    {
+      "value": 2,
+      "label": {
+        "ca": "Facilitador MODERAT (+2)",
+        "es": "Facilitador MODERADO (+2)"
+      },
+      "impact": {
+        "ca": "Bon suport familiar/laboral que ajuda a mantenir activitat.",
+        "es": "Buen apoyo familiar/laboral que ayuda a mantener actividad."
+      }
+    },
+    {
+      "value": 3,
+      "label": {
+        "ca": "Facilitador ALT (+3)",
+        "es": "Facilitador ALTO (+3)"
+      },
+      "impact": {
+        "ca": "Entorn molt favorable i adaptat.",
+        "es": "Entorno muy favorable y adaptado."
+      }
+    },
+    {
+      "value": 4,
+      "label": {
+        "ca": "Facilitador COMPLET (+4)",
+        "es": "Facilitador COMPLETO (+4)"
+      },
+      "impact": {
+        "ca": "Suport òptim (Bandera Rosa protectora).",
+        "es": "Soporte óptimo (Bandera Rosa protectora)."
+      }
+    }
+  ],
+  "pathology_overrides": {
+    "lumbar": {
+      "bsd_scale": {
+        "0": {
+          "value": 0,
+          "label": {
+            "ca": "Sense problema (0-4%)",
+            "es": "Sin problema (0-4%)"
+          },
+          "impact": {
+            "ca": "Funció/activitat preservada. Compatible amb Baixa Complexitat (FisioAPiC).",
+            "es": "Función/actividad preservada. Compatible con Baja Complejidad (FisioAPiC)."
+          },
+          "breaks_low_complexity": false
+        },
+        "1": {
+          "value": 1,
+          "label": {
+            "ca": "Problema LLEUGER (5-24%)",
+            "es": "Problema LIGERO (5-24%)"
+          },
+          "impact": {
+            "ca": "Limitació lleu puntual que no impedeix autonomia ni AVD. Compatible amb Baixa Complexitat (FisioAPiC).",
+            "es": "Limitación leve puntual que no impide autonomía ni AVD. Compatible con Baja Complejidad (FisioAPiC)."
+          },
+          "breaks_low_complexity": false
+        },
+        "2": {
+          "value": 2,
+          "label": {
+            "ca": "Problema MODERAT (25-49%)",
+            "es": "Problema MODERADO (25-49%)"
+          },
+          "impact": {
+            "ca": "Dificultat apreciable en la tasca diària que requereix adaptació. Valorar amb EVA, RMDQ i Prova de terra.",
+            "es": "Dificultad apreciable en la tarea diaria que requiere adaptación. Valorar con EVA, RMDQ y prueba de suelo."
+          },
+          "breaks_low_complexity": false
+        },
+        "3": {
+          "value": 3,
+          "label": {
+            "ca": "Problema GREU (50-95%)",
+            "es": "Problema GRAVE (50-95%)"
+          },
+          "impact": {
+            "ca": "Restricció funcional severa que impedeix l'activitat habitual de forma autònoma. TRENCA baixa complexitat -> SR.",
+            "es": "Restricción funcional severa que impide la actividad habitual de forma autónoma. ROMPE baja complejidad -> SR."
+          },
+          "breaks_low_complexity": true
+        },
+        "4": {
+          "value": 4,
+          "label": {
+            "ca": "Problema COMPLET (96-100%)",
+            "es": "Problema COMPLETO (96-100%)"
+          },
+          "impact": {
+            "ca": "Incapacitat total per realitzar l'activitat. Alta complexitat funcional -> SR / Especialitzada.",
+            "es": "Incapacidad total para realizar la actividad. Alta complejidad funcional -> SR / Especializada."
+          },
+          "breaks_low_complexity": true
+        }
+      },
+      "e_environment_scale": {
+        "-4": {
+          "value": -4,
+          "label": "Barrera COMPLETA (-4)",
+          "impact": {
+            "ca": "Obstacle institucional/laboral/familiar total que bloqueja recuperació (multidisciplinari).",
+            "es": "Obstáculo institucional/laboral/familiar total que bloquea recuperación (multidisciplinar)."
+          }
+        },
+        "-3": {
+          "value": -3,
+          "label": {
+            "ca": "Barrera GREU (-3)",
+            "es": "Barrera GRAVE (-3)"
+          },
+          "impact": {
+            "ca": "Barrera severa (litigi, conflicte laboral o sobreprotecció greu).",
+            "es": "Barrera severa (litigio, conflicto laboral o sobreprotección grave)."
+          }
+        },
+        "-2": {
+          "value": -2,
+          "label": "Barrera MODERADA (-2)",
+          "impact": {
+            "ca": "Dificultat contextual rellevant (lloc sense adaptar o estrès laboral).",
+            "es": "Dificultad contextual relevante (puesto sin adaptar o estrés laboral)."
+          }
+        },
+        "-1": {
+          "value": -1,
+          "label": {
+            "ca": "Barrera LLEUGERA (-1)",
+            "es": "Barrera LIGERA (-1)"
+          },
+          "impact": {
+            "ca": "Petit obstacle manejable amb pautes educatives.",
+            "es": "Pequeño obstáculo manejable con pautas educativas."
+          }
+        },
+        "0": {
+          "value": 0,
+          "label": {
+            "ca": "Neutre (0)",
+            "es": "Neutro (0)"
+          },
+          "impact": {
+            "ca": "Sense impacte rellevant.",
+            "es": "Sin impacto relevante."
+          }
+        },
+        "1": {
+          "value": 1,
+          "label": {
+            "ca": "Facilitador LLEUGER (+1)",
+            "es": "Facilitador LIGERO (+1)"
+          },
+          "impact": {
+            "ca": "Suport contextual puntual.",
+            "es": "Apoyo contextual puntual."
+          }
+        },
+        "2": {
+          "value": 2,
+          "label": {
+            "ca": "Facilitador MODERAT (+2)",
+            "es": "Facilitador MODERADO (+2)"
+          },
+          "impact": {
+            "ca": "Bon suport familiar/laboral que ajuda a mantenir activitat.",
+            "es": "Buen apoyo familiar/laboral que ayuda a mantener actividad."
+          }
+        },
+        "3": {
+          "value": 3,
+          "label": {
+            "ca": "Facilitador ALT (+3)",
+            "es": "Facilitador ALTO (+3)"
+          },
+          "impact": {
+            "ca": "Entorn molt favorable i adaptat.",
+            "es": "Entorno muy favorable y adaptado."
+          }
+        },
+        "4": {
+          "value": 4,
+          "label": {
+            "ca": "Facilitador COMPLET (+4)",
+            "es": "Facilitador COMPLETO (+4)"
+          },
+          "impact": {
+            "ca": "Suport òptim (Bandera Rosa protectora).",
+            "es": "Soporte óptimo (Bandera Rosa protectora)."
+          }
+        }
+      }
+    },
+    "shoulder": {
+      "bsd_scale": {
+        "0": {
+          "value": 0,
+          "label": "Sin problema (0-4%)",
+          "impact": "Función/actividad preservada. Compatible con Baja Complejidad (FisioAPiC).",
+          "breaks_low_complexity": false
+        },
+        "1": {
+          "value": 1,
+          "label": "Problema LIGERO (5-24%)",
+          "impact": "Limitación leve puntual que no impide autonomía ni AVD. Compatible con Baja Complejidad (FisioAPiC).",
+          "breaks_low_complexity": false
+        },
+        "2": {
+          "value": 2,
+          "label": "Problema MODERADO (25-49%)",
+          "impact": "Dificultad apreciable en tareas overhead/AVD que requiere adaptación. Compatible con FisioAPiC.",
+          "breaks_low_complexity": false
+        },
+        "3": {
+          "value": 3,
+          "label": "Problema GRAVE (50-95%)",
+          "impact": "Restricción funcional severa que impide la actividad habitual de forma autónoma. ROMPE baja complejidad -> SR.",
+          "breaks_low_complexity": true
+        },
+        "4": {
+          "value": 4,
+          "label": "Problema COMPLETO (96-100%)",
+          "impact": "Incapacidad total para realizar la actividad. Alta complejidad funcional -> SR / Especializada.",
+          "breaks_low_complexity": true
+        }
+      },
+      "e_environment_scale": {
+        "-4": {
+          "value": -4,
+          "label": "Barrera COMPLETA (-4)",
+          "impact": "Obstáculo institucional/laboral/familiar total que bloquea recuperación (multidisciplinar)."
+        },
+        "-3": {
+          "value": -3,
+          "label": "Barrera GRAVE (-3)",
+          "impact": "Barrera severa (litigio, conflicto laboral o sobreprotección grave)."
+        },
+        "-2": {
+          "value": -2,
+          "label": "Barrera MODERADA (-2)",
+          "impact": "Dificultad contextual relevante (trabajo repetitivo overhead sin adaptar o estrés laboral)."
+        },
+        "-1": {
+          "value": -1,
+          "label": "Barrera LIGERA (-1)",
+          "impact": "Pequeño obstáculo manejable con pautas educativas."
+        },
+        "0": {
+          "value": 0,
+          "label": "Neutro (0)",
+          "impact": "Sin impacto relevante."
+        },
+        "1": {
+          "value": 1,
+          "label": "Facilitador LIGERO (+1)",
+          "impact": "Apoyo contextual puntual."
+        },
+        "2": {
+          "value": 2,
+          "label": "Facilitador MODERADO (+2)",
+          "impact": "Buen apoyo familiar/laboral que ayuda a mantener actividad."
+        },
+        "3": {
+          "value": 3,
+          "label": "Facilitador ALTO (+3)",
+          "impact": "Entorno muy favorable y adaptado."
+        },
+        "4": {
+          "value": 4,
+          "label": "Facilitador COMPLETO (+4)",
+          "impact": "Soporte óptimo (Bandera Rosa protectora)."
+        }
+      }
+    }
+  }
+}

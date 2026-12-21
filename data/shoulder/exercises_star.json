@@ -1,0 +1,638 @@
+{
+  "exercise_prescription_engine": {
+    "id": "STAR_SHOULDER_EXERCISE_PRESCRIBER",
+    "source_authority": {
+      "ca": "Model STAR-Shoulder (McClure & Michener 2015; Kelley et al. 2013), GPC JOSPT 2025 (Desmeules et al.), Guia SEFID i Formació Col·legi de Fisioterapeutes de Catalunya",
+      "es": "Modelo STAR-Shoulder (McClure & Michener 2015; Kelley et al. 2013), GPC JOSPT 2025 (Desmeules et al.), Guía SEFID y Formación Col·legi de Fisioterapeutes de Catalunya"
+    },
+    "location_in_app": {
+      "ca": "Desplegable interactiu dins de la Secció 4 ('Pla d'Acció') a la Vista 2 d'Informe",
+      "es": "Desplegable interactivo dentro de la Sección 4 ('Plan de Acción') en la Vista 2 de Informe"
+    },
+    "trigger_label": {
+      "ca": "Prescripció d'Exercici Terapèutic per Irritabilitat Tissular (STAR-Shoulder, FITT, Semàfor 24-48h i PDF)",
+      "es": "Prescripción de Ejercicio Terapéutico por Irritabilidad Tisular (STAR-Shoulder, FITT, Semáforo 24-48h y PDF)"
+    },
+    "default_open": false,
+    "pdf_delivery_architecture": {
+      "recommended_mode": "ICS_COVER_PAGE_PLUS_OFFICIAL_CANAL_SALUT_PDF_MERGE",
+      "official_portal_url": "https://canalsalut.gencat.cat/fisioapic-espatlla",
+      "local_pdf_folder_path": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/",
+      "github_raw_pdf_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/",
+      "expected_filenames": [
+        "exercicis-espatlla-S01-2025.pdf",
+        "exercicis-espatlla-S03-2025.pdf",
+        "exercicis-espatlla-S04-2025.pdf",
+        "exercicis-espatlla-S05-2025.pdf",
+        "exercicis-espatlla-S06-2025.pdf",
+        "exercicis-espatlla-S07-2025.pdf"
+      ],
+      "fallback_if_local_pdfs_missing": {
+        "ca": "Si falla la fusió del PDF oficial, descarrega la portada ICS (pauta FITT, exercicis seleccionats, Semàfor 24-48h i QR) i obre canalsalut.gencat.cat/fisioapic-espatlla.",
+        "es": "Si falla la fusión del PDF oficial, descarga la portada ICS (pauta FITT, ejercicios seleccionados, Semáforo 24-48h y QR) y abre canalsalut.gencat.cat/fisioapic-espatlla."
+      }
+    },
+    "traffic_light_24_48h_rules": [
+      {
+        "zone": "VERDE",
+        "pain_range": "0 - 3 / 10",
+        "color": "#15803D",
+        "action": {
+          "ca": "És segur continuar. Molèsties lleus o nul·les durant l'exercici sense risc per al tendó.",
+          "es": "Es seguro continuar. Molestias leves o nulas durante el ejercicio sin riesgo para el tendón."
+        }
+      },
+      {
+        "zone": "AMARILLA",
+        "pain_range": "4 - 5 / 10",
+        "color": "#B45309",
+        "action": {
+          "ca": "Precaució / zona acceptable d'adaptació. Mantenir si el dolor millora o torna al nivell basal en 24-48 hores sense augmentar el dolor nocturn ni de repòs.",
+          "es": "Precaución / zona aceptable de adaptación. Mantener si el dolor mejora o regresa a su nivel basal en 24-48 horas sin aumentar el dolor nocturno ni de reposo."
+        }
+      },
+      {
+        "zone": "ROJA",
+        "pain_range": "> 5 / 10",
+        "color": "#DC2626",
+        "action": {
+          "ca": "Aturar i reavaluar. Detenir l'exercici, descansar i reduir càrrega, palanca o rang en la sessió següent.",
+          "es": "Parar y reevaluar. Detener el ejercicio, descansar y reducir carga, palanca o rango en la siguiente sesión."
+        }
+      }
+    ],
+    "rpe_borg_cr10_reference": [
+      {
+        "rpe": "1-3",
+        "label": {
+          "ca": "Suau / Descàrrega",
+          "es": "Suave / Descarga"
+        },
+        "meaning": {
+          "ca": "Ideal en Alta Irritabilitat: modulació del dolor sense fatiga ni sobrecàrrega mecànica.",
+          "es": "Ideal en Alta Irritabilidad: modulación del dolor sin fatiga ni sobrecarga mecánica."
+        }
+      },
+      {
+        "rpe": "4-6",
+        "label": {
+          "ca": "Moderat controlat",
+          "es": "Moderado controlado"
+        },
+        "meaning": {
+          "ca": "Ideal en Irritabilitat Moderada: treball muscular clar amb control escapular net.",
+          "es": "Ideal en Irritabilidad Moderada: trabajo muscular claro con control escapular limpio."
+        }
+      },
+      {
+        "rpe": "7-8",
+        "label": {
+          "ca": "Intens controlat (RIR 2-3)",
+          "es": "Intenso controlado (RIR 2-3)"
+        },
+        "meaning": {
+          "ca": "Ideal en Baixa Irritabilitat: estímul de mecanotransducció i sobrecàrrega progressiva.",
+          "es": "Ideal en Baja Irritabilidad: estímulo de mecanotransducción y sobrecarga progresiva."
+        }
+      }
+    ],
+    "irritability_levels": [
+      {
+        "level_id": "STAR_ALTA_IRRITABILIDAD",
+        "stage_code": {
+          "ca": "Nivell 1 · Alta Irritabilitat",
+          "es": "Nivel 1 · Alta Irritabilidad"
+        },
+        "traffic_light_badge": {
+          "ca": "Semàfor Vermell / Protecció Relativa",
+          "es": "Semáforo Rojo / Protección Relativa"
+        },
+        "official_title": {
+          "ca": "Fase 1 · Modulació del Dolor, Protecció Relativa i Isomètrics Analgèsics",
+          "es": "Fase 1 · Modulación del Dolor, Protección Relativa e Isométricos Analgésicos"
+        },
+        "local_pdf_filename": "exercicis-espatlla-S01-2025.pdf",
+        "clinical_auto_selection_criteria": {
+          "ca": "Dolor alt (EVA ≥ 7/10), dolor constant en repòs o nocturn que impedeix dormir sobre el costat afectat, dolor abans del final del rang (EROM), AROM < PROM per dolor o alta kinesiofòbia (TSK-11 elevada).",
+          "es": "Dolor alto (EVA ≥ 7/10), dolor constante en reposo o nocturno que impide dormir sobre el lado afecto, dolor antes del final del rango (EROM), AROM < PROM por dolor o alta kinesiofobia (TSK-11 ≥ 27)."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "10 - 15 minuts per sessió",
+            "es": "10 - 15 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "Diari (4 - 7 dies/setmana) en dosis breus i no fatigants",
+            "es": "Diario (4 - 7 días/semana) en dosis breves y no fatigantes"
+          },
+          "sets_and_reps_start": {
+            "ca": "Isomètrics: 3 - 5 sèries × 30 - 40 s al 30-50% de força sense dolor agut (descans 60-90 s). Mobilitat assistida: 2 × 8-10 reps suaus.",
+            "es": "Isométricos: 3 - 5 series × 30 - 40 s al 30-50% de fuerza sin dolor agudo (descanso 60-90 s). Movilidad asistida: 2 × 8-10 reps suaves."
+          },
+          "target_rpe": {
+            "ca": "RPE 3 - 4 / 10 (Zona Verda 0-3/10; evitar provocar brots nocturns)",
+            "es": "RPE 3 - 4 / 10 (Zona Verde 0-3/10; evitar provocar brotes nocturnos)"
+          },
+          "aerobic_complement": {
+            "ca": "Caminada diària 20-30 min i modificació relativa de càrregues per sobre del cap (NO immobilitzar amb cabestrell).",
+            "es": "Caminata diaria 20-30 min y modificación relativa de cargas overhead (NO inmovilizar con cabestrillo)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmana 1: Prioritzar el control del dolor nocturn, lliscaments recolzats a taula (més ben tolerats que els pèndols si hi ha kinesiofòbia) i isomètrics submàxims.",
+            "es": "Semana 1: Priorizar control del dolor nocturno, deslizamientos apoyados en mesa (mejor tolerados que péndulos si hay kinesiofobia) e isométricos submáximos."
+          },
+          {
+            "ca": "Setmana 2: Augmentar el rang actiu-assistit sense provocar dolor > 3/10 ni empitjorament en 24-48h.",
+            "es": "Semana 2: Aumentar rango activo-asistido sin provocar dolor > 3/10 ni empeoramiento en 24-48h."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "1 a 3 setmanes",
+          "es": "1 a 3 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "El dolor basal disminueix a ≤ 5-6/10, cedeix el dolor nocturn constant i tolera isomètrics i mobilitat assistida sense repunt a les 24-48 hores.",
+          "es": "Dolor basal disminuye a ≤ 5-6/10, cede el dolor nocturno constante y tolera isométricos y movilidad asistida sin repunte a las 24-48 horas."
+        },
+        "step_back_rule": {
+          "ca": "Si el dolor nocturn empitjora o persisteix un brot > 48h, reduir el temps d'isomètric a 20 s i mantenir només descàrrega i lliscament a taula.",
+          "es": "Si el dolor nocturno empeora o persiste un brote > 48h, reducir tiempo de isométrico a 20 s y mantener solo descarga y deslizamiento en mesa."
+        },
+        "exercises": [
+          {
+            "num": 1,
+            "name": {
+              "ca": "Lliscament anterior recolzat a taula (Tabletop Slide)",
+              "es": "Deslizamiento anterior apoyado en mesa (Tabletop Slide)"
+            },
+            "position": {
+              "ca": "Assegut davant de taula",
+              "es": "Sentado frente a mesa"
+            },
+            "focus": {
+              "ca": "Mobilitat en flexió sense càrrega gravitatòria (ideal si hi ha kinesiofòbia)",
+              "es": "Movilidad en flexión sin carga gravitatoria (ideal si hay kinesiofobia)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": {
+              "ca": "Isomètric de rotació externa en neutre (0° ABD)",
+              "es": "Isométrico de rotación externa en neutro (0° ABD)"
+            },
+            "position": {
+              "ca": "Dret al costat de paret / marc de porta",
+              "es": "De pie junto a pared / marco de puerta"
+            },
+            "focus": {
+              "ca": "Analgèsia tendinosa i activació d'infraespinós/rodó menor (3-5 × 30-40 s)",
+              "es": "Analgesia tendinosa y activación infraespinoso/redondo menor (3-5 × 30-40 s)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": {
+              "ca": "Isomètric d'abducció suau en pla escapular",
+              "es": "Isométrico de abducción suave en plano escapular"
+            },
+            "position": {
+              "ca": "Dret contra paret (coixí entre colze i tronc)",
+              "es": "De pie contra pared (cojín entre codo y tronco)"
+            },
+            "focus": {
+              "ca": "Modulació del dolor i coaptació humeral (3-5 × 30-40 s)",
+              "es": "Modulación del dolor y coaptación humeral (3-5 × 30-40 s)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": {
+              "ca": "Retracció i depressió escapular suau (Setting escapular)",
+              "es": "Retracción y depresión escapular suave (Setting escapular)"
+            },
+            "position": {
+              "ca": "Assegut o dret",
+              "es": "Sentado o de pie"
+            },
+            "focus": {
+              "ca": "Control postural cervicotoràcic i descàrrega subacromial",
+              "es": "Control postural cervicotorácico y descarga subacromial"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": {
+              "ca": "Flexió passiva/assistida amb pica en decúbit supí",
+              "es": "Flexión pasiva/asistida con pica en decúbito supino"
+            },
+            "position": {
+              "ca": "Supí (llit/màrfega)",
+              "es": "Supino (cama/colchoneta)"
+            },
+            "focus": {
+              "ca": "Mantenir el rang sense vèncer la gravetat en fase irritable",
+              "es": "Mantener rango sin vencer gravedad en fase irritable"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": {
+              "ca": "Mobilitat toràcica suau en extensió assegut",
+              "es": "Movilidad torácica suave en extensión sentado"
+            },
+            "position": {
+              "ca": "Assegut amb respatller",
+              "es": "Sentado con respaldo"
+            },
+            "focus": {
+              "ca": "Optimitzar l'extensió C7-T4 per descarregar l'espai subacromial",
+              "es": "Optimizar extensión C7-T4 para descargar el espacio subacromial"
+            },
+            "default_selected": true
+          }
+        ]
+      },
+      {
+        "level_id": "STAR_MODERADA_IRRITABILIDAD",
+        "stage_code": {
+          "ca": "Nivell 2 · Moderada Irritabilitat",
+          "es": "Nivel 2 · Moderada Irritabilidad"
+        },
+        "traffic_light_badge": {
+          "ca": "Semàfor Groc / Càrrega Controlada",
+          "es": "Semáforo Amarillo / Carga Controlada"
+        },
+        "official_title": {
+          "ca": "Fase 2 · Enfortiment Progressiu del Maneguet, Control Escapular i Cadena Cinètica",
+          "es": "Fase 2 · Fortalecimiento Progresivo del Manguito, Control Escapular y Cadena Cinética"
+        },
+        "local_pdf_filename": "exercicis-espatlla-S04-2025.pdf",
+        "clinical_auto_selection_criteria": {
+          "ca": "Dolor moderat (EVA 4 - 6/10), dolor en repòs o nocturn només intermitent, dolor únicament al final del rang (EROM), AROM i PROM similars i discapacitat moderada (SPADI 30 - 60%).",
+          "es": "Dolor moderado (EVA 4 - 6/10), dolor en reposo o nocturno solo intermitente, dolor únicamente al final del rango (EROM), AROM y PROM similares y discapacidad moderada (SPADI 30 - 60%)."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "20 - 30 minuts per sessió",
+            "es": "20 - 30 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "3 - 4 dies/setmana (en dies alterns per a exercicis de força: descans 48h)",
+            "es": "3 - 4 días/semana (en días alternos para ejercicios de fuerza: descanso 48h)"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 sèries × 10 - 12 repeticions (tempo controlat 2-3 s pujada / 3 s baixada; descans 60-90 s)",
+            "es": "3 series × 10 - 12 repeticiones (tempo controlado 2-3 s subida / 3 s bajada; descanso 60-90 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 5 - 6 / 10 (Zona Verda-Groga ≤ 4-5/10 amb retorn basal en < 24-48h)",
+            "es": "RPE 5 - 6 / 10 (Zona Verde-Amarilla ≤ 4-5/10 con retorno basal en < 24-48h)"
+          },
+          "aerobic_complement": {
+            "ca": "Activitat aeròbica moderada ≥ 150 min/setmana + reincorporació progressiva a tasques fins a nivell d'espatlla.",
+            "es": "Actividad aeróbica moderada ≥ 150 min/semana + reincorporación progresiva a tareas hasta nivel del hombro."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmanes 1-2: Consolidar 3 × 10 reps amb banda elàstica suau/mitjana i control escapular net sense encongir el trapezi superior.",
+            "es": "Semanas 1-2: Consolidar 3 × 10 reps con banda elástica suave/media y control escapular limpio sin encoger el trapecio superior."
+          },
+          {
+            "ca": "Setmanes 3-4: Progressar a 3 × 12-15 reps, augmentar la resistència de la banda o elevar el pla de treball progressivament.",
+            "es": "Semanas 3-4: Progresar a 3 × 12-15 reps, aumentar resistencia de banda o elevar el plano de trabajo progresivamente."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "3 a 4 setmanes",
+          "es": "3 a 4 semanas"
+        },
+        "criteria_to_advance": {
+          "ca": "Completa 3 × 12-15 reps amb RPE ≤ 5/10, AROM funcional simètric gairebé complet, sense dolor nocturn i resposta estable a les 24-48h.",
+          "es": "Completa 3 × 12-15 reps con RPE ≤ 5/10, AROM funcional simétrico casi completo, sin dolor nocturno y respuesta estable a las 24-48h."
+        },
+        "step_back_rule": {
+          "ca": "Si el dolor supera 5/10 durant la sessió o deixa rigidesa/dolor > 48h, reduir la resistència un nivell o baixar a 2 sèries durant una setmana.",
+          "es": "Si el dolor supera 5/10 durante la sesión o deja rigidez/dolor > 48h, reducir resistencia un nivel o bajar a 2 series durante una semana."
+        },
+        "exercises": [
+          {
+            "num": 1,
+            "name": {
+              "ca": "Rotació externa amb banda elàstica a 0° ABD (tovallola sota aixella)",
+              "es": "Rotación externa con banda elástica a 0° ABD (toalla bajo axila)"
+            },
+            "position": {
+              "ca": "Dret",
+              "es": "De pie"
+            },
+            "focus": {
+              "ca": "Enfortiment d'infraespinós/rodó menor amb coaptació",
+              "es": "Fortalecimiento infraespinoso/redondo menor con coaptación"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": {
+              "ca": "Rotació interna amb banda elàstica a 0° ABD",
+              "es": "Rotación interna con banda elástica a 0° ABD"
+            },
+            "position": {
+              "ca": "Dret",
+              "es": "De pie"
+            },
+            "focus": {
+              "ca": "Enfortiment del subescapular (parell de forces anterior)",
+              "es": "Fortalecimiento del subescapular (par de fuerzas anterior)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": {
+              "ca": "Lliscament a paret amb avantbraços i banda (Wall Slide + Serrat)",
+              "es": "Deslizamiento en pared con antebrazos y banda (Wall Slide + Serrato)"
+            },
+            "position": {
+              "ca": "Dret davant de paret",
+              "es": "De pie frente a pared"
+            },
+            "focus": {
+              "ca": "Rotació ascendent escapular i elevació controlada",
+              "es": "Rotación ascendente escapular y elevación controlada"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": {
+              "ca": "Rem baix amb banda elàstica (Low Row)",
+              "es": "Remo bajo con banda elástica (Low Row)"
+            },
+            "position": {
+              "ca": "Dret o assegut",
+              "es": "De pie o sentado"
+            },
+            "focus": {
+              "ca": "Trapezi mitjà/inferior i romboides (estabilitat escapular)",
+              "es": "Trapecio medio/inferior y romboides (estabilidad escapular)"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": {
+              "ca": "Elevació en pla escapular (Scaption / Full Can) amb càrrega lleugera",
+              "es": "Elevación en plano escapular (Scaption / Full Can) con carga ligera"
+            },
+            "position": {
+              "ca": "Dret (polze amunt, 30° anterior)",
+              "es": "De pie (pulgar arriba, 30° anterior)"
+            },
+            "focus": {
+              "ca": "Supraespinós i deltoides amb mínima compressió subacromial",
+              "es": "Supraespinoso y deltoides con mínima compresión subacromial"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": {
+              "ca": "Push-Up Plus a paret",
+              "es": "Push-Up Plus en pared"
+            },
+            "position": {
+              "ca": "Dret recolzat a paret",
+              "es": "De pie apoyado en pared"
+            },
+            "focus": {
+              "ca": "Activació selectiva de serrat anterior en cadena tancada",
+              "es": "Activación selectiva de serrato anterior en cadena cerrada"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name": {
+              "ca": "Integració de cadena cinètica (pas contralateral + elevació)",
+              "es": "Integración de cadena cinética (paso contralateral + elevación)"
+            },
+            "position": {
+              "ca": "Dret",
+              "es": "De pie"
+            },
+            "focus": {
+              "ca": "Transferència de força des del tronc i maluc cap a l'espatlla",
+              "es": "Transferencia de fuerza desde tronco y cadera hacia el hombro"
+            },
+            "default_selected": true
+          }
+        ]
+      },
+      {
+        "level_id": "STAR_BAJA_IRRITABILIDAD",
+        "stage_code": {
+          "ca": "Nivell 3 · Baixa Irritabilitat i Readaptació",
+          "es": "Nivel 3 · Baja Irritabilidad y Readaptación"
+        },
+        "traffic_light_badge": {
+          "ca": "Semàfor Verd / Sobrecàrrega Progressiva",
+          "es": "Semáforo Verde / Sobrecarga Progresiva"
+        },
+        "official_title": {
+          "ca": "Fase 3 · Alta Capacitat Tissular, Resistència Pesada Lenta i Retorn Overhead / Laboral",
+          "es": "Fase 3 · Alta Capacidad Tisular, Resistencia Pesada Lenta y Retorno Overhead / Laboral"
+        },
+        "local_pdf_filename": "exercicis-espatlla-S06-2025.pdf",
+        "clinical_auto_selection_criteria": {
+          "ca": "Dolor baix (EVA ≤ 3/10), absència de dolor nocturn i en repòs, dolor només amb sobrepressió o càrregues altes, AROM = PROM complet i baixa discapacitat (SPADI < 30%).",
+          "es": "Dolor bajo (EVA ≤ 3/10), ausencia de dolor nocturno y en reposo, dolor solo con sobrepresión o cargas altas, AROM = PROM completo y baja discapacidad (SPADI < 30%)."
+        },
+        "dosage": {
+          "session_time_min": {
+            "ca": "30 - 40 minuts per sessió",
+            "es": "30 - 40 minutos por sesión"
+          },
+          "weekly_frequency": {
+            "ca": "2 - 3 dies/setmana (espaiat 48 - 72 h per afavorir la mecanotransducció tendinosa)",
+            "es": "2 - 3 días/semana (espaciado 48 - 72 h para favorecer mecanotransducción tendinosa)"
+          },
+          "sets_and_reps_start": {
+            "ca": "3 - 4 sèries × 8 - 12 repeticions (resistència pesada lenta / heavy slow resistance; descans 90 s)",
+            "es": "3 - 4 series × 8 - 12 repeticiones (resistencia pesada lenta / heavy slow resistance; descanso 90 s)"
+          },
+          "target_rpe": {
+            "ca": "RPE 7 - 8 / 10 (RIR 2-3; tolerància fins a 4/10 sempre que normalitzi en < 24h)",
+            "es": "RPE 7 - 8 / 10 (RIR 2-3; tolerancia hasta 4/10 siempre que normalice en < 24h)"
+          },
+          "aerobic_complement": {
+            "ca": "Retorn complet a esport recreatiu i gestos laborals per sobre del cap (Principi SAID).",
+            "es": "Retorno completo a deporte recreativo y gestos laborales por encima de la cabeza (Principio SAID)."
+          }
+        },
+        "progressive_overload_plan": [
+          {
+            "ca": "Setmanes 1-3: Incrementar càrrega externa (+5-10% en manuella/banda) en rotacions a 90° ABD i premsa overhead controlada.",
+            "es": "Semanas 1-3: Incrementar carga externa (+5-10% en mancuerna/banda) en rotaciones a 90° ABD y prensa overhead controlada."
+          },
+          {
+            "ca": "Setmanes 4-6+: Transferència a gestos específics laborals/esportius (tracció, empenta, diagonals FNP) i manteniment 2 dies/setmana.",
+            "es": "Semanas 4-6+: Transferencia a gestos específicos laborales/deportivos (tracción, empuje, diagonales PNF) y mantenimiento 2 días/semana."
+          }
+        ],
+        "phase_duration_before_next": {
+          "ca": "4 a 6 setmanes (completar cicle de 12 setmanes totals abans de considerar fracàs conservador)",
+          "es": "4 a 6 semanas (completar ciclo de 12 semanas totales antes de considerar fracaso conservador)"
+        },
+        "criteria_to_advance": {
+          "ca": "Alta clínica: SPADI supera MCID (reducció ≥ 13-18 pts), força simètrica en ABD/RE (> 85-90% contralateral), ROM simètric indolor i alta autoeficàcia (PSEQ).",
+          "es": "Alta clínica: SPADI supera MCID (reducción ≥ 13-18 pts), fuerza simétrica en ABD/RE (> 85-90% contralateral), ROM simétrico indoloro y alta autoeficacia (PSEQ)."
+        },
+        "step_back_rule": {
+          "ca": "Davant d'un repunt després de càrrega alta, reduir la càrrega externa un 20% durant 5-7 dies sense abandonar l'entrenament.",
+          "es": "Ante un repunte tras carga alta, reducir carga externa un 20% durante 5-7 días sin abandonar el entrenamiento."
+        },
+        "exercises": [
+          {
+            "num": 1,
+            "name": {
+              "ca": "Rotació externa a 90° d'abducció amb banda/politja",
+              "es": "Rotación externa a 90° de abducción con banda/polea"
+            },
+            "position": {
+              "ca": "Dret o decúbit lateral/pron",
+              "es": "De pie o decúbito lateral/prono"
+            },
+            "focus": {
+              "ca": "Capacitat excèntrica i concèntrica del maneguet en posició funcional overhead",
+              "es": "Capacidad excéntrica y concéntrica del manguito en posición funcional overhead"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 2,
+            "name": {
+              "ca": "Premsa per sobre del cap controlada (Landmine / Overhead Press)",
+              "es": "Prensa por encima de la cabeza controlada (Landmine / Overhead Press)"
+            },
+            "position": {
+              "ca": "Dret (pla escapular)",
+              "es": "De pie (plano escapular)"
+            },
+            "focus": {
+              "ca": "Tolerància real a càrregues per sobre del cap",
+              "es": "Tolerancia real a cargas por encima de la cabeza"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 3,
+            "name": {
+              "ca": "Push-Up Plus en pla inclinat o terra",
+              "es": "Push-Up Plus en plano inclinado o suelo"
+            },
+            "position": {
+              "ca": "Quadrupèdia / planxa inclinada",
+              "es": "Cuadrupedia / plancha inclinada"
+            },
+            "focus": {
+              "ca": "Alta demanda de serrat anterior i estabilitat escapulotoràcica",
+              "es": "Alta demanda de serrato anterior y estabilidad escapulotorácica"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 4,
+            "name": {
+              "ca": "Diagonals funcionals amb banda (D1/D2 FNP)",
+              "es": "Diagonales funcionales con banda (D1/D2 FNP)"
+            },
+            "position": {
+              "ca": "Dret amb cadena cinètica activa",
+              "es": "De pie con cadena cinética activa"
+            },
+            "focus": {
+              "ca": "Coordinació tridimensional maneguet-escàpula-tronc",
+              "es": "Coordinación tridimensional manguito-escápula-tronco"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 5,
+            "name": {
+              "ca": "Y-T-W en pron o inclinat amb manuelles lleugeres",
+              "es": "Y-T-W en prono o inclinado con mancuernas ligeras"
+            },
+            "position": {
+              "ca": "Inclinat / banc",
+              "es": "Inclinado / banco"
+            },
+            "focus": {
+              "ca": "Resistència de trapezi inferior, mitjà i rotadors externs",
+              "es": "Resistencia de trapecio inferior, medio y rotadores externos"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 6,
+            "name": {
+              "ca": "Càrrega excèntrica en abducció / pla escapular (3-4 s baixada)",
+              "es": "Carga excéntrica en abducción / plano escapular (3-4 s bajada)"
+            },
+            "position": {
+              "ca": "Dret amb manuella",
+              "es": "De pie con mancuerna"
+            },
+            "focus": {
+              "ca": "Mecanotransducció tendinosa del supraespinós",
+              "es": "Mecanotransducción tendinosa del supraespinoso"
+            },
+            "default_selected": true
+          },
+          {
+            "num": 7,
+            "name": {
+              "ca": "Transport de càrrega (Farmer's / Bottom-Up Kettlebell Carry)",
+              "es": "Transporte de carga (Farmer's / Bottom-Up Kettlebell Carry)"
+            },
+            "position": {
+              "ca": "Dret caminant",
+              "es": "De pie caminando"
+            },
+            "focus": {
+              "ca": "Coaptació dinàmica glenohumeral i transferència laboral",
+              "es": "Coaptación dinámica glenohumeral y transferencia laboral"
+            },
+            "default_selected": true
+          }
+        ]
+      }
+    ],
+    "safe_dosage_rules_for_patient": [
+      {
+        "ca": "Regla del Semàfor i de les 24-48 hores: dolor en Zona Verda (0-3/10) és segur; en Zona Groga (4-5/10) és acceptable sempre que torni al seu nivell habitual en 24-48h sense empitjorar el dolor nocturn.",
+        "es": "Regla del Semáforo y de las 24-48 horas: dolor en Zona Verde (0-3/10) es seguro; en Zona Amarilla (4-5/10) es aceptable siempre que regrese a su nivel habitual en 24-48h sin empeorar el dolor nocturno."
+      },
+      {
+        "ca": "Biologia del tendó: espacieu les sessions de força 48-72 hores per respectar el cicle de síntesi de col·lagen (mecanotransducció).",
+        "es": "Biología del tendón: espacie las sesiones de fuerza 48-72 horas para respetar el ciclo de síntesis de colágeno (mecanotransducción)."
+      },
+      {
+        "ca": "Constància de 12 setmanes: la millora sòlida del tendó requereix un mínim de 12 setmanes d'exercici progressiu regular.",
+        "es": "Constancia de 12 semanas: la mejora sólida del tendón requiere un mínimo de 12 semanas de ejercicio progresivo regular."
+      },
+      {
+        "ca": "No immobilitzeu el braç (eviteu cabestrell): manteniu l'ús quotidià apropant els colzes al tronc (palanca curta) i feu servir un graó per evitar treball sostingut per sobre dels 90°.",
+        "es": "No inmovilice el brazo (evite cabestrillo): mantenga el uso cotidiano acercando los codos al tronco (palanca corta) y use un escalón para evitar trabajo mantenido por encima de los 90°."
+      }
+    ]
+  }
+}

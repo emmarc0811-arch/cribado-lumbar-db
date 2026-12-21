@@ -1,0 +1,309 @@
+{
+  "catsalut_2022_engine": {
+    "core_principle": {
+      "ca": "Seguint el Pla de Rehabilitació de Catalunya 2022 (CatSalut) + JOSPT 2025 + Guia AP-AE Alt Empordà: una espatlla dolorosa SDRMR atraumàtica sense restricció passiva ≥50%, amb antepulsió >100° i sense sospita cervical/sistèmica és Baixa Complexitat (FisioAPiC 9E / FIS01 sense Ecografia/RM les primeres 12 setmanes). En EVA ≥7 persistent sense bloqueig capsular, valorar 1 infiltració CS de finestra terapèutica a AP abans de derivar a SR.",
+      "es": "En RCRSP atraumático sin signos de alarma, el eje de primera línea es Educación + Ejercicio Terapéutico progresivo durante 12 semanas SIN pruebas de imagen rutinarias (JOSPT 2025 Grado A/F, BESS/BOA 2025, Pla Funcional FisioAPiC). VENTANA TERAPÉUTICA EN AP (EVA ≥ 7): en dolor subagudo/crónico mal controlado (EVA ≥ 7 o alta irritabilidad nocturna) SIN bloqueo capsular severo (RE pasiva conservada) ni infiltración previa, iniciar analgesia a corto plazo y valorar 1 infiltración única de corticosteroide en AP (máx. 2 en total) para abrir ventana terapéutica y ejecutar el plan de ejercicios FisioAPiC, reevaluando a las 6 semanas ANTES de derivar a Servei de Rehabilitació (SR). Derivar a COT solo tras fracaso real de ≥12 semanas (con Rx + Ecografía) o trauma agudo. Si el fracaso se asocia a PainDETECT >19 o TSK-11/PCS elevados -> Circuito Multidisciplinar (no cirugía)."
+    },
+    "priority_rules": [
+      {
+        "priority": 1,
+        "code": "URG_HOSP",
+        "label": {
+          "ca": "Urgències Hospitalàries (Mateix dia / <24h)",
+          "es": "Urgencias Hospitalarias (Mismo día / <24h)"
+        },
+        "color": "#DC2626",
+        "trigger": {
+          "ca": "Artritis sèptica/infecció OR luxació no reduïda OR luxació esternoclavicular posterior OR dolor cardiopulmonar atípic OR sospita ACG (>50a)",
+          "es": "Artritis séptica/infección OR luxación no reducida OR luxación esternoclavicular posterior OR dolor cardiopulmonar atípico OR sospecha ACG (>50a)"
+        }
+      },
+      {
+        "priority": 2,
+        "code": "FAST_TRACK_COT_ONCO",
+        "label": {
+          "ca": "Via Ràpida Especialitzada (COT Prioritària ≤1 setm. / Oncologia ≤2 setm.)",
+          "es": "Vía Rápida Especializada (COT Prioritaria ≤1 sem / Oncología ≤2 sem)"
+        },
+        "color": "#B91C1C",
+        "trigger": {
+          "ca": "Ruptura traumàtica aguda del maneguet (trauma + pèrdua abducció / Park 3/3 / Drop-Arm+ / luxació >40a amb debilitat RE) OR ruptura aguda pectoral/bíceps distal OR fractura Rx OR massa/sospita tumoral",
+          "es": "Rotura traumática aguda del manguito (trauma + pérdida abducción / Park 3/3 / Drop-Arm+ / luxación >40a con debilidad RE) OR rotura aguda pectoral/bíceps distal OR fractura Rx OR masa/sospecha tumoral"
+        }
+      },
+      {
+        "priority": 3,
+        "code": "CERVICAL_OR_REUMA_OR_NEURO",
+        "label": {
+          "ca": "Redirecció Específica (Via Columna Cervical / Reumatologia / Neurologia)",
+          "es": "Redirección Específica (Vía Columna Cervical / Reumatología / Neurología)"
+        },
+        "color": "#EA580C",
+        "trigger": {
+          "ca": "Dolor reproduït per coll o radiculopatia distal al colze (Wainner ≥3/4 / Spurling+) -> Via Cervical | Polimiàlgia (>50a, rigidesa bilateral >45 min) o poliartritis -> Reumatologia (VSG/PCR) | Parsonage-Turner / supraescapular -> Neurologia",
+          "es": "Dolor reproducido por cuello o radiculopatía distal al codo (Wainner ≥3/4 / Spurling+) -> Vía Cervical | Polimialgia (>50a, rigidez bilateral >45 min) o poliartritis -> Reumatología (VSG/PCR) | Parsonage-Turner / supraescapular -> Neurología"
+        }
+      },
+      {
+        "priority": 4,
+        "code": "FISIOAPIC_LOW",
+        "label": {
+          "ca": "Baixa Complexitat — Atenció Primària / FisioAPiC (7-10 pts · 9E / FIS01 · 12 setm. sense imatge)",
+          "es": "Baja Complejidad — Atención Primaria / FisioAPiC (7-10 pts · 9E / FIS01 · 12 sem sin imagen)"
+        },
+        "color": "#15803D",
+        "trigger": {
+          "ca": "SDRMR atraumàtic (Michener ≥3/5), tendinopatia bicipital, AC lleu o inestabilitat atraumàtica sense alarma AND EVA <=6 AND RE passiva conservada (<50% pèrdua) AND antepulsió >100° AND CIF d ≤2 AND EQ-VAS >=60 AND compromís actiu",
+          "es": "RCRSP atraumático (Michener ≥3/5), tendinopatía bicipital, AC leve o inestabilidad atraumática sin alarma AND EVA <=6 AND RE pasiva conservada (<50% pérdida) AND antepulsión >100° AND CIF d <=2 AND EQ-VAS >=60 AND compromiso activo"
+        }
+      },
+      {
+        "priority": 5,
+        "code": "AP_THERAPEUTIC_WINDOW_EVA7",
+        "label": {
+          "ca": "Baixa Complexitat Condicionada — Finestra Terapèutica a AP (Infiltració CS + Analgèsia) → FisioAPiC (Reavaluar 6 setm.)",
+          "es": "Baja Complejidad Condicionada — Ventana Terapéutica en AP (Infiltración CS + Analgesia) → FisioAPiC (Reevaluar 6 sem)"
+        },
+        "color": "#0284C7",
+        "trigger": {
+          "ca": "Quadre subagut/crònic atraumàtic sense alarma ni origen cervical AND (EVA >=7 OR dolor nocturn constant) AND RE passiva conservada (<50% pèrdua) AND sense infiltració prèvia (prior_treatment_step sense infiltració) -> Optimitzar analgèsia + valorar 1 infiltració CS a AP per permetre pla d'exercicis i reavaluar a les 6 setmanes ABANS de derivar a SR",
+          "es": "Cuadro subagudo/crónico atraumático sin alarma ni origen cervical AND (EVA >=7 OR dolor nocturno constante) AND RE pasiva conservada (<50% pérdida) AND sin infiltración previa (prior_treatment_step sin infiltración) -> Optimizar analgesia + valorar 1 infiltración CS en AP para permitir plan de ejercicios y reevaluar a las 6 semanas ANTES de derivar a SR"
+        }
+      },
+      {
+        "priority": 6,
+        "code": "SR_INTERMEDIATE_HIGH",
+        "label": {
+          "ca": "Complexitat Intermèdia-Alta — Servei de Rehabilitació (SR · 11-19 pts)",
+          "es": "Complejidad Intermedia-Alta — Servei de Rehabilitació (SR · 11-19 pts)"
+        },
+        "color": "#B45309",
+        "trigger": {
+          "ca": "Fracàs de finestra terapèutica (infiltració CS realitzada sense millora i persisteix EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidesa passiva ≥50% RE / antepulsió <100° OR Tendinitis calcificant refractària amb límit superat (EVA ≥7/SPADI >60%/infiltració sense millora → ESWT/barbotatge) OR sense compromís actiu OR CIF d >=3 OR EQ-VAS <60 OR fracàs grup FisioAPiC. NOTA: l'artrosi GH i la tendinitis calcificant NO són motiu de derivació per si soles; es decideix pels mateixos punts de tall que el dolor relacionat amb el maneguet (SDRMR)",
+          "es": "Fracaso de ventana terapéutica (infiltración CS realizada sin mejoría y persiste EVA >=7 o SPADI >60%) OR Capsulitis adhesiva / rigidez pasiva ≥50% RE / antepulsión <100° OR Tendinitis calcificante refractaria con límite superado (EVA ≥7/SPADI >60%/infiltración sin mejoría → ESWT/barbotaje) OR sin compromiso activo OR CIF d >=3 OR EQ-VAS <60 OR fracaso grupo FisioAPiC. NOTA: la artrosis GH y la tendinitis calcificante NO son motivo de derivación por sí solas; se decide con los mismos puntos de corte que el dolor relacionado con el manguito (RCRSP)"
+        }
+      },
+      {
+        "priority": 7,
+        "code": "COT_UNIT_SHOULDER",
+        "label": {
+          "ca": "Atenció Secundària — COT / Unitat d'Espatlla (amb Rx + Ecografia)",
+          "es": "Atención Secundaria — COT / Unidad de Hombro (con Rx + Ecografía)"
+        },
+        "color": "#991B1B",
+        "trigger": {
+          "ca": "Fracàs després de cicle complet ≥12 setmanes de fisioteràpia activa ben executada (sense assolir MCID SPADI 8-13 pts) OR Inestabilitat traumàtica recurrent OR Inestabilitat atraumàtica refractària 6m (o visites repetides Urgències / subluxació persistent / IT >3m) OR Artrosi GH avançada refractària (fracàs del tractament conservador) OR SLAP en joves després de 3-6m",
+          "es": "Fracaso tras ciclo completo ≥12 semanas de fisioterapia activa bien ejecutada (sin alcanzar MCID SPADI 8-13 pts) OR Inestabilidad traumática recurrente OR Inestabilidad atraumática refractaria 6m (o visitas repetidas Urgencias / subluxación persistente / IT >3m) OR Artrosis GH avanzada refractaria (fracaso del tratamiento conservador) OR SLAP en jóvenes tras 3-6m"
+        }
+      },
+      {
+        "priority": 8,
+        "code": "MULTIDISCIPLINARY_PAIN",
+        "label": {
+          "ca": "Circuit Multidisciplinari Biopsicosocial (RBEC / Salut Mental / Clínica del Dolor — NO cirurgia)",
+          "es": "Circuito Multidisciplinar Biopsicosocial (RBEC / Salud Mental / Clínica del Dolor — NO cirugía)"
+        },
+        "color": "#7F1D1D",
+        "trigger": {
+          "ca": "Fracàs conservador associat a PainDETECT >19, TSK-11 >=27, PCS >=30, PSEQ <20-30, psicopatologia greu descompensada o conflicte laboral/litigi actiu",
+          "es": "Fracaso conservador asociado a PainDETECT >19, TSK-11 >=27, PCS >=30, PSEQ <20-30, psicopatología grave descompensada o conflicto laboral/litigio activo"
+        }
+      }
+    ],
+    "cutoff_audit_definitions": [
+      {
+        "id": "audit_red_flags",
+        "dimension": {
+          "ca": "Seguretat (Banderes Vermelles d'Espatlla)",
+          "es": "Seguridad (Banderas Rojas de Hombro)"
+        },
+        "low_cutoff": {
+          "ca": "0 banderes vermelles",
+          "es": "0 banderas rojas"
+        },
+        "high_cutoff": {
+          "ca": "≥1 bandera vermella crítica (Urgències mateix dia / Via Ràpida COT-Oncologia)",
+          "es": "≥1 bandera roja crítica (Urgencias mismo día / Vía Rápida COT-Oncología)"
+        }
+      },
+      {
+        "id": "audit_cervical",
+        "dimension": {
+          "ca": "Cribratge Cervical (Coll vs. Espatlla)",
+          "es": "Cribado Cervical (Cuello vs. Hombro)"
+        },
+        "low_cutoff": {
+          "ca": "Coll negatiu, sense dolor distal al colze",
+          "es": "Cuello negativo, sin dolor distal al codo"
+        },
+        "high_cutoff": {
+          "ca": "Dolor reproduït per coll o radiculopatia -> Via Cervical",
+          "es": "Dolor reproducido por cuello o radiculopatía -> Vía Cervical"
+        }
+      },
+      {
+        "id": "audit_passive_er",
+        "dimension": {
+          "ca": "Rotació Externa Passiva i Antepulsió",
+          "es": "Rotación Externa Pasiva y Antepulsión"
+        },
+        "low_cutoff": {
+          "ca": "RE passiva conservada (<50% pèrdua) · Antepulsió >100°",
+          "es": "RE pasiva conservada (<50% pérdida) · Antepulsión >100°"
+        },
+        "high_cutoff": {
+          "ca": "RE passiva reduïda ≥50% o antepulsió <100° (Capsulitis → Rx + SR; l'artrosi GH sola no exclou de FisioAPiC)",
+          "es": "RE pasiva reducida ≥50% o antepulsión <100° (Capsulitis → Rx + SR; la artrosis GH sola no excluye de FisioAPiC)"
+        }
+      },
+      {
+        "id": "audit_park",
+        "dimension": {
+          "ca": "Integritat del Maneguet (Clúster de Park / Trauma)",
+          "es": "Integridad del Manguito (Clúster de Park / Trauma)"
+        },
+        "low_cutoff": {
+          "ca": "Park <3/3, sense Drop-Arm ni trauma agut",
+          "es": "Park <3/3, sin Drop-Arm ni trauma agudo"
+        },
+        "high_cutoff": {
+          "ca": "Park 3/3 o Drop-Arm+ després de trauma -> Via Ràpida COT",
+          "es": "Park 3/3 o Drop-Arm+ tras trauma -> Vía Rápida COT"
+        }
+      },
+      {
+        "id": "audit_irritability",
+        "dimension": {
+          "ca": "Irritabilitat Tissular, Dolor (EVA) i Finestra Terapèutica",
+          "es": "Irritabilidad Tisular, Dolor (EVA) y Ventana Terapéutica"
+        },
+        "low_cutoff": {
+          "ca": "EVA ≤6 (FisioAPiC) | EVA ≥7 sense infiltració prèvia = Finestra Terapèutica CS a AP (reavaluar 6 setm.)",
+          "es": "EVA ≤6 (FisioAPiC) | EVA ≥7 sin infiltración previa = Ventana Terapéutica CS en AP (reevaluar 6 sem)"
+        },
+        "high_cutoff": {
+          "ca": "EVA ≥7 persistent després d'infiltració de finestra i 6 setm. d'exercici (-> SR)",
+          "es": "EVA ≥7 persistente tras infiltración de ventana y 6 sem de ejercicio (-> SR)"
+        }
+      },
+      {
+        "id": "audit_proms",
+        "dimension": {
+          "ca": "Discapacitat i Qualitat de Vida (SPADI / EQ-5D)",
+          "es": "Discapacidad y Calidad de Vida (SPADI / EQ-5D)"
+        },
+        "low_cutoff": "SPADI ≤60% · EQ-VAS ≥60/100",
+        "high_cutoff": {
+          "ca": "SPADI >60% refractari o EQ-VAS <60/100 (-> SR)",
+          "es": "SPADI >60% refractario o EQ-VAS <60/100 (-> SR)"
+        }
+      },
+      {
+        "id": "audit_autonomy",
+        "dimension": {
+          "ca": "Autonomia Funcional (CIF d)",
+          "es": "Autonomía Funcional (CIF d)"
+        },
+        "low_cutoff": {
+          "ca": "CIF Activitats d ≤2",
+          "es": "CIF Actividades d ≤2"
+        },
+        "high_cutoff": "CIF d .3-.4 (-> SR)"
+      },
+      {
+        "id": "audit_psychosocial",
+        "dimension": {
+          "ca": "Esfera Biopsicosocial i Pronòstic (Kuijpers / PainDETECT)",
+          "es": "Esfera Biopsicosocial y Pronóstico (Kuijpers / PainDETECT)"
+        },
+        "low_cutoff": {
+          "ca": "PainDETECT ≤19 · Sense conflicte laboral · Compromís actiu",
+          "es": "PainDETECT ≤19 · Sin conflicto laboral · Compromiso activo"
+        },
+        "high_cutoff": {
+          "ca": "PainDETECT >19, TSK-11/PCS extrems, psicopatologia greu o conflicte laboral (-> Multidisciplinari, NO cirurgia)",
+          "es": "PainDETECT >19, TSK-11/PCS extremos, psicopatología grave o conflicto laboral (-> Multidisciplinar, NO cirugía)"
+        }
+      }
+    ],
+    "specialty_referral_requirements": [
+      {
+        "service": {
+          "ca": "Atenció Primària / FisioAPiC (9E / FIS01)",
+          "es": "Atención Primaria / FisioAPiC (9E / FIS01)"
+        },
+        "tests": {
+          "ca": "NO sol·licitar Ecografia ni RM inicial (<12 setmanes en SDRMR atraumàtic, Grau F). Documentar en SOAP: costat afectat, cribratge cervical negatiu, RE passiva, antepulsió >100°, clúster Michener, irritabilitat STAR-Shoulder, SPADI/EVA i compromís actiu.",
+          "es": "NO solicitar Ecografía ni RM inicial (<12 semanas en RCRSP atraumático, Grado F). Documentar en SOAP: lado afecto, cribado cervical negativo, RE pasiva, antepulsión, clúster Michener, irritabilidad STAR-Shoulder, SPADI/EVA y compromiso activo."
+        }
+      },
+      {
+        "service": {
+          "ca": "Atenció Primària — Finestra Terapèutica (Infiltració CS + Analgèsia → FisioAPiC)",
+          "es": "Atención Primaria — Ventana Terapéutica (Infiltración CS + Analgesia → FisioAPiC)"
+        },
+        "tests": {
+          "ca": "NO requereix imatge prèvia en SDRMR atraumàtic. Aplicar analgèsia/AINEs a curt termini i valorar 1 infiltració única de corticosteroide (màx. 2 en total) mitjançant decisió compartida per modular el dolor i executar el programa d'exercicis. Reavaluar a les 6 setmanes abans de derivar a SR.",
+          "es": "NO requiere imagen previa en RCRSP atraumático. Aplicar analgesia/AINEs a corto plazo y valorar 1 infiltración única de corticosteroide (máx. 2 en total) mediante decisión compartida para modular el dolor y ejecutar el programa de ejercicios. Reevaluar a las 6 semanas antes de derivar a SR."
+        }
+      },
+      {
+        "service": {
+          "ca": "Urgències Hospitalàries (Mateix dia)",
+          "es": "Urgencias Hospitalarias (Mismo día)"
+        },
+        "tests": {
+          "ca": "Exploració neurovascular i de contorn -> Radiografia AP vertadera + Axil·lar/Y escapular en trauma/luxació; analítica/artrocentesi si sospita infecció; ECG/estudi urgent si clínica cardiopulmonar o ACG.",
+          "es": "Exploración neurovascular y de contorno -> Radiografía AP verdadera + Axilar/Y escapular en trauma/luxación; analítica/artrocentesis si sospecha infección; ECG/estudio urgente si clínica cardiopulmonar o ACG."
+        }
+      },
+      {
+        "service": {
+          "ca": "Via Ràpida Especialitzada (COT ≤1 setm. / Oncologia ≤2 setm.)",
+          "es": "Vía Rápida Especializada (COT ≤1 sem / Oncología ≤2 sem)"
+        },
+        "tests": {
+          "ca": "Rx simple AP vertadera + Axil·lar; Ecografia/RM urgent si sospita ruptura traumàtica aguda de maneguet/pectoral/bíceps distal en candidat quirúrgic o estudi tumoral preferent.",
+          "es": "Rx simple AP verdadera + Axilar; Ecografía/RM urgente si sospecha rotura traumática aguda de manguito/pectoral/bíceps distal en candidato quirúrgico o estudio tumoral preferente."
+        }
+      },
+      {
+        "service": "Servei de Rehabilitació (SR)",
+        "tests": {
+          "ca": "Volant SOAP amb CIM-10, cribratge de seguretat, ROM actiu/passiu (RE passiva i antepulsió), historial de finestra terapèutica (infiltració/fisio prèvia), clústers, SPADI, perfil CIF i Rx simple (AP Grashey + Axil·lar) si rigidesa >40-60a o sospita calcificació.",
+          "es": "Volante SOAP con CIM-10, cribado de seguridad, ROM activo/pasivo (RE pasiva y antepulsión), historial de ventana terapéutica (infiltración/fisio previa), clústers, SPADI, perfil CIF y Rx simple (AP Grashey + Axilar) si rigidez >40-60a o sospecha calcificación."
+        }
+      },
+      {
+        "service": {
+          "ca": "COT / Unitat d'Espatlla",
+          "es": "COT / Unidad de Hombro"
+        },
+        "tests": {
+          "ca": "Després de fracàs de ≥12 setmanes de fisioteràpia activa ben complerta (sense superar MCID SPADI 8-13 pts): Radiografia AP vertadera + Axil·lar + Ecografia diagnòstica (preferida a RM de rutina a AP, Grau F) + informe SOAP amb evolució SPADI. (NO demanar RM/TC a AP en artrosi GH ni inestabilitat atraumàtica).",
+          "es": "Tras fracaso de ≥12 semanas de fisioterapia activa bien cumplida (sin superar MCID SPADI 8-13 pts): Radiografía AP verdadera + Axilar + Ecografía diagnóstica (preferida a RM de rutina en AP, Grado F) + informe SOAP con evolución SPADI. (NO pedir RM/TC en AP en artrosis GH ni inestabilidad atraumática)."
+        }
+      },
+      {
+        "service": {
+          "ca": "Reumatologia",
+          "es": "Reumatología"
+        },
+        "tests": {
+          "ca": "Analítica amb VSG, PCR, hemograma i bioquímica si sospita Polimiàlgia Reumàtica (>50 anys, rigidesa bilateral >45 min) o poliartritis.",
+          "es": "Analítica con VSG, PCR, hemograma y bioquímica si sospecha Polimialgia Reumática (>50 años, rigidez bilateral >45 min) o poliartritis."
+        }
+      },
+      {
+        "service": {
+          "ca": "Circuit Multidisciplinari (RBEC / Salut Mental / Clínica del Dolor)",
+          "es": "Circuito Multidisciplinar (RBEC / Salud Mental / Clínica del Dolor)"
+        },
+        "tests": {
+          "ca": "Registre d'escales psicomètriques (PainDETECT >19, TSK-11 ≥27, PCS ≥30, PSEQ <20-30), barreres CIF (e580/e310) i abordatge coordinat biopsicosocial (evitar cirurgia innecessària).",
+          "es": "Registro de escalas psicométricas (PainDETECT >19, TSK-11 ≥27, PCS ≥30, PSEQ <20-30), barreras CIF (e580/e310) y abordaje coordinado biopsicosocial (evitar cirugía innecesaria)."
+        }
+      }
+    ]
+  }
+}

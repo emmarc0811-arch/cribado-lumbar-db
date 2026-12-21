@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "id": "SHOULDER_DEMOS_V1",
+    "version": "1.2.0",
+    "region": "shoulder",
+    "count": 6
+  },
+  "demo_cases": [
+    {
+      "id": "sh_fisioapic_rcrsp",
+      "label": {
+        "ca": "1. SDRMR subagut (EVA 5, Michener 4/5) → FisioAPiC (Verd)",
+        "es": "1. RCRSP subagudo (EVA 5, Michener 4/5) → FisioAPiC (Verde)"
+      },
+      "patch": {
+        "age": 48,
+        "sex": "Mujer",
+        "dominant_hand": "Derecha",
+        "affected_side": "Derecho",
+        "work_status": "Activo sin IT",
+        "repetitive_overhead_work": true,
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_inicio": "Sobrecarga reciente o gesto repetitivo overhead",
+        "alicia_localizacion": [
+          "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)"
+        ],
+        "alicia_eva": 5,
+        "night_rest_pain": "Dolor nocturno intermitente al apoyarse sobre el lado afecto",
+        "redFlagsReviewedNormal": true,
+        "rom_flexion_active": "Completa con dolor / arco doloroso (>100°)",
+        "rom_passive_er": "Conservada y simétrica (descarta capsulitis/artrosis)",
+        "rom_arom_vs_prom": "AROM ≈ PROM con dolor solo al final del rango (Moderada)",
+        "mich_hawkins": true,
+        "mich_neer": true,
+        "mich_painful_arc": true,
+        "mich_jobe": true,
+        "prior_treatment_step": "Sin tratamiento previo / Inicio en AP",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "spadi_score": 44,
+        "eq5d_vas": 72,
+        "sdm_compromiso_activo": true
+      }
+    },
+    {
+      "id": "sh_ventana_eva7",
+      "label": {
+        "ca": "2. SDRMR subagut EVA 7 sense infiltració → Finestra CS a AP (Blau)",
+        "es": "2. RCRSP subagudo EVA 7 sin infiltración → Ventana CS en AP (Azul)"
+      },
+      "patch": {
+        "age": 53,
+        "sex": "Hombre",
+        "dominant_hand": "Derecha",
+        "affected_side": "Derecho",
+        "work_status": "En Incapacidad Temporal (IT) por dolor de hombro",
+        "repetitive_overhead_work": true,
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin trauma claro",
+        "alicia_localizacion": [
+          "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)"
+        ],
+        "alicia_eva": 7,
+        "night_rest_pain": "Dolor nocturno y en reposo constante / despierta cada noche",
+        "redFlagsReviewedNormal": true,
+        "rom_flexion_active": "Limitada por dolor (100°-140°)",
+        "rom_passive_er": "Conservada y simétrica (descarta capsulitis/artrosis)",
+        "rom_arom_vs_prom": "AROM significativamente menor que PROM / dolor antes del fin de rango (Alta)",
+        "mich_hawkins": true,
+        "mich_painful_arc": true,
+        "mich_er_resisted": true,
+        "prior_treatment_step": "Sin tratamiento previo / Inicio en AP",
+        "corticoid_injections_count": "0",
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "spadi_score": 64,
+        "eq5d_vas": 65,
+        "sdm_compromiso_activo": true
+      }
+    },
+    {
+      "id": "sh_capsulitis_sr",
+      "label": {
+        "ca": "3. Capsulitis Adhesiva (RE passiva ≥50% pèrdua, DM) → SR + Rx",
+        "es": "3. Capsulitis Adhesiva (RE pasiva ≥50% pérdida, DM) → SR + Rx"
+      },
+      "patch": {
+        "age": 55,
+        "sex": "Mujer",
+        "dominant_hand": "Derecha",
+        "affected_side": "Izquierdo",
+        "work_status": "Activo sin IT",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_inicio": "Insidioso / progresivo sin trauma claro",
+        "alicia_localizacion": [
+          "Dolor profundo articular / axilar difuso"
+        ],
+        "alicia_eva": 7,
+        "night_rest_pain": "Dolor nocturno y en reposo constante / despierta cada noche",
+        "modifiable_risk_factors": [
+          "Diabetes mellitus (glicación colágeno / riesgo capsulitis y tendinopatía)"
+        ],
+        "redFlagsReviewedNormal": true,
+        "rom_flexion_active": "Severamente limitada (<100°)",
+        "rom_passive_er": "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)",
+        "dif_capsulitis": true,
+        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
+        "spadi_score": 70,
+        "eq5d_vas": 55
+      }
+    },
+    {
+      "id": "sh_trauma_park_cot",
+      "label": {
+        "ca": "4. Ruptura Traumàtica Aguda (Park 3/3, Drop-Arm+) → Via Ràpida COT",
+        "es": "4. Rotura Traumática Aguda (Park 3/3, Drop-Arm+) → Vía Rápida COT"
+      },
+      "patch": {
+        "age": 58,
+        "sex": "Hombre",
+        "dominant_hand": "Derecha",
+        "affected_side": "Derecho",
+        "work_status": "En Incapacidad Temporal (IT) por dolor de hombro",
+        "alicia_tiempo": "Agudo (<6 semanas)",
+        "alicia_inicio": "Traumatismo agudo / caída sobre brazo o muñón del hombro",
+        "alicia_eva": 8,
+        "rf_sh_acute_tear": true,
+        "park_painful_arc": true,
+        "park_drop_arm": true,
+        "park_er_weakness": true,
+        "lag_erls": true
+      }
+    },
+    {
+      "id": "sh_cervical_redirect",
+      "label": {
+        "ca": "5. Dolor irradiat distal al colze + Spurling+ → Via Cervical",
+        "es": "5. Dolor irradiado distal al codo + Spurling+ → Vía Cervical"
+      },
+      "patch": {
+        "age": 44,
+        "sex": "Mujer",
+        "affected_side": "Izquierdo",
+        "alicia_tiempo": "Subagudo (6-12 semanas)",
+        "alicia_localizacion": [
+          "Irradiado distal al codo / antebrazo / mano (alerta cervical)"
+        ],
+        "alicia_eva": 6,
+        "redFlagsReviewedNormal": true,
+        "cerv_reproduces_pain": true,
+        "cerv_distal_elbow": true,
+        "cerv_spurling_neuro": true
+      }
+    },
+    {
+      "id": "sh_multi_paindetect",
+      "label": {
+        "ca": "6. Fracàs 12s amb PainDETECT >19 i TSK-11 alt → Multidisciplinari (NO cirurgia)",
+        "es": "6. Fracaso 12s con PainDETECT >19 y TSK-11 alto → Multidisciplinar (NO cirugía)"
+      },
+      "patch": {
+        "age": 51,
+        "sex": "Mujer",
+        "affected_side": "Derecho",
+        "work_status": "En Incapacidad Temporal (IT) por dolor de hombro",
+        "alicia_tiempo": "Crónico (>12 semanas)",
+        "alicia_eva": 7,
+        "redFlagsReviewedNormal": true,
+        "rom_passive_er": "Conservada y simétrica (descarta capsulitis/artrosis)",
+        "prior_treatment_step": "Fracaso tras ciclo completo (≥12 sem) de fisioterapia activa + manejo médico",
+        "failed_12w_physio": true,
+        "paindetect_gt19": true,
+        "spadi_score": 72,
+        "pseq_score": 18,
+        "tsk11_score": 34,
+        "pcs_score": 36
+      }
+    }
+  ]
+}

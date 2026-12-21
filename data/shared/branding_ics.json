@@ -1,0 +1,27 @@
+{
+  "organization_name": "Institut Català de la Salut (ICS)",
+  "department_subtitle": "Atenció Primària i Comunitària (APiC) · Servei Català de la Salut",
+  "palette": {
+    "primary_blue": "#0066A1",
+    "primary_dark_navy": "#003B5C",
+    "secondary_sky": "#009CDE",
+    "soft_blue_bg": "#F4F8FB",
+    "soft_blue_tint": "#E6F2FA",
+    "border_blue_gray": "#CBDCEB",
+    "card_surface": "#FFFFFF",
+    "text_main": "#0F172A",
+    "text_muted": "#475569",
+    "status_ok_green": "#15803D",
+    "status_warn_amber": "#B45309",
+    "status_urgent_red": "#DC2626",
+    "status_insufficient_slate": "#64748B"
+  },
+  "logos": {
+    "ics_logo_asset_path": "/assets/logo-ics.svg",
+    "salut_logo_asset_path": "/assets/logo-salut.svg",
+    "fallback_behavior": {
+      "ca": "Si el fitxer SVG/PNG oficial no és encara a /public/assets/, renderitzar un emblema vectorial corporatiu net amb les sigles 'ICS' en blau institucional (#0066A1) i 'Institut Català de la Salut · Generalitat de Catalunya', preparat per substituir-se pel logotip oficial a /public/assets/.",
+      "es": "Si el archivo SVG/PNG oficial no está aún en /public/assets/, renderizar un emblema vectorial corporativo limpio con las siglas 'ICS' en azul institucional (#0066A1) y 'Institut Català de la Salut · Generalitat de Catalunya', listo para sustituirse por el logotipo oficial en la carpeta /public/assets/."
+    }
+  }
+}

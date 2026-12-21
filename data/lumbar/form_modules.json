@@ -1,0 +1,2249 @@
+{
+  "clinical_modules": [
+    {
+      "module_id": "MOD_01_CONTEXTO_ALICIA",
+      "step_number": 1,
+      "title": {
+        "ca": "1. Context Clínic, Situació Laboral i Anamnesi (ALÍCIA + Mapa Corporal)",
+        "es": "1. Contexto Clínico, Situación Laboral y Anamnesis (ALÍCIA + Body Chart)"
+      },
+      "subtitle": {
+        "ca": "Edat, evolució, IT, EVA, localització amb Mapa Corporal imprimible, patrons 24h (Modic/HIZ) i factors modificables",
+        "es": "Edad, evolución, IT, EVA, localización con Mapa Corporal imprimible, patrones 24h (Modic/HIZ) y factores modificables"
+      },
+      "default_open": false,
+      "fields": [
+        {
+          "id": "age",
+          "label": {
+            "ca": "Edat (anys)",
+            "es": "Edad (años)"
+          },
+          "type": "number",
+          "triggers": [
+            {
+              "ca": "<45 (criteri ASAS)",
+              "es": "<45 (criterio ASAS)"
+            },
+            {
+              "ca": ">48 (criteri Cook estenosi)",
+              "es": ">48 (criterio Cook estenosis)"
+            },
+            {
+              "ca": ">50 (vigilància neoplàsia)",
+              "es": ">50 (vigilancia neoplasia)"
+            },
+            {
+              "ca": ">65h/75d (risc fractura)",
+              "es": ">65h/75m (riesgo fractura)"
+            }
+          ]
+        },
+        {
+          "id": "sex",
+          "label": {
+            "ca": "Sexe",
+            "es": "Sexo"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "mujer",
+              "key": "Mujer",
+              "ca": "Dona",
+              "es": "Mujer"
+            },
+            {
+              "id": "hombre",
+              "key": "Hombre",
+              "ca": "Home",
+              "es": "Hombre"
+            },
+            {
+              "id": "otro",
+              "key": "Otro",
+              "ca": "Altre",
+              "es": "Otro"
+            }
+          ]
+        },
+        {
+          "id": "work_status",
+          "label": {
+            "ca": "Situació laboral / IT",
+            "es": "Situación laboral / IT"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "activo_sin_it",
+              "key": "Activo sin IT",
+              "ca": "Actiu sense IT",
+              "es": "Activo sin IT"
+            },
+            {
+              "id": "en_incapacidad_temporal_it_por_lumbalgia",
+              "key": "En Incapacidad Temporal (IT) por lumbalgia",
+              "ca": "En Incapacitat Temporal (IT) per lumbàlgia",
+              "es": "En Incapacidad Temporal (IT) por lumbalgia"
+            },
+            {
+              "id": "susceptible_de_it_2_semanas_previstas",
+              "key": "Susceptible de IT (>2 semanas previstas)",
+              "ca": "Susceptible d'IT (>2 setmanes previstes)",
+              "es": "Susceptible de IT (>2 semanas previstas)"
+            },
+            {
+              "id": "it_por_otra_causa",
+              "key": "IT por otra causa",
+              "ca": "IT per una altra causa",
+              "es": "IT por otra causa"
+            },
+            {
+              "id": "jubilado_desempleado_estudiante",
+              "key": "Jubilado / Desempleado / Estudiante",
+              "ca": "Jubilat / Desocupat / Estudiant",
+              "es": "Jubilado / Desempleado / Estudiante"
+            }
+          ]
+        },
+        {
+          "id": "previous_episodes",
+          "label": {
+            "ca": "Recurrència en els darrers 12 mesos",
+            "es": "Recurrencia en últimos 12 meses"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "primer_episodio",
+              "key": "Primer episodio",
+              "ca": "Primer episodi",
+              "es": "Primer episodio"
+            },
+            {
+              "id": "1_2_episodios_previos",
+              "key": "1-2 episodios previos",
+              "ca": "1-2 episodis previs",
+              "es": "1-2 episodios previos"
+            },
+            {
+              "id": "recurrente_3_episodios_ano",
+              "key": "Recurrente (≥3 episodios/año)",
+              "ca": "Recurrent (≥3 episodis/any)",
+              "es": "Recurrente (≥3 episodios/año)"
+            }
+          ]
+        },
+        {
+          "id": "alicia_tiempo",
+          "label": {
+            "ca": "A - Temps d'evolució",
+            "es": "A - Tiempo de evolución"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "agudo_6_semanas",
+              "key": "Agudo (<6 semanas)",
+              "ca": "Agut (<6 setmanes)",
+              "es": "Agudo (<6 semanas)"
+            },
+            {
+              "id": "subagudo_6_12_semanas",
+              "key": "Subagudo (6-12 semanas)",
+              "ca": "Subagut (6-12 setmanes)",
+              "es": "Subagudo (6-12 semanas)"
+            },
+            {
+              "id": "cronico_12_semanas",
+              "key": "Crónico (>12 semanas)",
+              "ca": "Crònic (>12 setmanes)",
+              "es": "Crónico (>12 semanas)"
+            }
+          ]
+        },
+        {
+          "id": "alicia_inicio",
+          "label": {
+            "ca": "A - Mode d'inici",
+            "es": "A - Modo de inicio"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "brusco_tras_esfuerzo_carga",
+              "key": "Brusco tras esfuerzo / carga",
+              "ca": "Brusc després d'esforç / càrrega",
+              "es": "Brusco tras esfuerzo / carga"
+            },
+            {
+              "id": "brusco_tras_traumatismo_caida",
+              "key": "Brusco tras traumatismo / caída",
+              "ca": "Brusc després de traumatisme / caiguda",
+              "es": "Brusco tras traumatismo / caída"
+            },
+            {
+              "id": "insidioso_progresivo_sin_causa_clara",
+              "key": "Insidioso / progresivo sin causa clara",
+              "ca": "Insidiós / progressiu sense causa clara",
+              "es": "Insidioso / progresivo sin causa clara"
+            },
+            {
+              "id": "tras_postura_mantenida_sedestacion",
+              "key": "Tras postura mantenida / sedestación",
+              "ca": "Després de postura mantinguda / sedestació",
+              "es": "Tras postura mantenida / sedestación"
+            }
+          ]
+        },
+        {
+          "id": "alicia_localizacion",
+          "label": {
+            "ca": "L - Localització (inclou desplegable Body Chart imprimible)",
+            "es": "L - Localización (incluye desplegable Body Chart imprimible)"
+          },
+          "type": "multiselect",
+          "has_body_chart_dropdown": true,
+          "options": [
+            {
+              "id": "lumbar_central_en_barra",
+              "key": "Lumbar central / en barra",
+              "ca": "Lumbar central / en barra",
+              "es": "Lumbar central / en barra"
+            },
+            {
+              "id": "paravertebral_unilateral",
+              "key": "Paravertebral unilateral",
+              "ca": "Paravertebral unilateral",
+              "es": "Paravertebral unilateral"
+            },
+            {
+              "id": "unilateral_bajo_eips_punto_de_fortin",
+              "key": "Unilateral bajo EIPS (Punto de Fortin)",
+              "ca": "Unilateral sota EIPS (Punt de Fortin)",
+              "es": "Unilateral bajo EIPS (Punto de Fortin)"
+            },
+            {
+              "id": "gluteo_alternante",
+              "key": "Glúteo alternante",
+              "ca": "Gluti alternant",
+              "es": "Glúteo alternante"
+            },
+            {
+              "id": "gluteo_muslo_proximal_hasta_rodilla",
+              "key": "Glúteo / muslo proximal (hasta rodilla)",
+              "ca": "Gluti / cuixa proximal (fins al genoll)",
+              "es": "Glúteo / muslo proximal (hasta rodilla)"
+            },
+            {
+              "id": "irradiado_por_debajo_de_rodilla_pie",
+              "key": "Irradiado por debajo de rodilla / pie",
+              "ca": "Irradiat per sota del genoll / peu",
+              "es": "Irradiado por debajo de rodilla / pie"
+            }
+          ]
+        },
+        {
+          "id": "alicia_eva",
+          "label": {
+            "ca": "I - Intensitat del dolor actual (EVA 0-10)",
+            "es": "I - Intensidad dolor actual (EVA 0-10)"
+          },
+          "type": "slider",
+          "min": 0,
+          "max": 10
+        },
+        {
+          "id": "alicia_caracteristicas",
+          "label": {
+            "ca": "C - Característiques",
+            "es": "C - Características"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "mecanico_opresivo_tirante",
+              "key": "Mecánico / opresivo / tirante",
+              "ca": "Mecànic / opressiu / tibant",
+              "es": "Mecánico / opresivo / tirante"
+            },
+            {
+              "id": "sordo_profundo_constante",
+              "key": "Sordo profundo / constante",
+              "ca": "Sord profund / constant",
+              "es": "Sordo profundo / constante"
+            },
+            {
+              "id": "electrico_quemante_punzante_parestesias",
+              "key": "Eléctrico / quemante / punzante / parestesias",
+              "ca": "Elèctric / urent / punxant / parestèsies",
+              "es": "Eléctrico / quemante / punzante / parestesias"
+            },
+            {
+              "id": "pulsatil_visceral",
+              "key": "Pulsátil / visceral",
+              "ca": "Pulsàtil / visceral",
+              "es": "Pulsátil / visceral"
+            }
+          ]
+        },
+        {
+          "id": "alicia_irradiacion",
+          "label": {
+            "ca": "I - Irradiació",
+            "es": "I - Irradiación"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "sin_irradiacion_axial_puro",
+              "key": "Sin irradiación (axial puro)",
+              "ca": "Sense irradiació (axial pur)",
+              "es": "Sin irradiación (axial puro)"
+            },
+            {
+              "id": "dolor_referido_somatico_gluteo_muslo_no_pasa_de",
+              "key": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)",
+              "ca": "Dolor referit somàtic (gluti/cuixa, no passa del genoll)",
+              "es": "Dolor referido somático (glúteo/muslo, no pasa de rodilla)"
+            },
+            {
+              "id": "irradiacion_radicular_unilateral_por_debajo_de_r",
+              "key": "Irradiación radicular unilateral (por debajo de rodilla)",
+              "ca": "Irradiació radicular unilateral (per sota del genoll)",
+              "es": "Irradiación radicular unilateral (por debajo de rodilla)"
+            },
+            {
+              "id": "irradiacion_bilateral_en_piernas",
+              "key": "Irradiación bilateral en piernas",
+              "ca": "Irradiació bilateral a les cames",
+              "es": "Irradiación bilateral en piernas"
+            }
+          ]
+        },
+        {
+          "id": "alicia_agravantes",
+          "label": {
+            "ca": "A - Agreujants (Quan EMPITJORA)",
+            "es": "A - Agravantes (Cuándo EMPEORA)"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "sedestacion_prolongada_flexion_del_tronco_manana",
+              "key": "Sedestación prolongada / flexión del tronco / mañanas",
+              "ca": "Sedestació prolongada / flexió del tronc / matins",
+              "es": "Sedestación prolongada / flexión del tronco / mañanas"
+            },
+            {
+              "id": "tos_estornudo_maniobra_de_valsalva",
+              "key": "Tos / estornudo / maniobra de Valsalva",
+              "ca": "Tos / esternut / maniobra de Valsalva",
+              "es": "Tos / estornudo / maniobra de Valsalva"
+            },
+            {
+              "id": "girarse_en_la_cama_por_la_noche_dolor_sordo_prof",
+              "key": "Girarse en la cama por la noche (dolor sordo profundo local)",
+              "ca": "Girar-se al llit a la nit (dolor sord profund local)",
+              "es": "Girarse en la cama por la noche (dolor sordo profundo local)"
+            },
+            {
+              "id": "extension_lumbar_bipedestacion_prolongada_bajar",
+              "key": "Extensión lumbar / bipedestación prolongada / bajar pendientes",
+              "ca": "Extensió lumbar / bipedestació prolongada / baixar pendents",
+              "es": "Extensión lumbar / bipedestación prolongada / bajar pendientes"
+            },
+            {
+              "id": "marcha_progresiva_claudicacion_en_piernas",
+              "key": "Marcha progresiva (claudicación en piernas)",
+              "ca": "Marxa progressiva (claudicació a les cames)",
+              "es": "Marcha progresiva (claudicación en piernas)"
+            },
+            {
+              "id": "cargas_asimetricas_escaleras_salir_del_coche_apo",
+              "key": "Cargas asimétricas (escaleras, salir del coche, apoyo monopodal)",
+              "ca": "Càrregues asimètriques (escales, sortir del cotxe, suport monopodal)",
+              "es": "Cargas asimétricas (escaleras, salir del coche, apoyo monopodal)"
+            },
+            {
+              "id": "reposo_prolongado_y_2a_mitad_de_la_noche_con_rig",
+              "key": "Reposo prolongado y 2ª mitad de la noche con rigidez matinal >45 min",
+              "ca": "Repòs prolongat i 2a meitat de la nit amb rigidesa matinal >45 min",
+              "es": "Reposo prolongado y 2ª mitad de la noche con rigidez matinal >45 min"
+            }
+          ]
+        },
+        {
+          "id": "alicia_aliviantes",
+          "label": {
+            "ca": "A - Alleujants (Quan MILLORA)",
+            "es": "A - Aliviantes (Cuándo MEJORA)"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "ponerse_de_pie_y_caminar_a_ritmo_suave_bomba_hid",
+              "key": "Ponerse de pie y caminar a ritmo suave (bomba hidráulica)",
+              "ca": "Posar-se dret i caminar a ritme suau (bomba hidràulica)",
+              "es": "Ponerse de pie y caminar a ritmo suave (bomba hidráulica)"
+            },
+            {
+              "id": "sentarse_o_flexion_anterior_ligera_decubito_con",
+              "key": "Sentarse o flexión anterior ligera (decúbito con rodillas flexionadas)",
+              "ca": "Asseure's o flexió anterior lleugera (decúbit amb genolls flexionats)",
+              "es": "Sentarse o flexión anterior ligera (decúbito con rodillas flexionadas)"
+            },
+            {
+              "id": "inclinarse_hacia_delante_sobre_apoyo_signo_del_c",
+              "key": "Inclinarse hacia delante sobre apoyo (Signo del carrito)",
+              "ca": "Inclinar-se cap endavant sobre suport (Signe del carret)",
+              "es": "Inclinarse hacia delante sobre apoyo (Signo del carrito)"
+            },
+            {
+              "id": "reposo_relativo_descarga_simetrica",
+              "key": "Reposo relativo / descarga simétrica",
+              "ca": "Repòs relatiu / descàrrega simètrica",
+              "es": "Reposo relativo / descarga simétrica"
+            },
+            {
+              "id": "movimiento_ejercicio_fisico_y_respuesta_rapida_a",
+              "key": "Movimiento, ejercicio físico y respuesta rápida a AINEs",
+              "ca": "Moviment, exercici físic i resposta ràpida a AINEs",
+              "es": "Movimiento, ejercicio físico y respuesta rápida a AINEs"
+            }
+          ]
+        },
+        {
+          "id": "alicia_local_inflammatory_pattern",
+          "label": {
+            "ca": "Sospita de patró mecànic-inflamatori local (NO sistèmic)",
+            "es": "Sospecha de patrón mecánico-inflamatorio local (NO sistémico)"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "sospecha_fisura_anular_activa_hiz_intolerancia_s",
+              "key": "Sospecha Fisura Anular Activa (HIZ): intolerancia severa a sentarse que alivia al caminar",
+              "ca": "Sospita Fissura Anular Activa (HIZ): intolerància severa a asseure's que alleuja en caminar",
+              "es": "Sospecha Fisura Anular Activa (HIZ): intolerancia severa a sentarse que alivia al caminar"
+            },
+            {
+              "id": "sospecha_cambios_modic_tipo_1_edema_oseo_local_d",
+              "key": "Sospecha Cambios Modic Tipo 1 (edema óseo local): dolor sordo profundo, muy irritable al girarse en cama",
+              "ca": "Sospita Canvis Modic Tipus 1 (edema ossi local): dolor sord profund, molt irritable en girar-se al llit",
+              "es": "Sospecha Cambios Modic Tipo 1 (edema óseo local): dolor sordo profundo, muy irritable al girarse en cama"
+            }
+          ]
+        },
+        {
+          "id": "modifiable_risk_factors",
+          "label": {
+            "ca": "Factors de risc modificables i antecedents",
+            "es": "Factores de riesgo modificables y antecedentes"
+          },
+          "type": "multiselect",
+          "options": [
+            {
+              "id": "tabaquismo",
+              "key": "Tabaquismo",
+              "ca": "Tabaquisme",
+              "es": "Tabaquismo"
+            },
+            {
+              "id": "sobrepeso_obesidad_imc_elevado",
+              "key": "Sobrepeso / Obesidad (IMC elevado)",
+              "ca": "Sobrepès / Obesitat (IMC elevat)",
+              "es": "Sobrepeso / Obesidad (IMC elevado)"
+            },
+            {
+              "id": "sedentarismo_baja_actividad_fisica",
+              "key": "Sedentarismo / baja actividad física",
+              "ca": "Sedentarisme / baixa activitat física",
+              "es": "Sedentarismo / baja actividad física"
+            },
+            {
+              "id": "sobrecarga_ergonomica_laboral_posturas_mantenida",
+              "key": "Sobrecarga ergonómica laboral / posturas mantenidas",
+              "ca": "Sobrecàrrega ergonòmica laboral / postures mantingudes",
+              "es": "Sobrecarga ergonómica laboral / posturas mantenidas"
+            },
+            {
+              "id": "mala_calidad_del_sueno_estres_elevado",
+              "key": "Mala calidad del sueño / estrés elevado",
+              "ca": "Mala qualitat del son / estrès elevat",
+              "es": "Mala calidad del sueño / estrés elevado"
+            },
+            {
+              "id": "osteoporosis_uso_cronico_de_corticoides",
+              "key": "Osteoporosis / uso crónico de corticoides",
+              "ca": "Osteoporosi / ús crònic de corticoides",
+              "es": "Osteoporosis / uso crónico de corticoides"
+            },
+            {
+              "id": "cirugia_previa_de_columna_lumbar",
+              "key": "Cirugía previa de columna lumbar",
+              "ca": "Cirurgia prèvia de columna lumbar",
+              "es": "Cirugía previa de columna lumbar"
+            },
+            {
+              "id": "antecedente_de_psoriasis_uveitis_eii",
+              "key": "Antecedente de psoriasis / uveítis / EII",
+              "ca": "Antecedent de psoriasi / uveïtis / MII",
+              "es": "Antecedente de psoriasis / uveítis / EII"
+            }
+          ]
+        }
+      ],
+      "alicia_pattern_orientation_guide": {
+        "title": {
+          "ca": "Guia Ràpida d'Orientació Clínica segons Comportament 24h (A d'Agreujants / Alleujants)",
+          "es": "Guía Rápida de Orientación Clínica según Comportamiento 24h (A de Agravantes / Aliviantes)"
+        },
+        "note": {
+          "ca": "Els patrons Modic 1 i HIZ són irritació bioquímica local, NO malalties inflamatòries sistèmiques (no requereixen HLA-B27 ni Reumatologia).",
+          "es": "Los patrones Modic 1 y HIZ son irritación bioquímica local, NO enfermedades inflamatorias sistémicas (no requieren HLA-B27 ni Reumatología)."
+        },
+        "patterns": [
+          {
+            "pattern_id": "DISCOGENIC_HIZ",
+            "name": {
+              "ca": "Discogènic / Fissura Anular Activa (HIZ)",
+              "es": "Discogénico / Fisura Anular Activa (HIZ)"
+            },
+            "worsens_when": {
+              "ca": "Sedestació prolongada, flexió, matins (disc hiperhidratat) i Valsalva.",
+              "es": "Sedestación prolongada, flexión, mañanas (disco hiperhidratado) y Valsalva."
+            },
+            "improves_when": {
+              "ca": "Posar-se dret i caminar suau (efecte bomba hidràulica).",
+              "es": "Ponerse de pie y caminar suave (efecto bomba hidráulica)."
+            },
+            "clinical_meaning": {
+              "ca": "Augment de pressió intradiscal i irritació química local de l'anell extern (no sistèmic).",
+              "es": "Aumento de presión intradiscal e irritación química local del anillo externo (no sistémico)."
+            }
+          },
+          {
+            "pattern_id": "MODIC_1",
+            "name": {
+              "ca": "Edema Ossi Local (Canvis Modic Tipus 1)",
+              "es": "Edema Óseo Local (Cambios Modic Tipo 1)"
+            },
+            "worsens_when": {
+              "ca": "Dolor sord profund constant, molt irritable en girar-se al llit a la nit.",
+              "es": "Dolor sordo profundo constante, muy irritable al girarse en cama por la noche."
+            },
+            "improves_when": {
+              "ca": "Descàrrega fraccionada i moviment suau dosificat (evitar teràpia manual agressiva).",
+              "es": "Descarga fraccionada y movimiento suave dosificado (evitar terapia manual agresiva)."
+            },
+            "clinical_meaning": {
+              "ca": "Inflamació bioquímica local de platets vertebrals ('sopa química'), no sistèmica.",
+              "es": "Inflamación bioquímica local de platillos vertebrales ('sopa química'), no sistémica."
+            }
+          },
+          {
+            "pattern_id": "FACET",
+            "name": {
+              "ca": "Facetari (Sobrecàrrega Posterior)",
+              "es": "Facetario (Sobrecarga Posterior)"
+            },
+            "worsens_when": {
+              "ca": "Extensió lumbar, bipedestació estàtica prolongada o baixar pendents.",
+              "es": "Extensión lumbar, bipedestación estática prolongada o bajar pendientes."
+            },
+            "improves_when": {
+              "ca": "Asseure's, flexió lleugera o supí amb genolls flexionats.",
+              "es": "Sentarse, flexión ligera o supino con rodillas flexionadas."
+            },
+            "clinical_meaning": {
+              "ca": "Sobrecàrrega zigapofisària posterior; dolor somàtic referit sense superar el genoll.",
+              "es": "Sobrecarga cigapofisaria posterior; dolor somático referido sin superar rodilla."
+            }
+          },
+          {
+            "pattern_id": "SACROILIAC",
+            "name": {
+              "ca": "Sacroilíaca (ASI)",
+              "es": "Sacroilíaco (ASI)"
+            },
+            "worsens_when": {
+              "ca": "Càrregues asimètriques (escales, suport monopodal, entrar/sortir cotxe, girar al llit).",
+              "es": "Cargas asimétricas (escaleras, apoyo monopodal, entrar/salir coche, girar en cama)."
+            },
+            "improves_when": {
+              "ca": "Descàrrega simètrica i estabilitat pèlvica.",
+              "es": "Descarga simétrica y estabilidad pélvica."
+            },
+            "clinical_meaning": {
+              "ca": "Cisallament en ASI (Punt de Fortin). Confirmar/descartar amb Clúster de Laslett al Mòdul 6.",
+              "es": "Cizallamiento en ASI (Punto de Fortin). Confirmar/descartar con Clúster de Laslett en Módulo 6."
+            }
+          },
+          {
+            "pattern_id": "STENOSIS",
+            "name": {
+              "ca": "Estenosi de Canal Lumbar (Regla de Cook)",
+              "es": "Estenosis de Canal Lumbar"
+            },
+            "worsens_when": {
+              "ca": "Bipedestació mantinguda, marxa progressiva (claudicació) i baixar pendents.",
+              "es": "Bipedestación mantenida, marcha progresiva (claudicación) y bajar pendientes."
+            },
+            "improves_when": {
+              "ca": "Asseure's o inclinar-se cap endavant (Signe del carret de la compra).",
+              "es": "Sentarse o inclinarse hacia delante (Signo del carrito de la compra)."
+            },
+            "clinical_meaning": {
+              "ca": "Estretiment dinàmic del canal en extensió. Verificar Cook i polsos perifèrics.",
+              "es": "Estrechamiento dinámico del canal en extensión. Verificar Cook y pulsos periféricos."
+            }
+          },
+          {
+            "pattern_id": "SYSTEMIC_INFLAMMATORY",
+            "name": {
+              "ca": "Inflamatori Sistèmic (Alerta ASAS)",
+              "es": "Inflamatorio Sistémico (Alerta ASAS)"
+            },
+            "worsens_when": {
+              "ca": "Repòs prolongat i 2a meitat de la nit; rigidesa matinal >45-60 min.",
+              "es": "Reposo prolongado y 2ª mitad de la noche; rigidez matinal >45-60 min."
+            },
+            "improves_when": {
+              "ca": "Moviment, exercici i resposta ràpida a AINEs.",
+              "es": "Movimiento, ejercicio y respuesta rápida a AINEs."
+            },
+            "clinical_meaning": {
+              "ca": "Sospita d'Espondiloartritis Axial en evolució >6 setm.-3m i edat <40-45a. Obrir Mòdul 4.",
+              "es": "Sospecha de Espondiloartritis Axial en evolución >6 sem-3m y edad <40-45a. Abrir Módulo 4."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "module_id": "MOD_02_BANDERAS_ROJAS",
+      "step_number": 2,
+      "title": {
+        "ca": "2. Porta de Seguretat: Banderes Vermelles",
+        "es": "2. Puerta de Seguridad: Banderas Rojas"
+      },
+      "subtitle": {
+        "ca": "Cauda equina, neoplàsia, infecció, fractura i origen vascular/visceral (negatiu per defecte)",
+        "es": "Cauda equina, neoplasia, infección, fractura y origen vascular/visceral (negativo por defecto)"
+      },
+      "default_open": false,
+      "groups": [
+        {
+          "id": "RF_CAUDA",
+          "label": {
+            "ca": "Síndrome de Cauda Equina (Urgència <24-72h | CIM-10: G83.4)",
+            "es": "Síndrome de Cauda Equina (Urgencia <24-72h | CIM-10: G83.4)"
+          },
+          "items": [
+            {
+              "id": "rf_ce_esfinteres",
+              "label": {
+                "ca": "Alteració recent (≤14 dies) del control d'esfínters (retenció o incontinència urinària/fecal)",
+                "es": "Alteración reciente (≤14 días) del control de esfínteres (retención o incontinencia urinaria/fecal)"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_ce_silla_montar",
+              "label": {
+                "ca": "Anestèsia o hipoestèsia en sella de muntar (perineu / genitals)",
+                "es": "Anestesia o hipoestesia en silla de montar (perineo / genitales)"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_ce_motor_bilat",
+              "label": {
+                "ca": "Dèficit motor sever/progressiu bilateral o disfunció sexual brusca",
+                "es": "Déficit motor severo/progresivo bilateral o disfunción sexual brusca"
+              },
+              "severity": "CRITICAL"
+            }
+          ]
+        },
+        {
+          "id": "RF_NEOPLASIA",
+          "label": {
+            "ca": "Sospita Oncològica / Metàstasi (CIM-10: C79.51)",
+            "es": "Sospecha Oncológica / Metástasis (CIM-10: C79.51)"
+          },
+          "items": [
+            {
+              "id": "rf_ca_antecedente",
+              "label": {
+                "ca": "Antecedent personal de càncer (mama, pròstata, pulmó, ronyó, tiroide, mieloma)",
+                "es": "Antecedente personal de cáncer (mama, próstata, pulmón, riñón, tiroides, mieloma)"
+              },
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_ca_peso",
+              "label": {
+                "ca": "Pèrdua de pes inexplicable (>5-10% en 6 mesos) o síndrome constitucional",
+                "es": "Pérdida de peso inexplicable (>5-10% en 6 meses) o síndrome constitucional"
+              },
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_ca_nocturno",
+              "label": {
+                "ca": "Dolor constant, progressiu, no mecànic, que desperta a la nit",
+                "es": "Dolor constante, progresivo, no mecánico, que despierta por la noche"
+              },
+              "severity": "MODERATE"
+            }
+          ]
+        },
+        {
+          "id": "RF_INFECCION",
+          "label": {
+            "ca": "Infecció Vertebral / Espondilodiscitis (CIM-10: M46.47)",
+            "es": "Infección Vertebral / Espondilodiscitis (CIM-10: M46.47)"
+          },
+          "items": [
+            {
+              "id": "rf_in_fiebre",
+              "label": {
+                "ca": "Febre (>38°C), calfreds o sudoració nocturna",
+                "es": "Fiebre (>38°C), escalofríos o sudoración nocturna"
+              },
+              "severity": "HIGH"
+            },
+            {
+              "id": "rf_in_riesgo",
+              "label": {
+                "ca": "Immunosupressió, consum de drogues via parenteral (UDVP) o infecció bacteriana recent",
+                "es": "Inmunosupresión, consumo drogas vía parenteral (UDVP) o infección bacteriana reciente"
+              },
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_FRACTURA",
+          "label": "Fractura Vertebral (CIM-10: S32.0 / M80.08)",
+          "items": [
+            {
+              "id": "rf_fr_trauma_mayor",
+              "label": {
+                "ca": "Traumatisme d'alta energia recent (accident, caiguda d'altura)",
+                "es": "Traumatismo de alta energía reciente (accidente, caída de altura)"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_fr_osteoporosis",
+              "label": {
+                "ca": "Trauma menor en osteoporosi, corticoides prolongats o edat >65h / >70-75d",
+                "es": "Trauma menor en osteoporosis, corticoides prolongados o edad >65h / >70-75m"
+              },
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "id": "RF_VASC_VISC",
+          "label": {
+            "ca": "Origen Vascular o Visceral Extraraquidi (CIM-10: I71.4 / N20.0)",
+            "es": "Origen Vascular o Visceral Extrarraquídeo (CIM-10: I71.4 / N20.0)"
+          },
+          "items": [
+            {
+              "id": "rf_vv_aaa",
+              "label": {
+                "ca": "Sospita Aneurisma Aòrtic Abdominal (massa pulsàtil abdominal, hipotensió, home >60a fumador/HTA)",
+                "es": "Sospecha Aneurisma Aórtico Abdominal (masa pulsátil abdominal, hipotensión, varón >60a fumador/HTA)"
+              },
+              "severity": "CRITICAL"
+            },
+            {
+              "id": "rf_vv_visceral",
+              "label": {
+                "ca": "Dolor desvinculat de càrrega mecànica amb símptomes urològics/viscerals (hematúria, còlic renal)",
+                "es": "Dolor desvinculado de carga mecánica con síntomas urológicos/viscerales (hematuria, cólico renal)"
+              },
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_03_NEUROLOGIA_COMPLETA",
+      "step_number": 3,
+      "title": {
+        "ca": "3. Exploració Neurològica (Força MRC, Sensibilitat, ROT, Smart 2012) i Estenosi",
+        "es": "3. Exploración Neurológica (Fuerza MRC, Sensibilidad, ROT, Smart 2012) y Estenosis"
+      },
+      "subtitle": {
+        "ca": "Miotomes/dermatomes L2-S1, Hancock, Clúster de Smart (2012), neurodinàmia i Regla de Cook",
+        "es": "Miotomas/dermatomas L2-S1, Hancock, Clúster de Smart (2012), neurodinamia y Cook"
+      },
+      "default_open": false,
+      "bedside_neurological_exam": {
+        "quick_toggle": [
+          {
+            "id": "no_explorado",
+            "key": "No explorado",
+            "ca": "No explorat",
+            "es": "No explorado"
+          },
+          {
+            "id": "normal_mrc_5_5_sensibilidad_normal_rot_simetrico",
+            "key": "Normal (MRC 5/5, sensibilidad normal, ROT simétricos)",
+            "ca": "Normal (MRC 5/5, sensibilitat normal, ROT simètrics)",
+            "es": "Normal (MRC 5/5, sensibilidad normal, ROT simétricos)"
+          },
+          {
+            "id": "alterado_detallar_niveles",
+            "key": "Alterado (detallar niveles)",
+            "ca": "Alterat (detallar nivells)",
+            "es": "Alterado (detallar niveles)"
+          }
+        ],
+        "root_levels": [
+          {
+            "root": "L2",
+            "myotome": {
+              "ca": "Flexió de maluc (Psoes)",
+              "es": "Flexión cadera (Psoas)"
+            },
+            "dermatome": {
+              "ca": "Cara anteromedial proximal de cuixa",
+              "es": "Cara anteromedial proximal muslo"
+            },
+            "reflex": {
+              "ca": "Cap específic",
+              "es": "Ninguno específico"
+            }
+          },
+          {
+            "root": "L3",
+            "myotome": {
+              "ca": "Extensió de genoll (Quàdriceps)",
+              "es": "Extensión rodilla (Cuádriceps)"
+            },
+            "dermatome": {
+              "ca": "Cara anteromedial distal de cuixa i genoll",
+              "es": "Cara anteromedial distal muslo y rodilla"
+            },
+            "reflex": {
+              "ca": "Rotulià (secundari)",
+              "es": "Rotuliano (secundario)"
+            }
+          },
+          {
+            "root": "L4",
+            "myotome": {
+              "ca": "Dorsiflexió/inversió turmell (Tibial anterior / talons)",
+              "es": "Dorsiflexión/inversión tobillo (Tibial anterior / talones)"
+            },
+            "dermatome": {
+              "ca": "Cara medial cama i mal·lèol tibial",
+              "es": "Cara medial pierna y maléolo tibial"
+            },
+            "reflex": {
+              "ca": "Reflex Rotulià",
+              "es": "Reflejo Rotuliano"
+            }
+          },
+          {
+            "root": "L5",
+            "myotome": {
+              "ca": "Extensió 1r dit / hàl·lux i abducció maluc (Gluti mitjà)",
+              "es": "Extensión 1er dedo / hàl·lux y abducción cadera (Glúteo medio)"
+            },
+            "dermatome": {
+              "ca": "Cara anterolateral cama, dors peu i 1r espai",
+              "es": "Cara anterolateral pierna, dorso pie y 1er espacio"
+            },
+            "reflex": {
+              "ca": "Isquiotibial medial (inconstant)",
+              "es": "Isquiotibial medial (inconstante)"
+            }
+          },
+          {
+            "root": "S1",
+            "myotome": {
+              "ca": "Flexió plantar turmell (Tríceps sural / puntetes) i eversió",
+              "es": "Flexión plantar tobillo (Tríceps sural / puntillas) y eversión"
+            },
+            "dermatome": {
+              "ca": "Panxell posterior, mal·lèol extern, vora lateral/planta peu",
+              "es": "Pantorrilla posterior, maléolo externo, borde lateral/planta pie"
+            },
+            "reflex": {
+              "ca": "Reflex Aquil·lià",
+              "es": "Reflejo Aquíleo"
+            }
+          }
+        ],
+        "mrc_options": [
+          {
+            "id": "5_5_normal",
+            "key": "5/5 (Normal)",
+            "ca": "5/5 (Normal)",
+            "es": "5/5 (Normal)"
+          },
+          {
+            "id": "4_5_debilidad_leve",
+            "key": "4/5 (Debilidad leve)",
+            "ca": "4/5 (Debilitat lleu)",
+            "es": "4/5 (Debilidad leve)"
+          },
+          {
+            "id": "3_5_paresia_severa_alerta_urgente",
+            "key": "≤3/5 (Paresia severa - Alerta Urgente)",
+            "ca": "≤3/5 (Parèsia severa - Alerta Urgent)",
+            "es": "≤3/5 (Paresia severa - Alerta Urgente)"
+          }
+        ],
+        "sensory_options": [
+          {
+            "id": "normal",
+            "key": "Normal",
+            "ca": "Normal",
+            "es": "Normal"
+          },
+          {
+            "id": "hipoestesia_parestesia",
+            "key": "Hipoestesia / Parestesia",
+            "ca": "Hipoestèsia / Parestèsia",
+            "es": "Hipoestesia / Parestesia"
+          },
+          {
+            "id": "hiperalgesia_alodinia",
+            "key": "Hiperalgesia / Alodinia",
+            "ca": "Hiperalgèsia / Al·lodínia",
+            "es": "Hiperalgesia / Alodinia"
+          }
+        ],
+        "reflex_options": [
+          {
+            "id": "normal_simetrico",
+            "key": "Normal / Simétrico",
+            "ca": "Normal / Simètric",
+            "es": "Normal / Simétrico"
+          },
+          {
+            "id": "disminuido_abolido",
+            "key": "Disminuido / Abolido",
+            "ca": "Disminuït / Abolit",
+            "es": "Disminuido / Abolido"
+          }
+        ],
+        "hancock_rule": {
+          "ca": "Regla de Hancock: ≥3/4 signes positius (dolor radicular unilateral + dèficit sensitiu dermatomal + ROT disminuït + debilitat miotòmica) confirma radiculopatia (Especificitat 83%-94%).",
+          "es": "Regla de Hancock: ≥3/4 signos positivos (dolor radicular unilateral + déficit sensitivo dermatómico + ROT disminuido + debilidad miotómica) confirma radiculopatía (Especificidad 83%-94%)."
+        }
+      },
+      "smart_2012_cluster": {
+        "title": {
+          "ca": "Clúster de Smart et al. (2012) — Dolor Neuropàtic Perifèric",
+          "es": "Clúster de Smart et al. (2012) — Dolor Neuropático Periférico"
+        },
+        "accuracy": {
+          "ca": "Sensibilitat 86.3% | Especificitat 96.0% | +LR 21.5",
+          "es": "Sensibilidad 86.3% | Especificidad 96.0% | +LR 21.5"
+        },
+        "criteria": [
+          {
+            "id": "smart_1",
+            "label": {
+              "ca": "Dolor referit en distribució dermatomal o cutània neuroanatòmicament plausible",
+              "es": "Dolor referido en distribución dermatomal o cutánea neuroanatómicamente plausible"
+            }
+          },
+          {
+            "id": "smart_2",
+            "label": {
+              "ca": "Antecedent de lesió o compromís mecànic/inflamatori del sistema nerviós perifèric",
+              "es": "Antecedente de lesión o compromiso mecánico/inflamatorio del sistema nervioso periférico"
+            }
+          },
+          {
+            "id": "smart_3",
+            "label": {
+              "ca": "Reproducció del dolor amb proves de tensió neural (SLR/Lasègue, Slump o FNST) i/o palpació del tronc nerviós",
+              "es": "Reproducción del dolor con pruebas de tensión neural (SLR/Lasègue, Slump o FNST) y/o palpación del tronco nervioso"
+            }
+          }
+        ]
+      },
+      "neurodynamic_tests": [
+        {
+          "id": "nd_slr",
+          "label": {
+            "ca": "Lasègue / SLR positiu (<60° reproduint dolor radicular)",
+            "es": "Lasègue / SLR positivo (<60° reproduciendo dolor radicular)"
+          },
+          "excludes_fisioapic_group": true
+        },
+        {
+          "id": "nd_cslr",
+          "label": {
+            "ca": "Lasègue Creuat positiu (alta especificitat hèrnia discal)",
+            "es": "Lasègue Cruzado positivo (alta especificidad hernia discal)"
+          }
+        },
+        {
+          "id": "nd_slump",
+          "label": {
+            "ca": "Slump Test positiu amb diferenciació cervical",
+            "es": "Slump Test positivo con diferenciación cervical"
+          }
+        },
+        {
+          "id": "nd_fnst",
+          "label": {
+            "ca": "Test Nervi Femoral / Prone Knee Bend positiu (L2-L4)",
+            "es": "Test Nervio Femoral / Prone Knee Bend positivo (L2-L4)"
+          }
+        }
+      ],
+      "stenosis_cook_5": [
+        {
+          "id": "cook_1",
+          "label": {
+            "ca": "Símptomes bilaterals en extremitats inferiors",
+            "es": "Síntomas bilaterales en miembros inferiores"
+          }
+        },
+        {
+          "id": "cook_2",
+          "label": {
+            "ca": "Dolor a les cames major que a la zona lumbar",
+            "es": "Dolor en piernas mayor que en zona lumbar"
+          }
+        },
+        {
+          "id": "cook_3",
+          "label": {
+            "ca": "Dolor / claudicació en caminar o estar dret",
+            "es": "Dolor / claudicación al caminar o estar de pie"
+          }
+        },
+        {
+          "id": "cook_4",
+          "label": {
+            "ca": "Alleujament en asseure's o inclinar-se (Signe del carret de la compra)",
+            "es": "Alivio al sentarse o inclinarse (Signo del carrito de la compra)"
+          }
+        },
+        {
+          "id": "cook_5",
+          "label": {
+            "ca": "Edat > 48 anys",
+            "es": "Edad > 48 años"
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_04_INFLAMATORIO_SISTEMICO",
+      "step_number": 4,
+      "title": {
+        "ca": "4. Cribratge de Dolor Inflamatori Sistèmic (Criteris ASAS)",
+        "es": "4. Cribado de Dolor Inflamatorio Sistémico (Criterios ASAS)"
+      },
+      "subtitle": {
+        "ca": "Exclusiu per a sospita d'Espondiloartritis Axial (Criteris ASAS) en dolor crònic (>6 setm. - 3 mesos)",
+        "es": "Exclusivo para sospecha de Espondiloartritis Axial en dolor crónico (>6 sem - 3 meses)"
+      },
+      "default_open": false,
+      "scope_note": {
+        "ca": "Mòdul dedicat exclusivament a patologia reumàtica inflamatòria sistèmica. Els patrons inflamatoris locals (Modic 1 i HIZ) es registren al Mòdul 1 (ALÍCIA).",
+        "es": "Módulo dedicado exclusivamente a patología reumática inflamatoria sistémica. Los patrones inflamatorios locales (Modic 1 y HIZ) se registran en el Módulo 1 (ALÍCIA)."
+      },
+      "asas_criteria": [
+        {
+          "id": "asas_1",
+          "label": {
+            "ca": "Edat d'inici < 40-45 anys",
+            "es": "Edad de inicio < 40-45 años"
+          }
+        },
+        {
+          "id": "asas_2",
+          "label": {
+            "ca": "Inici insidiós",
+            "es": "Inicio insidioso"
+          }
+        },
+        {
+          "id": "asas_3",
+          "label": {
+            "ca": "Millora del dolor amb l'exercici",
+            "es": "Mejoría del dolor con el ejercicio"
+          }
+        },
+        {
+          "id": "asas_4",
+          "label": {
+            "ca": "No millora amb el repòs",
+            "es": "No mejoría con el reposo"
+          }
+        },
+        {
+          "id": "asas_5",
+          "label": {
+            "ca": "Dolor nocturn (2a meitat de la nit) que millora en aixecar-se",
+            "es": "Dolor nocturno (2ª mitad de la noche) que mejora al levantarse"
+          }
+        }
+      ],
+      "cutoff": {
+        "ca": "≥4 de 5 criteris ASAS positius -> Sospita Espondiloartritis Axial (M45.9) -> Analítica (Hemograma, VSG, PCR, bioquímica, HLA-B27) + Rx pelvis/sacroilíaques + Reumatologia.",
+        "es": "≥4 de 5 criterios ASAS positivos -> Sospecha Espondiloartritis Axial (M45.9) -> Analítica (Hemograma, VSG, PCR, bioquímica, HLA-B27) + Rx pelvis/sacroilíacas + Reumatología."
+      },
+      "supporting_markers": [
+        {
+          "id": "asas_rigidez",
+          "label": {
+            "ca": "Rigidesa matinal prolongada (>45-60 minuts)",
+            "es": "Rigidez matinal prolongada (>45-60 minutos)"
+          }
+        },
+        {
+          "id": "asas_gluteo_alt",
+          "label": {
+            "ca": "Dolor gluti alternant",
+            "es": "Dolor glúteo alternante"
+          }
+        },
+        {
+          "id": "asas_aine_resp",
+          "label": {
+            "ca": "Resposta ràpida i marcada a AINEs (24-48h)",
+            "es": "Respuesta rápida y marcada a AINEs (24-48h)"
+          }
+        },
+        {
+          "id": "asas_extraarticular",
+          "label": {
+            "ca": "Antecedents personals/familiars d'uveïtis, psoriasi o malaltia inflamatòria intestinal",
+            "es": "Antecedentes personales/familiares de uveítis, psoriasis o enfermedad inflamatoria intestinal"
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "MOD_05_BIOPSICOSOCIAL_ESCALAS",
+      "step_number": 5,
+      "title": {
+        "ca": "5. Filtre Biopsicosocial i Escales (STarT Back, Roland-Morris, EuroQoL-5D)",
+        "es": "5. Filtro Biopsicosocial y Escalas (STarT Back, Roland-Morris, EuroQoL-5D)"
+      },
+      "subtitle": {
+        "ca": "Banderes grogues/taronges/blaves/negres + qüestionaris amb Mode Pacient",
+        "es": "Banderas amarillas/naranjas/azules/negras + cuestionarios con Modo Paciente"
+      },
+      "default_open": false,
+      "flags": [
+        {
+          "id": "mv_kinesiofobia",
+          "type": "YELLOW",
+          "label": {
+            "ca": "Por que el moviment danyi l'esquena (0-10)",
+            "es": "Miedo a que el movimiento dañe la espalda (0-10)"
+          },
+          "alert_gte": 7
+        },
+        {
+          "id": "mv_laboral",
+          "type": "BLUE_BLACK",
+          "label": {
+            "ca": "Interferència laboral percebuda (0-10)",
+            "es": "Interferencia laboral percibida (0-10)"
+          },
+          "alert_gte": 7
+        },
+        {
+          "id": "mv_animo",
+          "type": "ORANGE",
+          "label": {
+            "ca": "Ànim deprimit / desànim marcat pel dolor",
+            "es": "Ánimo deprimido / desánimo marcado por el dolor"
+          },
+          "input": "boolean"
+        },
+        {
+          "id": "flag_conflicto_laboral",
+          "type": "BLACK",
+          "label": {
+            "ca": "Conflicte laboral explícit, litigi actiu o disputa amb mútua",
+            "es": "Conflicto laboral explícito, litigio activo o disputa con mutua"
+          },
+          "input": "boolean"
+        },
+        {
+          "id": "flag_psiquiatria_grave",
+          "type": "ORANGE",
+          "label": {
+            "ca": "Psicopatologia greu descompensada o deteriorament cognitiu (MMSE < 19)",
+            "es": "Psicopatología grave descompensada o deterioro cognitivo (MMSE < 19)"
+          },
+          "input": "boolean"
+        },
+        {
+          "id": "flag_waddell",
+          "type": "YELLOW",
+          "label": {
+            "ca": "Signes no orgànics de Waddell ≥ 3/5",
+            "es": "Signos no orgánicos de Waddell ≥ 3/5"
+          },
+          "input": "boolean"
+        }
+      ],
+      "start_back_items": [
+        {
+          "num": 1,
+          "subscale": "physical",
+          "text": {
+            "ca": "El meu dolor d'esquena s'ha estès cap avall per una o totes dues cames en algun moment en les darreres 2 setmanes.",
+            "es": "Mi dolor de espalda se ha extendido hacia abajo por una o ambas piernas en algún momento en las últimas 2 semanas."
+          }
+        },
+        {
+          "num": 2,
+          "subscale": "physical",
+          "text": {
+            "ca": "He tingut dolor a l'espatlla o al coll en algun moment en les darreres 2 setmanes.",
+            "es": "He tenido dolor en el hombro o en el cuello en algún momento en las últimas 2 semanas."
+          }
+        },
+        {
+          "num": 3,
+          "subscale": "physical",
+          "text": {
+            "ca": "Només he caminat distàncies curtes a causa del meu dolor d'esquena.",
+            "es": "Solo he caminado distancias cortas debido a mi dolor de espalda."
+          }
+        },
+        {
+          "num": 4,
+          "subscale": "physical",
+          "text": {
+            "ca": "En les darreres 2 setmanes, m'he vestit més a poc a poc de l'habitual a causa del dolor d'esquena.",
+            "es": "En las últimas 2 semanas, me he vestido más despacio de lo habitual debido al dolor de espalda."
+          }
+        },
+        {
+          "num": 5,
+          "subscale": "psychosocial",
+          "text": {
+            "ca": "No és realment segur que una persona en la meva situació sigui físicament activa.",
+            "es": "No es realmente seguro que una persona en mi situación sea físicamente activa."
+          }
+        },
+        {
+          "num": 6,
+          "subscale": "psychosocial",
+          "text": {
+            "ca": "He tingut pensaments de preocupació durant molt de temps.",
+            "es": "He tenido pensamientos de preocupación durante mucho tiempo."
+          }
+        },
+        {
+          "num": 7,
+          "subscale": "psychosocial",
+          "text": {
+            "ca": "Sento que el meu dolor d'esquena és terrible i penso que mai no millorarà.",
+            "es": "Siento que mi dolor de espalda es terrible y pienso que nunca va a mejorar."
+          }
+        },
+        {
+          "num": 8,
+          "subscale": "psychosocial",
+          "text": {
+            "ca": "En general, no he gaudit de totes les coses de les quals solia gaudir.",
+            "es": "En general, no he disfrutado de todas las cosas de las que solía disfrutar."
+          }
+        },
+        {
+          "num": 9,
+          "subscale": "psychosocial",
+          "text": {
+            "ca": "En general, quant us ha molestat el dolor d'esquena en les darreres 2 setmanes? (Molt / Moltíssim = 1 pt)",
+            "es": "En general, ¿cuánto le ha molestado su dolor de espalda en las últimas 2 semanas? (Mucho / Muchísimo = 1 pt)"
+          },
+          "type": "likert_5"
+        }
+      ],
+      "roland_morris_items": [
+        {
+          "num": 1,
+          "text": {
+            "ca": "Em quedo a casa la major part del temps pel meu dolor d'esquena.",
+            "es": "Me quedo en casa la mayor parte del tiempo por mi dolor de espalda."
+          },
+          "linked_icf": [
+            "d460",
+            "d920"
+          ]
+        },
+        {
+          "num": 2,
+          "text": {
+            "ca": "Canvio de postura sovint per intentar alleujar l'esquena.",
+            "es": "Cambio de postura con frecuencia para intentar aliviar la espalda."
+          },
+          "linked_icf": [
+            "d410",
+            "d415"
+          ]
+        },
+        {
+          "num": 3,
+          "text": {
+            "ca": "A causa de la meva esquena, camino més lentament del que és normal.",
+            "es": "Debido a mi espalda, camino más lentamente de lo normal."
+          },
+          "linked_icf": [
+            "d450"
+          ]
+        },
+        {
+          "num": 4,
+          "text": {
+            "ca": "A causa de la meva esquena, no puc fer cap de les feines que habitualment faig a casa.",
+            "es": "Debido a mi espalda, no puedo hacer ninguna de las faenas que habitualmente hago en casa."
+          },
+          "linked_icf": [
+            "d640"
+          ]
+        },
+        {
+          "num": 5,
+          "text": {
+            "ca": "Per la meva esquena, faig servir el passamà per pujar escales.",
+            "es": "Por mi espalda, uso el pasamanos para subir escaleras."
+          },
+          "linked_icf": [
+            "d4551"
+          ]
+        },
+        {
+          "num": 6,
+          "text": {
+            "ca": "A causa de la meva esquena, m'he d'estirar més sovint per descansar.",
+            "es": "A causa de mi espalda, debo acostarme más a menudo para descansar."
+          },
+          "linked_icf": [
+            "d4150"
+          ]
+        },
+        {
+          "num": 7,
+          "text": {
+            "ca": "A causa de la meva esquena, necessito agafar-me a alguna cosa per aixecar-me de les butaques o sofàs.",
+            "es": "Debido a mi espalda, necesito agarrarme a algo para levantarme de los sillones o sofás."
+          },
+          "linked_icf": [
+            "d4104"
+          ]
+        },
+        {
+          "num": 8,
+          "text": {
+            "ca": "Per culpa de la meva esquena, demano als altres que em facin les coses.",
+            "es": "Por culpa de mi espalda, pido a los demás que me hagan las cosas."
+          },
+          "linked_icf": [
+            "e310",
+            "d640"
+          ]
+        },
+        {
+          "num": 9,
+          "text": {
+            "ca": "Em vesteixo més lentament del que és normal a causa de la meva esquena.",
+            "es": "Me visto más lentamente de lo normal a causa de mi espalda."
+          },
+          "linked_icf": [
+            "d540"
+          ]
+        },
+        {
+          "num": 10,
+          "text": {
+            "ca": "A causa de la meva esquena, només m'estic dret durant curts períodes de temps.",
+            "es": "A causa de mi espalda, solo me quedo de pie durante cortos períodos de tiempo."
+          },
+          "linked_icf": [
+            "d4154"
+          ]
+        },
+        {
+          "num": 11,
+          "text": {
+            "ca": "A causa de la meva esquena, procuro evitar ajupir-me o agenollar-me.",
+            "es": "A causa de mi espalda, procuro evitar inclinarme o arrodillarme."
+          },
+          "linked_icf": [
+            "d4102",
+            "d4105"
+          ]
+        },
+        {
+          "num": 12,
+          "text": {
+            "ca": "Em costa aixecar-me d'una cadira per culpa de la meva esquena.",
+            "es": "Me cuesta levantarme de una silla por culpa de mi espalda."
+          },
+          "linked_icf": [
+            "d4104"
+          ]
+        },
+        {
+          "num": 13,
+          "text": {
+            "ca": "Em fa mal l'esquena gairebé sempre.",
+            "es": "Me duele la espalda casi siempre."
+          },
+          "linked_icf": [
+            "b28013"
+          ]
+        },
+        {
+          "num": 14,
+          "text": {
+            "ca": "Em costa donar-me la volta al llit per culpa de la meva esquena.",
+            "es": "Me cuesta darme la vuelta en la cama por culpa de mi espalda."
+          },
+          "linked_icf": [
+            "d4100"
+          ]
+        },
+        {
+          "num": 15,
+          "text": {
+            "ca": "A causa del meu dolor d'esquena, no tinc gaire gana.",
+            "es": "Debido a mi dolor de espalda, no tengo mucho apetito."
+          },
+          "linked_icf": [
+            "b1302"
+          ]
+        },
+        {
+          "num": 16,
+          "text": {
+            "ca": "Em costa posar-me els mitjons —o mitges— pel meu dolor d'esquena.",
+            "es": "Me cuesta ponerme los calcetines —o medias— por mi dolor de espalda."
+          },
+          "linked_icf": [
+            "d540"
+          ]
+        },
+        {
+          "num": 17,
+          "text": {
+            "ca": "A causa del meu dolor d'esquena, tan sols camino distàncies curtes.",
+            "es": "Debido a mi dolor de espalda, tan solo ando distancias cortas."
+          },
+          "linked_icf": [
+            "d4500"
+          ]
+        },
+        {
+          "num": 18,
+          "text": {
+            "ca": "Dormo pitjor a causa de la meva esquena.",
+            "es": "Duermo peor debido a mi espalda."
+          },
+          "linked_icf": [
+            "b134"
+          ]
+        },
+        {
+          "num": 19,
+          "text": {
+            "ca": "Pel meu dolor d'esquena, m'han d'ajudar a vestir-me.",
+            "es": "Por mi dolor de espalda, deben ayudarme a vestirme."
+          },
+          "linked_icf": [
+            "d540",
+            "e310"
+          ]
+        },
+        {
+          "num": 20,
+          "text": {
+            "ca": "Estic gairebé tot el dia assegut a causa de la meva esquena.",
+            "es": "Estoy casi todo el día sentado a causa de mi espalda."
+          },
+          "linked_icf": [
+            "d4153"
+          ]
+        },
+        {
+          "num": 21,
+          "text": {
+            "ca": "Evito fer treballs pesats a casa per culpa de la meva esquena.",
+            "es": "Evito hacer trabajos pesados en casa por culpa de mi espalda."
+          },
+          "linked_icf": [
+            "d430",
+            "d640"
+          ]
+        },
+        {
+          "num": 22,
+          "text": {
+            "ca": "Pel meu dolor d'esquena, estic més irritable i de pitjor humor del que és normal.",
+            "es": "Por mi dolor de espalda, estoy más irritable y de peor humor de lo normal."
+          },
+          "linked_icf": [
+            "b152",
+            "d760"
+          ]
+        },
+        {
+          "num": 23,
+          "text": {
+            "ca": "A causa de la meva esquena, pujo les escales més lentament del que és normal.",
+            "es": "A causa de mi espalda, subo las escaleras más lentamente de lo normal."
+          },
+          "linked_icf": [
+            "d4551"
+          ]
+        },
+        {
+          "num": 24,
+          "text": {
+            "ca": "Em quedo gairebé constantment al llit per la meva esquena.",
+            "es": "Me quedo casi constantemente en la cama por mi espalda."
+          },
+          "linked_icf": [
+            "d4150"
+          ]
+        }
+      ],
+      "euroqol_5d": {
+        "dimensions": [
+          {
+            "ca": "Mobilitat",
+            "es": "Movilidad"
+          },
+          {
+            "ca": "Cura personal",
+            "es": "Cuidado personal"
+          },
+          {
+            "ca": "Activitats quotidianes",
+            "es": "Actividades cotidianas"
+          },
+          "Dolor/Malestar",
+          {
+            "ca": "Ansietat/Depressió",
+            "es": "Ansiedad/Depresión"
+          }
+        ],
+        "fisioapic_cutoff": {
+          "ca": "Nivell 1-2 i EQ-VAS ≥ 60/100",
+          "es": "Nivel 1-2 y EQ-VAS ≥ 60/100"
+        }
+      }
+    },
+    {
+      "module_id": "MOD_06_DIAGNOSTICO_DIFERENCIAL_Y_FENOTIPO",
+      "step_number": 6,
+      "title": {
+        "ca": "6. Diagnòstic Diferencial (Maluc, Sacroilíaca, Facetari/Miofascial, Vascular) i Fenotip BACPAP",
+        "es": "6. Diagnóstico Diferencial Completo (Cadera, ASI, Facetario/Miofascial, Vascular) y Fenotipo BACPAP"
+      },
+      "subtitle": {
+        "ca": "Prova de terra, Compromís actiu, Maluc (FABER/FADIR/Log Roll), Sacroilíaca (ASI · Punt de Fortin · Clúster de Laslett), Pseudociàtica i BACPAP",
+        "es": "Prueba de suelo, Compromiso activo, Cadera (FABER/FADIR/Log Roll), Clúster Laslett (5 tests), Pseudociática y BACPAP"
+      },
+      "default_open": false,
+      "autonomy_and_fisioapic_suitability": [
+        {
+          "id": "ex_autonomia_suelo",
+          "label": {
+            "ca": "Prova de terra (Idoneïtat FisioAPiC Grupal): Capaç d'estirar-se i aixecar-se de terra autònomament?",
+            "es": "Prueba de suelo (Idoneidad FisioAPiC Grupal): ¿Capaz de estirarse y levantarse del suelo autónomamente?"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "no_valorado",
+              "key": "No valorado",
+              "ca": "No valorat",
+              "es": "No valorado"
+            },
+            {
+              "id": "si_apto_para_grupo_lumbar_fisioapic",
+              "key": "Sí (apto para grupo lumbar FisioAPiC)",
+              "ca": "Sí (apte per a grup lumbar FisioAPiC)",
+              "es": "Sí (apto para grupo lumbar FisioAPiC)"
+            },
+            {
+              "id": "no_excluido_de_grupo_lumbar_si_edad_avanzada_fra",
+              "key": "No (excluido de grupo lumbar -> si edad avanzada/fragilidad valorar Grupo Fragilidad FisioAPiC; resto valorar 9R o SR)",
+              "ca": "No (exclòs de grup lumbar -> si edat avançada/fragilitat valorar Grup Fragilitat FisioAPiC; resta valorar 9R o SR)",
+              "es": "No (excluido de grupo lumbar -> si edad avanzada/fragilidad valorar Grupo Fragilidad FisioAPiC; resto valorar 9R o SR)"
+            }
+          ]
+        },
+        {
+          "id": "ex_barthel_ge80",
+          "label": {
+            "ca": "Autonomia en ABVD conservada (Índex de Barthel ≥ 80)",
+            "es": "Autonomía en ABVD conservada (Índice de Barthel ≥ 80)"
+          },
+          "type": "select",
+          "options": [
+            {
+              "id": "no_valorado",
+              "key": "No valorado",
+              "ca": "No valorat",
+              "es": "No valorado"
+            },
+            {
+              "id": "si_barthel_80",
+              "key": "Sí (Barthel ≥ 80)",
+              "ca": "Sí (Barthel ≥ 80)",
+              "es": "Sí (Barthel ≥ 80)"
+            },
+            {
+              "id": "no_barthel_80_criterio_sr",
+              "key": "No (Barthel < 80 -> criterio SR)",
+              "ca": "No (Barthel < 80 -> criteri SR)",
+              "es": "No (Barthel < 80 -> criterio SR)"
+            }
+          ]
+        }
+      ],
+      "differential_diagnosis_blocks": [
+        {
+          "block_id": "DIF_CADERA",
+          "title": {
+            "ca": "A. Diagnòstic Diferencial de Maluc (FABER / FADIR / Log Roll)",
+            "es": "A. Diagnóstico Diferencial de Cadera (Articulación Coxofemoral)"
+          },
+          "tests": [
+            {
+              "id": "hip_faber",
+              "label": "Maniobra de FABER / Patrick",
+              "type": "select",
+              "options": [
+                {
+                  "id": "no_realizada_negativa",
+                  "key": "No realizada / Negativa",
+                  "ca": "No realitzada / Negativa",
+                  "es": "No realizada / Negativa"
+                },
+                {
+                  "id": "dolor_anterior_inguinal_orienta_a_cadera",
+                  "key": "Dolor anterior / inguinal (orienta a CADERA)",
+                  "ca": "Dolor anterior / inguinal (orienta a MALUC)",
+                  "es": "Dolor anterior / inguinal (orienta a CADERA)"
+                },
+                {
+                  "id": "dolor_posterior_gluteo_orienta_a_sacroiliaca",
+                  "key": "Dolor posterior glúteo (orienta a SACROILÍACA)",
+                  "ca": "Dolor posterior gluti (orienta a SACROILÍACA)",
+                  "es": "Dolor posterior glúteo (orienta a SACROILÍACA)"
+                }
+              ]
+            },
+            {
+              "id": "hip_fadir",
+              "label": {
+                "ca": "Maniobra de FADIR positiva (pinçament femoroacetabular)",
+                "es": "Maniobra de FADIR positiva (pinzamiento femoroacetabular)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "hip_log_roll",
+              "label": {
+                "ca": "Log Roll positiu o limitació dolorosa rotació interna maluc",
+                "es": "Log Roll positivo o limitación dolorosa rotación interna cadera"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "hip_trendelenburg",
+              "label": {
+                "ca": "Signe de Trendelenburg positiu (debilitat gluti mitjà)",
+                "es": "Signo de Trendelenburg positivo (debilidad glúteo medio)"
+              },
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "block_id": "DIF_SACROILIACA",
+          "title": {
+            "ca": "B. Diagnòstic Diferencial Sacroilíaca (ASI · Punt de Fortin · Clúster de Laslett)",
+            "es": "B. Diagnóstico Diferencial Sacroilíaca (ASI — Punto de Fortin y Clúster de Laslett)"
+          },
+          "clinical_tip": {
+            "ca": "Després de descartar centralització discal, ≥3/5 tests positius (o ≥2/4 sense Gaenslen) suggereix origen en ASI (Sensibilitat 88-91%, Especificitat 78%). Negatiu (<2) descarta ASI.",
+            "es": "Tras descartar centralización discal, ≥3/5 tests positivos (o ≥2/4 sin Gaenslen) sugiere origen en ASI (Sensibilidad 88-91%, Especificidad 78%). Negativo (<2) descarta ASI."
+          },
+          "tests": [
+            {
+              "id": "si_fortin",
+              "label": {
+                "ca": "Punt de Fortin positiu (1 dit sota EIPS)",
+                "es": "Punto de Fortin positivo (1 dedo bajo EIPS)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "laslett_1_distraccion",
+              "label": {
+                "ca": "Laslett 1: Test de Distracció anterior",
+                "es": "Laslett 1: Test de Distracción anterior"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "laslett_2_thigh_thrust",
+              "label": "Laslett 2: Thigh Thrust / Thrust femoral",
+              "type": "boolean"
+            },
+            {
+              "id": "laslett_3_compresion",
+              "label": {
+                "ca": "Laslett 3: Test de Compressió posterior",
+                "es": "Laslett 3: Test de Compresión posterior"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "laslett_4_sacral_thrust",
+              "label": {
+                "ca": "Laslett 4: Sacral Thrust / Thrust sacre",
+                "es": "Laslett 4: Sacral Thrust / Thrust sacro"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "laslett_5_gaenslen",
+              "label": "Laslett 5: Test de Gaenslen",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "block_id": "DIF_FACET_ESTRUCT_MIOFASCIAL",
+          "title": {
+            "ca": "C. Diagnòstic Diferencial Facetari, Estructural i Miofascial (Pseudociàtica)",
+            "es": "C. Diagnóstico Diferencial Facetario, Estructural y Miofascial (Pseudociática)"
+          },
+          "tests": [
+            {
+              "id": "dif_kemp",
+              "label": {
+                "ca": "Test de Kemp / Quadrant positiu (sobrecàrrega facetaria)",
+                "es": "Test de Kemp / Quadrant positivo (sobrecarga facetaria)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "dif_step_off",
+              "label": {
+                "ca": "Signe de l'Esglaó palpable L4-L5 (sospita espondilolistesi)",
+                "es": "Signo del Escalón palpable L4-L5 (sospecha espondilolistesis)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "dif_fair_pace",
+              "label": {
+                "ca": "Test FAIR / Pace positiu (síndrome glútia profunda / piriforme)",
+                "es": "Test FAIR / Pace positivo (síndrome glúteo profundo / piriforme)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "dif_trigger_points",
+              "label": {
+                "ca": "Punts gallet actius gluti menor/mitjà o quadrat lumbar (pseudociàtica)",
+                "es": "Puntos gatillo activos glúteo menor/medio o cuadrado lumbar (pseudociática)"
+              },
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "block_id": "DIF_VASCULAR_EXTRARRAQUIDEO",
+          "title": {
+            "ca": "D. Descartament Vascular Perifèric i Extraraquidi",
+            "es": "D. Descarte Vascular Periférico y Extrarraquídeo"
+          },
+          "tests": [
+            {
+              "id": "dif_pulsos_alterados",
+              "label": {
+                "ca": "Polsos distals (pedi / tibial posterior) disminuïts/absents (claudicació vascular)",
+                "es": "Pulsos distales (pedio / tibial posterior) disminuidos/ausentes (claudicación vascular)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "dif_ppr_positiva",
+              "label": {
+                "ca": "Punypercussió renal (PPR) positiva (còlic nefrític / pielonefritis)",
+                "es": "Puñopercusión renal (PPR) positiva (cólico nefrítico / pielonefritis)"
+              },
+              "type": "boolean"
+            },
+            {
+              "id": "dif_zoster",
+              "label": {
+                "ca": "Lesions vesiculars cutànies en dermatoma lumbar (Herpes Zòster)",
+                "es": "Lesiones vesiculares cutáneas en dermatoma lumbar (Herpes Zóster)"
+              },
+              "type": "boolean"
+            }
+          ]
+        }
+      ],
+      "bacpap_phenotype": {
+        "id": "bacpap_phenotype",
+        "label": {
+          "ca": "Fenotip Dominant del Dolor (Consens BACPAP 2024)",
+          "es": "Fenotipo Dominante del Dolor (Consenso BACPAP 2024)"
+        },
+        "type": "select",
+        "options": [
+          {
+            "id": "no_asignado",
+            "key": "No asignado",
+            "ca": "No assignat",
+            "es": "No asignado"
+          },
+          {
+            "id": "nociceptivo_somatico_mecanico_predecible",
+            "key": "Nociceptivo somático (mecánico predecible)",
+            "ca": "Nociceptiu somàtic (mecànic predictible)",
+            "es": "Nociceptivo somático (mecánico predecible)"
+          },
+          {
+            "id": "neuropatico_periferico_dermatomico_smart",
+            "key": "Neuropático periférico (dermatómico / Smart+)",
+            "ca": "Neuropàtic perifèric (dermatomal / Smart+)",
+            "es": "Neuropático periférico (dermatómico / Smart+)"
+          },
+          {
+            "id": "nociplastico_sensibilizacion_central_difuso_hipe",
+            "key": "Nociplástico (sensibilización central / difuso / hiperalgesia)",
+            "ca": "Nociplàstic (sensibilització central / difús / hiperalgèsia)",
+            "es": "Nociplástico (sensibilización central / difuso / hiperalgesia)"
+          },
+          {
+            "id": "mixto",
+            "key": "Mixto",
+            "ca": "Mixt",
+            "es": "Mixto"
+          }
+        ]
+      }
+    },
+    {
+      "module_id": "MOD_07_CIM10_CIF",
+      "step_number": 7,
+      "title": {
+        "ca": "7. Codificació Integrada (CIM-10 + Matriu Funcional CIF Explicada) i Acord Actiu",
+        "es": "7. Codificación Integrada (CIM-10 + Matriz Funcional CIF Explicada) y Acuerdo Activo"
+      },
+      "subtitle": {
+        "ca": "Diagnòstic nosològic + significat clínic de cada número CIF + compromís actiu",
+        "es": "Diagnóstico nosológico + significado clínico de cada número CIF + compromiso activo"
+      },
+      "default_open": false,
+      "cim10_options": [
+        {
+          "code": "M54.5",
+          "label": {
+            "ca": "M54.5 - Lumbàlgia inespecífica / Lumbago no especificat",
+            "es": "M54.5 - Lumbalgia inespecífica / Lumbago no especificado"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M54.2",
+          "label": {
+            "ca": "M54.2 - Cervicàlgia / Raquiàlgia mecànica",
+            "es": "M54.2 - Cervicalgia / Raquialgia mecánica"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M54",
+          "label": {
+            "ca": "M54 - Dorsàlgia / Raquiàlgia inespecífica",
+            "es": "M54 - Dorsalgia / Raquialgia inespecífica"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M53.3",
+          "label": {
+            "ca": "M53.3 - Trastorns sacrococcigis / Disfunció ASI",
+            "es": "M53.3 - Trastornos sacrococcígeos / Disfunción ASI"
+          },
+          "fisioapic_basic": true
+        },
+        {
+          "code": "M54.3",
+          "label": {
+            "ca": "M54.3 - Ciàtica / Dolor radicular (sense dèficit motor)",
+            "es": "M54.3 - Ciática / Dolor radicular (sin déficit motor)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M54.4",
+          "label": {
+            "ca": "M54.4 - Lumbago amb ciàtica",
+            "es": "M54.4 - Lumbago con ciática"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M54.16",
+          "label": {
+            "ca": "M54.16 - Radiculopatia lumbar (amb dèficit neurològic)",
+            "es": "M54.16 - Radiculopatía lumbar (con déficit neurológico)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M51.16",
+          "label": {
+            "ca": "M51.16 - Trastorn discal lumbar amb radiculopatia",
+            "es": "M51.16 - Trastorno discal lumbar con radiculopatía"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M48.06",
+          "label": {
+            "ca": "M48.06 - Estenosi espinal lumbar",
+            "es": "M48.06 - Estenosis espinal lumbar"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M43.16",
+          "label": {
+            "ca": "M43.16 - Espondilolistesi lumbar",
+            "es": "M43.16 - Espondilolistesis lumbar"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M45.9",
+          "label": {
+            "ca": "M45.9 - Espondiloartritis axial / Dolor lumbar inflamatori (ASAS+)",
+            "es": "M45.9 - Espondiloartritis axial / Dolor lumbar inflamatorio (ASAS+)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "G83.4",
+          "label": {
+            "ca": "G83.4 - Síndrome de Cauda Equina (URGÈNCIA)",
+            "es": "G83.4 - Síndrome de Cauda Equina (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M46.47",
+          "label": {
+            "ca": "M46.47 - Espondilodiscitis / Infecció vertebral (URGÈNCIA)",
+            "es": "M46.47 - Espondilodiscitis / Infección vertebral (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "S32.0",
+          "label": {
+            "ca": "S32.0 - Fractura vertebral traumàtica (URGÈNCIA)",
+            "es": "S32.0 - Fractura vertebral traumática (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "M80.08",
+          "label": {
+            "ca": "M80.08 - Osteoporosi amb fractura vertebral",
+            "es": "M80.08 - Osteoporosis con fractura vertebral"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "C79.51",
+          "label": {
+            "ca": "C79.51 - Neoplàsia secundària vertebral (URGÈNCIA)",
+            "es": "C79.51 - Neoplasia secundaria vertebral (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "I71.4",
+          "label": {
+            "ca": "I71.4 - Aneurisma d'aorta abdominal (URGÈNCIA)",
+            "es": "I71.4 - Aneurisma de aorta abdominal (URGENCIA)"
+          },
+          "fisioapic_basic": false
+        },
+        {
+          "code": "N20.0",
+          "label": {
+            "ca": "N20.0 - Litiasi renal / Origen visceral extraraquidi",
+            "es": "N20.0 - Litiasis renal / Origen visceral extrarraquídeo"
+          },
+          "fisioapic_basic": false
+        }
+      ],
+      "cif_domains_detailed": {
+        "b_functions": [
+          {
+            "code": "b28013",
+            "name": {
+              "ca": "Dolor a la regió lumbar",
+              "es": "Dolor en la región lumbar"
+            },
+            "affects": {
+              "ca": "Intensitat i persistència del dolor a l'esquena baixa.",
+              "es": "Intensidad y persistencia del dolor en espalda baja."
+            }
+          },
+          {
+            "code": "b134",
+            "name": {
+              "ca": "Funcions del son",
+              "es": "Funciones del sueño"
+            },
+            "affects": {
+              "ca": "Descans nocturn; dormir malament abaixa el llindar del dolor.",
+              "es": "Descanso nocturno; dormir mal baja el umbral del dolor."
+            }
+          },
+          {
+            "code": "b152",
+            "name": {
+              "ca": "Funcions emocionals",
+              "es": "Funciones emocionales"
+            },
+            "affects": {
+              "ca": "Por al moviment, ansietat o ànim depressiu.",
+              "es": "Miedo al movimiento, ansiedad o ánimo depresivo."
+            }
+          },
+          {
+            "code": "b710",
+            "name": {
+              "ca": "Mobilitat articular vertebral",
+              "es": "Movilidad articular vertebral"
+            },
+            "affects": {
+              "ca": "Rigidesa i rang de moviment lumbar.",
+              "es": "Rigidez y rango de movimiento lumbar."
+            }
+          },
+          {
+            "code": "b730",
+            "name": {
+              "ca": "Força muscular",
+              "es": "Fuerza muscular"
+            },
+            "affects": {
+              "ca": "Força global i miotomes L2-S1.",
+              "es": "Fuerza global y miotomas L2-S1."
+            }
+          },
+          {
+            "code": "b455",
+            "name": {
+              "ca": "Tolerància a l'exercici",
+              "es": "Tolerancia al ejercicio"
+            },
+            "affects": {
+              "ca": "Capacitat aeròbica i resistència a l'esforç.",
+              "es": "Capacidad aeróbica y resistencia al esfuerzo."
+            }
+          }
+        ],
+        "s_structures": [
+          {
+            "code": "s7600",
+            "name": "Estructura de la columna vertebral",
+            "affects": {
+              "ca": "Integritat osteoarticular/discal (rellevant si fractura, listesi o estenosi).",
+              "es": "Integridad osteoarticular/discal (relevante si fractura, listesis o estenosis)."
+            }
+          },
+          {
+            "code": "s120",
+            "name": {
+              "ca": "Medul·la espinal i arrels nervioses",
+              "es": "Médula espinal y raíces nerviosas"
+            },
+            "affects": {
+              "ca": "Compromís radicular o de cauda equina.",
+              "es": "Compromiso radicular o de cauda equina."
+            }
+          }
+        ],
+        "d_activities": [
+          {
+            "code": "d410",
+            "name": {
+              "ca": "Canviar postures bàsiques",
+              "es": "Cambiar posturas básicas"
+            },
+            "affects": {
+              "ca": "Ajupir-se, aixecar-se de cadira/llit, girar-se al llit o anar a terra.",
+              "es": "Agacharse, levantarse de silla/cama, girarse en cama o ir al suelo."
+            }
+          },
+          {
+            "code": "d415",
+            "name": {
+              "ca": "Mantenir una posició corporal",
+              "es": "Mantener una posición corporal"
+            },
+            "affects": {
+              "ca": "Tolerància a assegut (d4153), dret (d4154) o estirat (d4150).",
+              "es": "Tolerancia a sentado (d4153), de pie (d4154) o tumbado (d4150)."
+            }
+          },
+          {
+            "code": "d430",
+            "name": {
+              "ca": "Aixecar i portar objectes",
+              "es": "Levantar y llevar objetos"
+            },
+            "affects": {
+              "ca": "Manipulació de compres o càrregues físiques laborals.",
+              "es": "Manipulación de compras o cargas físicas laborales."
+            }
+          },
+          {
+            "code": "d450",
+            "name": {
+              "ca": "Caminar / desplaçar-se",
+              "es": "Andar / caminar"
+            },
+            "affects": {
+              "ca": "Velocitat i distància de marxa.",
+              "es": "Velocidad y distancia de marcha."
+            }
+          },
+          {
+            "code": "d540",
+            "name": {
+              "ca": "Vestir-se / autocura",
+              "es": "Vestirse / autocuidado"
+            },
+            "affects": {
+              "ca": "Posar-se mitjons, calçat o vestir-se sense ajuda.",
+              "es": "Ponerse calcetines, calzado o vestirse sin ayuda."
+            }
+          },
+          {
+            "code": "d640",
+            "name": {
+              "ca": "Realitzar tasques domèstiques",
+              "es": "Realizar tareas domésticas"
+            },
+            "affects": {
+              "ca": "Autonomia en tasques habituals de la llar.",
+              "es": "Autonomía en tareas habituales del hogar."
+            }
+          },
+          {
+            "code": "d850",
+            "name": {
+              "ca": "Treball remunerat (IT)",
+              "es": "Trabajo remunerado (IT)"
+            },
+            "affects": {
+              "ca": "Desenvolupament de l'ofici habitual o incapacitat temporal.",
+              "es": "Desempeño del oficio habitual o incapacidad temporal."
+            }
+          }
+        ],
+        "e_environment": [
+          {
+            "code": "e135",
+            "name": {
+              "ca": "Ergonomia i tecnologia en l'ocupació",
+              "es": "Ergonomía y tecnología en el empleo"
+            },
+            "affects": {
+              "ca": "Adaptació de càrregues, torns o mobiliari laboral.",
+              "es": "Adaptación de cargas, turnos o mobiliario laboral."
+            }
+          },
+          {
+            "code": "e310",
+            "name": {
+              "ca": "Suport familiar proper",
+              "es": "Apoyo familiar cercano"
+            },
+            "affects": {
+              "ca": "Suport pràctic/emocional vs. sobreprotecció.",
+              "es": "Soporte práctico/emocional vs. sobreprotección."
+            }
+          },
+          {
+            "code": "e450",
+            "name": {
+              "ca": "Actituds de professionals sanitaris",
+              "es": "Actitudes de profesionales sanitarios"
+            },
+            "affects": {
+              "ca": "Discurs unificat tranquil·litzador vs. etiquetes nocebo.",
+              "es": "Discurso unificado tranquilizador vs. etiquetas nocebo."
+            }
+          },
+          {
+            "code": "e580",
+            "name": {
+              "ca": "Sistemes sanitaris, mútues i litigis",
+              "es": "Sistemas sanitarios, mutuas y litigios"
+            },
+            "affects": {
+              "ca": "Accés a recursos vs. litigis o conflictes laborals.",
+              "es": "Acceso a recursos vs. litigios o conflictos laborales."
+            }
+          }
+        ]
+      },
+      "shared_decision": [
+        {
+          "id": "sdm_compromiso_grupal",
+          "label": {
+            "ca": "Compromís actiu explícit del pacient (requisit FisioAPiC)",
+            "es": "Compromiso activo explícito del paciente (requisito FisioAPiC)"
+          },
+          "type": "boolean"
+        },
+        {
+          "id": "sdm_objetivo",
+          "label": {
+            "ca": "Objectiu funcional pactat amb el pacient",
+            "es": "Objetivo funcional pactado con el paciente"
+          },
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
