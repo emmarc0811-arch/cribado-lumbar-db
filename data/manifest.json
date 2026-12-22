@@ -1,7 +1,7 @@
 {
   "schema_format": "ics-msk-modular-v2",
-  "version": "2.0.0",
-  "last_updated": "2026-12-15",
+  "version": "2.1.0",
+  "last_updated": "2026-12-22",
   "languages": [
     "ca",
     "es"
@@ -13,7 +13,7 @@
   },
   "pathologies": {
     "lumbar": {
-      "version": "9.2.0",
+      "version": "9.3.0",
       "files": {
         "meta_ui": "lumbar/meta_ui.json",
         "form_modules": "lumbar/form_modules.json",
@@ -26,7 +26,7 @@
       }
     },
     "shoulder": {
-      "version": "1.2.0",
+      "version": "1.3.0",
       "files": {
         "meta_ui": "shoulder/meta_ui.json",
         "form_modules": "shoulder/form_modules.json",

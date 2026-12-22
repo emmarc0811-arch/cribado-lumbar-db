@@ -35,17 +35,18 @@
         "mich_painful_arc": true,
         "mich_jobe": true,
         "prior_treatment_step": "Sin tratamiento previo / Inicio en AP",
-        "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
-        "spadi_score": 44,
-        "eq5d_vas": 72,
+        "ex_barthel_ge80": "",
+        "spadi_score": 26,
+        "peg3": { "p": 4, "e": 3, "g": 4 },
+        "eq5d_vas": 75,
         "sdm_compromiso_activo": true
       }
     },
     {
       "id": "sh_ventana_eva7",
       "label": {
-        "ca": "2. SDRMR subagut EVA 7 sense infiltració → Finestra CS a AP (Blau)",
-        "es": "2. RCRSP subagudo EVA 7 sin infiltración → Ventana CS en AP (Azul)"
+        "ca": "2. Trajectòria B · SDRMR EVA 7 / SPADI 58% → SR (OC AD00001)",
+        "es": "2. Trayectoria B · RCRSP EVA 7 / SPADI 58% → SR (OC AD00001)"
       },
       "patch": {
         "age": 53,
@@ -60,6 +61,7 @@
           "Región anterolateral / deltoidea proximal (patrón clásico RCRSP)"
         ],
         "alicia_eva": 7,
+        "peg3": { "p": 7, "e": 7, "g": 8 },
         "night_rest_pain": "Dolor nocturno y en reposo constante / despierta cada noche",
         "redFlagsReviewedNormal": true,
         "rom_flexion_active": "Limitada por dolor (100°-140°)",
@@ -71,7 +73,7 @@
         "prior_treatment_step": "Sin tratamiento previo / Inicio en AP",
         "corticoid_injections_count": "0",
         "ex_barthel_ge80": "Sí (Barthel ≥ 80)",
-        "spadi_score": 64,
+        "spadi_score": 58,
         "eq5d_vas": 65,
         "sdm_compromiso_activo": true
       }
