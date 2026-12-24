@@ -721,8 +721,8 @@
           {
             "id": "rom_abduction_active",
             "label": {
-              "ca": "Abducció / Escapció activa",
-              "es": "Abducción / Escapción activa"
+              "ca": "Abducció / Escapció activa (tall protocol AP-AE: > 100°)",
+              "es": "Abducción / Escapción activa (corte protocolo AP-AE: > 100°)"
             },
             "type": "select",
             "options": [
@@ -735,8 +735,8 @@
               {
                 "id": "completa_indolora",
                 "key": "Completa indolora",
-                "ca": "Completa indolora",
-                "es": "Completa indolora"
+                "ca": "Completa indolora (> 100°)",
+                "es": "Completa indolora (> 100°)"
               },
               {
                 "id": "arco_doloroso_60_120",
@@ -753,8 +753,8 @@
               {
                 "id": "limitada_90",
                 "key": "Limitada <90°",
-                "ca": "Limitada <90°",
-                "es": "Limitada <90°"
+                "ca": "Limitada ≤ 100° / <90° (SR)",
+                "es": "Limitada ≤ 100° / <90° (SR)"
               }
             ]
           },
@@ -789,6 +789,34 @@
                 "key": "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)",
                 "ca": "Restricció marcada ≥50% (orienta a Capsulitis adhesiva o Artrosi glenohumeral)",
                 "es": "Restricción marcada ≥50% (orienta a Capsulitis Adhesiva o Artrosis GH)"
+              }
+            ]
+          },
+          {
+            "id": "rom_active_er",
+            "label": {
+              "ca": "Rotació Externa Activa (tall protocol AP-AE: ≥ 30°)",
+              "es": "Rotación Externa Activa (corte protocolo AP-AE: ≥ 30°)"
+            },
+            "type": "select",
+            "options": [
+              {
+                "id": "no_valorado",
+                "key": "No valorado",
+                "ca": "No valorat",
+                "es": "No valorado"
+              },
+              {
+                "id": "re_activa_ge_30",
+                "key": "≥ 30° (funcional · FisioAPiC)",
+                "ca": "≥ 30° (funcional · FisioAPiC)",
+                "es": "≥ 30° (funcional · FisioAPiC)"
+              },
+              {
+                "id": "re_activa_lt_30",
+                "key": "< 30° (limitada · SR)",
+                "ca": "< 30° (limitada · SR)",
+                "es": "< 30° (limitada · SR)"
               }
             ]
           },
@@ -829,8 +857,8 @@
           {
             "id": "rom_ir_vertebral",
             "label": {
-              "ca": "Rotació interna funcional (nivell vertebral amb polze / mà-esquena)",
-              "es": "Rotación interna funcional (nivel vertebral con pulgar / mano-espalda)"
+              "ca": "Rotació interna funcional (tall protocol AP-AE: mínim L2)",
+              "es": "Rotación interna funcional (corte protocolo AP-AE: mínimo L2)"
             },
             "type": "select",
             "options": [
@@ -843,14 +871,14 @@
               {
                 "id": "simetrica_t7_t10",
                 "key": "Simétrica (T7-T10)",
-                "ca": "Simètrica (T7-T10)",
-                "es": "Simétrica (T7-T10)"
+                "ca": "Simètrica / fins a L2 (T7-L2)",
+                "es": "Simétrica / hasta L2 (T7-L2)"
               },
               {
                 "id": "limitada_moderada_l1_l5",
                 "key": "Limitada moderada (L1-L5)",
-                "ca": "Limitada moderada (L1-L5)",
-                "es": "Limitada moderada (L1-L5)"
+                "ca": "Limitada per sota de L2 (L3-L5 / sacre)",
+                "es": "Limitada por debajo de L2 (L3-L5 / sacro)"
               },
               {
                 "id": "muy_limitada_gluteo_trocanter",
@@ -1225,6 +1253,10 @@
           "label": "SPADI (Shoulder Pain and Disability Index, 0-100%)",
           "min": 0,
           "max": 100,
+          "cutoff": {
+            "ca": "< 40% compatible amb FisioAPiC · ≥ 40% trenca baixa complexitat → SR (≥ 50% greu CIF .3).",
+            "es": "< 40% compatible con FisioAPiC · ≥ 40% rompe baja complejidad → SR (≥ 50% grave CIF .3)."
+          },
           "mcid": {
             "ca": "MCID: 8-13 punts (18 pts canvi sòlid). Major puntuació = major discapacitat.",
             "es": "MCID: 8-13 puntos (18 pts cambio sólido). Mayor puntuación = mayor discapacidad."
@@ -1289,8 +1321,8 @@
         "es": "6. Uso Racional de Imagen (Choosing Wisely / ACR), Historial Terapéutico y Autonomía"
       },
       "subtitle": {
-        "ca": "Finestra terapèutica (infiltració CS prèvia), protecció Eco/RM <12 setm., Rx simple i compromís actiu",
-        "es": "Ventana terapéutica (infiltración CS previa), protección Eco/RM <12 sem, Rx simple y compromiso activo"
+        "ca": "Consolidació 8 setm., RX simple obligatòria abans d'AE, infiltració CS prèvia i compromís actiu",
+        "es": "Consolidación 8 sem, RX simple obligatoria antes de AE, infiltración CS previa y compromiso activo"
       },
       "default_open": false,
       "fields": [
@@ -1526,12 +1558,20 @@
           "fisioapic_basic": true
         },
         {
-          "code": "M25.31",
+          "code": "M19.21",
           "label": {
-            "ca": "M25.31 - Inestabilitat atraumàtica d'espatlla",
-            "es": "M25.31 - Inestabilidad atraumática de hombro"
+            "ca": "M19.21 - Artrosi secundària de l'espatlla",
+            "es": "M19.21 - Artrosis secundaria del hombro"
           },
           "fisioapic_basic": true
+        },
+        {
+          "code": "M25.31",
+          "label": {
+            "ca": "M25.31 - Inestabilitat d'espatlla (exclosa de FisioAPiC → SR / COT)",
+            "es": "M25.31 - Inestabilidad de hombro (excluida de FisioAPiC → SR / COT)"
+          },
+          "fisioapic_basic": false
         },
         {
           "code": "S43.0",

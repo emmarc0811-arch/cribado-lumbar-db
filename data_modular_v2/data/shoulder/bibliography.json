@@ -252,6 +252,29 @@
           "es": "Clúster de Park para rotura completa (Arco doloroso + Drop-Arm + debilidad RE: +LR 15.57, 91% prob. post-test)."
         },
         "url": "https://doi.org/10.2106/JBJS.D.02335"
+      },
+      {
+        "id": "EV_2009_KREBS_PEG3",
+        "year": 2009,
+        "authors": "Krebs EE, Lorenz KA, Bair MJ, et al.",
+        "title": "Development and initial validation of the PEG, a three-item scale assessing pain intensity and interference",
+        "publication": "J Gen Intern Med. 2009;24(6):733-738",
+        "url": "https://doi.org/10.1007/s11606-009-0981-1",
+        "summary": {
+          "ca": "Validació de l'escala verbal PEG-3 a Atenció Primària (α = 0,73–0,89; tall greu ≥ 7/10 o suma ≥ 21/30).",
+          "es": "Validación de la escala verbal PEG-3 en Atención Primaria (α = 0,73–0,89; corte grave ≥ 7/10 o suma ≥ 21/30)."
+        }
+      },
+      {
+        "id": "DOC_ALTEMPORDA_APAE_V1",
+        "year": 2026,
+        "authors": "EAP Figueres (ICS Girona) / Hospital de Figueres (FSE) · IAS",
+        "title": "Programa de coordinació assistencial en patologia de l'aparell locomotor (AP / FisioAPiC i AE) — Territori Alt Empordà (Versió 1)",
+        "publication": "Manual operatiu i proposta de consens interserveis (ICS / FSE)",
+        "summary": {
+          "ca": "Document marc territorial: SPADI < 40%, ROM unificat (F ≥ 100°, ABD > 100°, RE ≥ 30°, RI L2), PEG-3, RX prèvia a AE, trajectòries A–D i codis eCAP 9E CONS / 9E INTC / OC AD00001 / OC AD00044.",
+          "es": "Documento marco territorial: SPADI < 40%, ROM unificado (F ≥ 100°, ABD > 100°, RE ≥ 30°, RI L2), PEG-3, RX previa a AE, trayectorias A–D y códigos eCAP 9E CONS / 9E INTC / OC AD00001 / OC AD00044."
+        }
       }
     ]
   }

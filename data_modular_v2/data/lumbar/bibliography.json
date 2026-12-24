@@ -363,6 +363,29 @@
           "ca": "Consens internacional sobre el Canvi Mínim Clínicament Important (MCID) en EVA, Roland-Morris i Oswestry.",
           "es": "Consenso internacional sobre el Cambio Mínimo Clínicamente Importante (MCID) en EVA, Roland-Morris y Oswestry."
         }
+      },
+      {
+        "id": "EV_2009_KREBS_PEG3",
+        "year": 2009,
+        "authors": "Krebs EE, Lorenz KA, Bair MJ, et al.",
+        "title": "Development and initial validation of the PEG, a three-item scale assessing pain intensity and interference",
+        "publication": "J Gen Intern Med. 2009;24(6):733-738",
+        "url": "https://doi.org/10.1007/s11606-009-0981-1",
+        "summary": {
+          "ca": "Validació de l'escala verbal PEG-3 a Atenció Primària (α = 0,73–0,89; r = 0,60 amb RMDQ; tall greu ≥ 7/10 o suma ≥ 21/30).",
+          "es": "Validación de la escala verbal PEG-3 en Atención Primaria (α = 0,73–0,89; r = 0,60 con RMDQ; corte grave ≥ 7/10 o suma ≥ 21/30)."
+        }
+      },
+      {
+        "id": "DOC_ALTEMPORDA_APAE_V1",
+        "year": 2026,
+        "authors": "EAP Figueres (ICS Girona) / Hospital de Figueres (FSE) · IAS",
+        "title": "Programa de coordinació assistencial en patologia de l'aparell locomotor (AP / FisioAPiC i AE) — Territori Alt Empordà (Versió 1)",
+        "publication": "Manual operatiu i proposta de consens interserveis (ICS / FSE)",
+        "summary": {
+          "ca": "Document marc territorial: cribratge en 2 esglaons (PEG-3 + 5 PROM), trajectòries A–D, circuit àgil 9E INTC → MAP → OC AD00001, tancament de cercle i discurs clínic únic.",
+          "es": "Documento marco territorial: cribado en 2 escalones (PEG-3 + 5 PROM), trayectorias A–D, circuito ágil 9E INTC → MAP → OC AD00001, cierre de círculo y discurso clínico único."
+        }
       }
     ]
   }

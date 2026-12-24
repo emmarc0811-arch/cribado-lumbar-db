@@ -2,7 +2,7 @@
 
 Esta carpeta (`data/`) contiene la base de datos clínica estratificada en **micro-JSONs bilingües** para **Suite Clínica de Cribratge Musculoesquelètic (ICS · APiC / CatSalut)**.
 
-> **Compatibilidad retroactiva:** Los archivos heredados de la raíz (`app_lumbar_completa_v*.json`, `app_hombro_rcrsp_v1.json`, `shoulder_guides_visuals_v1.json`, `pdfs/*`) se mantienen intactos para versiones anteriores de la aplicación.
+> **Fuente única oficial:** Esta carpeta `data/` (`v2.1.0`) es la única base modular oficial de la aplicación junto con los 24 PDFs oficiales de `pdfs/`. Los archivos monolíticos heredados de la raíz y la copia duplicada `data_modular_v2/` se retiraron para mantener el repositorio limpio (permanecen recuperables en el historial de Git).
 
 ---
 

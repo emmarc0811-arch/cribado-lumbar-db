@@ -166,8 +166,8 @@
         {
           "id": "alicia_inicio",
           "label": {
-            "ca": "A - Mode d'inici",
-            "es": "A - Modo de inicio"
+            "ca": "A - Inici i mecanisme",
+            "es": "A - Inicio y mecanismo"
           },
           "type": "select",
           "options": [

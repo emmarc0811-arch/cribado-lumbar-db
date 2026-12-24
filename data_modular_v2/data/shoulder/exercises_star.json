@@ -15,17 +15,21 @@
     },
     "default_open": false,
     "pdf_delivery_architecture": {
-      "recommended_mode": "ICS_COVER_PAGE_PLUS_OPTIONAL_OFFICIAL_PDF",
-      "local_pdf_folder_path": "/public/pdfs/canal-salut-hombro/",
-      "github_raw_pdf_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs-hombro/",
+      "recommended_mode": "ICS_COVER_PAGE_PLUS_OFFICIAL_CANAL_SALUT_PDF_MERGE",
+      "official_portal_url": "https://canalsalut.gencat.cat/fisioapic-espatlla",
+      "local_pdf_folder_path": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/",
+      "github_raw_pdf_base_url": "https://raw.githubusercontent.com/emmarc0811-arch/cribado-lumbar-db/main/pdfs/",
       "expected_filenames": [
-        "exercicis-espatlla-alta-irritabilitat.pdf",
-        "exercicis-espatlla-moderada-irritabilitat.pdf",
-        "exercicis-espatlla-baixa-irritabilitat.pdf"
+        "exercicis-espatlla-S01-2025.pdf",
+        "exercicis-espatlla-S03-2025.pdf",
+        "exercicis-espatlla-S04-2025.pdf",
+        "exercicis-espatlla-S05-2025.pdf",
+        "exercicis-espatlla-S06-2025.pdf",
+        "exercicis-espatlla-S07-2025.pdf"
       ],
       "fallback_if_local_pdfs_missing": {
-        "ca": "Genera un PDF complet i net de prescripció ICS (Portada + pauta FITT personalitzada + taula d'exercicis seleccionats + Regla del Semàfor 24-48h) sense requerir fitxers externs; si s'afegeixen PDFs oficials de Canal Salut a /public/pdfs/canal-salut-hombro/, els fusiona darrere automàticament amb pdf-lib.",
-        "es": "Genera un PDF completo y limpio de prescripción ICS (Portada + pauta FITT personalizada + tabla de ejercicios seleccionados + Regla del Semáforo 24-48h) sin requerir archivos externos; si se añaden PDFs oficiales en /public/pdfs/canal-salut-hombro/, los fusiona detrás automáticamente con pdf-lib."
+        "ca": "Si falla la fusió del PDF oficial, descarrega la portada ICS (pauta FITT, exercicis seleccionats, Semàfor 24-48h i QR) i obre canalsalut.gencat.cat/fisioapic-espatlla.",
+        "es": "Si falla la fusión del PDF oficial, descarga la portada ICS (pauta FITT, ejercicios seleccionados, Semáforo 24-48h y QR) y abre canalsalut.gencat.cat/fisioapic-espatlla."
       }
     },
     "traffic_light_24_48h_rules": [
@@ -107,7 +111,7 @@
           "ca": "Fase 1 · Modulació del Dolor, Protecció Relativa i Isomètrics Analgèsics",
           "es": "Fase 1 · Modulación del Dolor, Protección Relativa e Isométricos Analgésicos"
         },
-        "local_pdf_filename": "exercicis-espatlla-alta-irritabilitat.pdf",
+        "local_pdf_filename": "exercicis-espatlla-S01-2025.pdf",
         "clinical_auto_selection_criteria": {
           "ca": "Dolor alt (EVA ≥ 7/10), dolor constant en repòs o nocturn que impedeix dormir sobre el costat afectat, dolor abans del final del rang (EROM), AROM < PROM per dolor o alta kinesiofòbia (TSK-11 elevada).",
           "es": "Dolor alto (EVA ≥ 7/10), dolor constante en reposo o nocturno que impide dormir sobre el lado afecto, dolor antes del final del rango (EROM), AROM < PROM por dolor o alta kinesiofobia (TSK-11 ≥ 27)."
@@ -269,7 +273,7 @@
           "ca": "Fase 2 · Enfortiment Progressiu del Maneguet, Control Escapular i Cadena Cinètica",
           "es": "Fase 2 · Fortalecimiento Progresivo del Manguito, Control Escapular y Cadena Cinética"
         },
-        "local_pdf_filename": "exercicis-espatlla-moderada-irritabilitat.pdf",
+        "local_pdf_filename": "exercicis-espatlla-S04-2025.pdf",
         "clinical_auto_selection_criteria": {
           "ca": "Dolor moderat (EVA 4 - 6/10), dolor en repòs o nocturn només intermitent, dolor únicament al final del rang (EROM), AROM i PROM similars i discapacitat moderada (SPADI 30 - 60%).",
           "es": "Dolor moderado (EVA 4 - 6/10), dolor en reposo o nocturno solo intermitente, dolor únicamente al final del rango (EROM), AROM y PROM similares y discapacidad moderada (SPADI 30 - 60%)."
@@ -447,7 +451,7 @@
           "ca": "Fase 3 · Alta Capacitat Tissular, Resistència Pesada Lenta i Retorn Overhead / Laboral",
           "es": "Fase 3 · Alta Capacidad Tisular, Resistencia Pesada Lenta y Retorno Overhead / Laboral"
         },
-        "local_pdf_filename": "exercicis-espatlla-baixa-irritabilitat.pdf",
+        "local_pdf_filename": "exercicis-espatlla-S06-2025.pdf",
         "clinical_auto_selection_criteria": {
           "ca": "Dolor baix (EVA ≤ 3/10), absència de dolor nocturn i en repòs, dolor només amb sobrepressió o càrregues altes, AROM = PROM complet i baixa discapacitat (SPADI < 30%).",
           "es": "Dolor bajo (EVA ≤ 3/10), ausencia de dolor nocturno y en reposo, dolor solo con sobrepresión o cargas altas, AROM = PROM completo y baja discapacidad (SPADI < 30%)."
